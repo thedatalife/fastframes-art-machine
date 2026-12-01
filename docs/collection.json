@@ -1,0 +1,1914 @@
+{
+ "groups": [
+  {
+   "id": "live-preview-and-endless",
+   "title": "Live preview and endless mode",
+   "date": "2026-11-17",
+   "concept": "The first clips from the model on a Mac, then a live page where prompts can be switched, morphed and left to wander while the film is being made, and an endless mode that keeps going until stopped. A switch changed the action but not the setting. Endless films stayed sharp when the model remembered only its last six frames and its first frame was never forgotten.",
+   "films": [
+    {
+     "id": "ff-s_seed0",
+     "title": "First clip",
+     "note": "The first five-second clip from the one-shot generator, seed 0.",
+     "seconds": 5.1
+    },
+    {
+     "id": "stream_20261117_201722_seed0",
+     "title": "First streamed clip",
+     "note": "Five seconds saved from the live preview page.",
+     "seconds": 5.1
+    },
+    {
+     "id": "fox_five_prompts_demo",
+     "title": "Fox, five prompts",
+     "note": "Demo of switching through the five Fox in snow prompts in one clip.",
+     "seconds": 17.3
+    },
+    {
+     "id": "microcosm_morph_demo",
+     "title": "Microcosm morph",
+     "note": "Demo of prompts morphing into each other in the Microcosm set.",
+     "seconds": 20.8
+    },
+    {
+     "id": "endless_20261117_205329_seed0",
+     "title": "Endless run, 17 Nov, 14 s",
+     "note": "First saved endless-mode run. Its prompt and settings are not recorded.",
+     "seconds": 14.3
+    },
+    {
+     "id": "endless_20261118_154446_seed0",
+     "title": "Endless run, 18 Nov, 19 s",
+     "note": "Saved endless-mode session. Settings not recorded.",
+     "seconds": 18.6
+    },
+    {
+     "id": "endless_20261118_155309_seed0",
+     "title": "Endless run, 18 Nov, 38 s",
+     "note": "Saved endless-mode session. Settings not recorded; possibly one of the 40-second memory tests.",
+     "seconds": 37.8
+    },
+    {
+     "id": "endless_20261118_160725_seed0",
+     "title": "Endless run, 18 Nov, 17 s",
+     "note": "Saved endless-mode session. Settings not recorded.",
+     "seconds": 16.6
+    },
+    {
+     "id": "endless_20261118_162624_seed0",
+     "title": "Endless run, 18 Nov, 3 s",
+     "note": "A three-second run, probably stopped at once. Settings not recorded.",
+     "seconds": 3.3
+    },
+    {
+     "id": "endless_20261118_162741_seed0",
+     "title": "Endless run, 18 Nov, 36 s",
+     "note": "Saved endless-mode session. Settings not recorded.",
+     "seconds": 35.8
+    }
+   ]
+  },
+  {
+   "id": "feedback-clock-infuse",
+   "title": "Feedback, clock and infuse",
+   "date": "2026-11-18",
+   "concept": "Three controls that reach under the model while it plays: feeding each frame back into the next, changing how fast the model's sense of time runs, and giving a second prompt to its deeper layers. All of them can break the picture, and the breakages are part of the look: zooms that melt into simple forms, jump cuts, hybrid scenes, confetti noise.",
+   "films": [
+    {
+     "id": "fx_infuse_fox_ferrofluid",
+     "title": "Infuse: fox and ferrofluid",
+     "note": "Spikes grow out of the snow and the fox turns spiky.",
+     "seconds": 11.3
+    },
+    {
+     "id": "fx_infuse_cells_fox",
+     "title": "Infuse: cells and fox",
+     "note": "A fox and birch trunks appear among the cells.",
+     "seconds": 11.3
+    },
+    {
+     "id": "fx_feedback_slime_zoom_spin",
+     "title": "Feedback: slime mould, zoom and spin",
+     "note": "Each frame starts from the last one, zoomed and turned.",
+     "seconds": 11.3
+    },
+    {
+     "id": "fx_clock_jump_cut",
+     "title": "Clock: jump cut",
+     "note": "The clock skips ahead: one glitch frame, then a fresh composition.",
+     "seconds": 11.3
+    },
+    {
+     "id": "fx_starved_memory_confetti",
+     "title": "Starved memory: confetti",
+     "note": "A memory of two frames with no anchor breaks into colourful confetti noise.",
+     "seconds": 14.3
+    }
+   ]
+  },
+  {
+   "id": "review-baselines",
+   "title": "Review batch: baselines",
+   "date": "2026-11-18",
+   "concept": "A batch of 48 scripted eleven-second experiments, all from the same seed, was run to test each control properly. These eight are the untouched model on each scene, the reference every other clip in the batch is compared with.",
+   "films": [
+    {
+     "id": "review_B1",
+     "title": "B1. Baseline: fox",
+     "note": "The fox trots toward the camera and ends in close-up.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_B2",
+     "title": "B2. Baseline: cells",
+     "note": "Cells drift and thin out a little over the clip.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_B3",
+     "title": "B3. Baseline: jellyfish",
+     "note": "A single jellyfish drifts and slowly grows in frame.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_B4",
+     "title": "B4. Baseline: ink",
+     "note": "A drop falls into the dish; ripples, then calm.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_B5",
+     "title": "B5. Baseline: ferrofluid",
+     "note": "The spike cluster holds steady with small tremors.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_B6",
+     "title": "B6. Baseline: slime mould",
+     "note": "The vein network spreads and grows finer threads.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_B7",
+     "title": "B7. Baseline: soap film",
+     "note": "The marbled colours drift slowly.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_B8",
+     "title": "B8. Baseline: flower",
+     "note": "The open flower holds almost still.",
+     "seconds": 11.3
+    }
+   ]
+  },
+  {
+   "id": "review-infuse",
+   "title": "Review batch: infuse",
+   "date": "2026-11-18",
+   "concept": "Can two scenes be fused by giving a second prompt to the deeper layers of the model while the first layers keep reading the main one? Nine of ten pairings fused into one coherent hybrid, which made this the most reliable new control.",
+   "films": [
+    {
+     "id": "review_I1",
+     "title": "I1. Fox + ferrofluid, from layer 2",
+     "note": "A field of black spikes grows out of the snow and the fox itself turns into a spiky creature.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_I2",
+     "title": "I2. Fox + ferrofluid, from layer 4",
+     "note": "Fewer spikes on the ground than from layer 2, but the fox deforms further, into a tall spiked figure.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_I3",
+     "title": "I3. Jellyfish + soap film, from layer 3",
+     "note": "The jellyfish turns iridescent pink and gold, with green swirls streaking the water behind it.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_I4",
+     "title": "I4. Cells + fox, from layer 4",
+     "note": "A fox appears among the cells, then snow and birch trunks grow in around it until only a few cells remain.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_I5",
+     "title": "I5. Ferrofluid + flower, from layer 3",
+     "note": "A red flower pushes up through the spikes and opens into a full magenta bloom sitting on them.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_I6",
+     "title": "I6. Jellyfish + slime mould, from layer 3",
+     "note": "The jellyfish turns yellow and its tentacles straighten into taut vein-like strands.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_I7",
+     "title": "I7. Flower + ferrofluid, from layer 2",
+     "note": "The petals turn metallic silver-blue for a few seconds, then recover their colour from one side.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_I8",
+     "title": "I8. Ink + jellyfish, from layer 3",
+     "note": "The white studio darkens into night water and a glowing jellyfish rises from the dish.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_I9",
+     "title": "I9. Soap film + fox, from layer 3",
+     "note": "A fox runs out of the marbled colours, which whiten into snow around it.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_I10",
+     "title": "I10. Slime mould + cells, from layer 2",
+     "note": "The veins thicken and the view tightens; a single teal blob appears at the edge. The weakest infusion.",
+     "seconds": 11.3
+    }
+   ]
+  },
+  {
+   "id": "review-clock",
+   "title": "Review batch: the clock",
+   "date": "2026-11-18",
+   "concept": "What happens when the model's sense of time is frozen, slowed, sped up, reversed or wrapped round? A reversed clock degraded every scene tried. Frozen and very fast clocks gave usable looks, and wrapping past the end of the clock was harmless.",
+   "films": [
+    {
+     "id": "review_C1",
+     "title": "C1. Jellyfish, clock frozen",
+     "note": "The jellyfish holds position while its glow burns in, spreading into a solid blue cone of light.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_C2",
+     "title": "C2. Jellyfish, clock reversed",
+     "note": "Speckle noise and a green cast creep in from the edges; the jellyfish survives.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_C3",
+     "title": "C3. Ink, clock reversed",
+     "note": "The picture shatters into pixel confetti, then settles into hard blue scanlines over the dish.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_C4",
+     "title": "C4. Ink, clock x4",
+     "note": "A burst of multicoloured confetti, then black blobs, then it recovers to a calm empty dish.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_C5",
+     "title": "C5. Cells, clock at quarter speed",
+     "note": "Very close to the baseline; the cells stay denser for longer.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_C6",
+     "title": "C6. Flower, clock reversed",
+     "note": "A blue-green noise field grows behind the flower and its centre turns green.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_C7",
+     "title": "C7. Fox, clock wraps past position 1,000",
+     "note": "The clock passes position 1,000 at frame 15 and wraps to zero. The fox turns sideways for a moment and the scene carries on: wrapping is safe.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_C8",
+     "title": "C8. Cells, clock x8",
+     "note": "A confetti burst, then the cells turn into glassy, iridescent bubbles and stay that way.",
+     "seconds": 11.3
+    }
+   ]
+  },
+  {
+   "id": "review-feedback",
+   "title": "Review batch: feedback",
+   "date": "2026-11-18",
+   "concept": "Each frame starts from the previous frame, zoomed, spun or panned, instead of from fresh noise. The picture keeps moving in that direction and simplifies as it goes: zooms empty the frame, spins fuse fine detail into smooth tubes, a pan washes out to a gradient.",
+   "films": [
+    {
+     "id": "review_F1",
+     "title": "F1. Cells, zoom in 4%",
+     "note": "A steady zoom into one cell until the frame is almost empty and dark.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_F2",
+     "title": "F2. Ferrofluid, zoom in 4% + spin 2 deg",
+     "note": "The spikes tilt, stretch and blur into long white streaks, like blades in motion.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_F3",
+     "title": "F3. Ink, zoom out 4%",
+     "note": "The dish shrinks into the distance and the white background turns pink, then violet.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_F4",
+     "title": "F4. Jellyfish, zoom in 3%, three steps",
+     "note": "A slow push into the jellyfish's bell; detail is lost and the picture darkens.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_F5",
+     "title": "F5. Slime mould, spin 4 deg, no zoom",
+     "note": "The network rotates and the fine veins fuse into a few smooth orange tubes.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_F6",
+     "title": "F6. Soap film, pan 3% per frame",
+     "note": "The swirls smear sideways and wash out into a soft, featureless colour gradient.",
+     "seconds": 11.3
+    }
+   ]
+  },
+  {
+   "id": "review-prompt-surgery",
+   "title": "Review batch: prompt arithmetic",
+   "date": "2026-11-18",
+   "concept": "The prompt treated as a quantity that can be doubled, subtracted, weakened, removed or shuffled. Subtracting a prompt erased the subject and doubling it exaggerated the action. With no prompt at all the model shows its default image, and word order barely matters.",
+   "films": [
+    {
+     "id": "review_P1",
+     "title": "P1. Fox: 200% Pounce (overdrive)",
+     "note": "The fox leaps out of frame, dives and burrows, throwing up clouds of powder. Overshooting a prompt exaggerates it.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_P2",
+     "title": "P2. Fox: -100% Pounce (negative)",
+     "note": "The fox dissolves into dust and is gone, leaving an empty forest. Subtracting a prompt erased the subject.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_P3",
+     "title": "P3. Fox: prompt removed mid-clip",
+     "note": "With the prompt gone the scene carries on from memory, but the fox turns away and softens into a plain orange shape.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_P4",
+     "title": "P4. No prompt from the first frame",
+     "note": "With no prompt from the start, the model produces a macro shot of metallic pens or tools that slowly turns blue. This is its default image.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_P5",
+     "title": "P5. Cells: prompt at 200% strength",
+     "note": "The cells grow larger and fewer; otherwise unchanged.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_P6",
+     "title": "P6. Cells: prompt at 30% strength",
+     "note": "Looks like the baseline but calmer: about two-thirds less frame-to-frame motion. The model tolerates a much weaker prompt.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_P7",
+     "title": "P7. Fox: prompt tokens shuffled",
+     "note": "Indistinguishable from the baseline in character. Token order barely matters to the model.",
+     "seconds": 11.3
+    }
+   ]
+  },
+  {
+   "id": "review-memory-combinations",
+   "title": "Review batch: memory, combinations, endurance",
+   "date": "2026-11-18",
+   "concept": "How little memory can the model live on, do the controls add up, and does a long run hold? Two frames of memory break into confetti unless the first frame stays pinned, and three frames are already stable. A frozen clock or feedback cancelled an infusion that works on its own. One minute of film stayed coherent.",
+   "films": [
+    {
+     "id": "review_S1",
+     "title": "S1. Cells, memory 2, no anchor",
+     "note": "Confetti noise floods the frame within a second; cells come back at the end as glassy bubbles.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_S2",
+     "title": "S2. Fox, memory 2, no anchor",
+     "note": "Confetti rains over the forest mid-clip, yet the fox and the scene survive and recover.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_S3",
+     "title": "S3. Fox, memory 2, no anchor + feedback zoom",
+     "note": "As S2, with stronger colour damage: blue and violet shadows across the snow.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_S4",
+     "title": "S4. Jellyfish, memory 2, anchor on",
+     "note": "Confetti appears early, then the pinned first frame pulls the picture back to a clean jellyfish. The anchor rescues a starved memory.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_S5",
+     "title": "S5. Cells, memory 3, no anchor",
+     "note": "One more frame of memory is enough to stay stable: the cells become a steady field of soap-bubble spheres.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_X1",
+     "title": "X1. Fox + ferrofluid infuse, clock frozen",
+     "note": "The frozen clock's burn-in takes over (blue shadows, dark sky) and no spikes appear: freezing the clock cancelled the infusion.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_X2",
+     "title": "X2. Cells + fox infuse, feedback zoom",
+     "note": "The feedback zoom takes over and no fox appears: feedback cancelled the infusion.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_X3",
+     "title": "X3. Jellyfish, clock reversed, no anchor",
+     "note": "Without the anchor, the reversed clock dissolves the jellyfish into a solid blue screen. The most complete collapse in the set.",
+     "seconds": 11.3
+    },
+    {
+     "id": "review_L1",
+     "title": "L1. Cells: 60 s of video, morphing through all five prompts",
+     "note": "Sixty seconds, 240 of the model's pictures. All five morphs land (large cells with a pink core, a streaming current, filaments, an ink cloud) and it returns to drifting cells. Speed and memory stay flat; the last ten seconds are visibly softer.",
+     "seconds": 59.8
+    }
+   ]
+  },
+  {
+   "id": "films-with-music",
+   "title": "Films with music and drums",
+   "date": "2026-11-18",
+   "concept": "The first one-minute films: each morphs through the five prompts of a set and back, with a soundtrack composed from the same score so that rings of light, lurches and sounds land on the same frame. The second round is driven by a drum groove, where kick, snare and hats each have a visible effect, and Garden adds several subjects and a rise-and-fall arc. Rings of light survived forty uses, and each drop bursts into colour speckle for a moment before the new scene settles.",
+   "films": [
+    {
+     "id": "microcosm_seed0",
+     "title": "Microcosm",
+     "note": "First film with music: rings of light on each pulse, no drums.",
+     "seconds": 63.8
+    },
+    {
+     "id": "abyss_seed0",
+     "title": "Abyss",
+     "note": "Film with music, no drums.",
+     "seconds": 63.8
+    },
+    {
+     "id": "bloom_seed0",
+     "title": "Bloom",
+     "note": "Film with music, no drums.",
+     "seconds": 63.8
+    },
+    {
+     "id": "abyss_seed0_beat",
+     "title": "Abyss, with drum groove",
+     "note": "The test render for the groove: builds, drops and frame effects on every drum.",
+     "seconds": 63.8
+    },
+    {
+     "id": "microcosm_seed0_beat",
+     "title": "Microcosm, with drum groove",
+     "note": "Stronger rings and heavier speckle on the drops.",
+     "seconds": 63.8
+    },
+    {
+     "id": "bloom_seed0_beat",
+     "title": "Bloom, with drum groove",
+     "note": "Stronger rings and heavier speckle on the drops.",
+     "seconds": 63.8
+    },
+    {
+     "id": "garden_seed0_beat",
+     "title": "Garden, with drum groove",
+     "note": "One seed grows to a garden in flower and falls back to a seed; one drop only.",
+     "seconds": 63.8
+    }
+   ]
+  },
+  {
+   "id": "scored-pieces",
+   "title": "Scored pieces: storm, star, seasons",
+   "date": "2026-11-19",
+   "concept": "Three pieces that each have their own script and score, where a cue is written once and used twice: it changes the picture on a frame and places a sound on it. Nova then retells the star with a drum groove as its clock, and finally lets a generated music track write the script, with the supernova placed on the track's drop.",
+   "films": [
+    {
+     "id": "storm",
+     "title": "Storm",
+     "note": "A prairie sky from calm to thunderstorm to stars; the model draws its own lightning.",
+     "seconds": 63.8
+    },
+    {
+     "id": "star",
+     "title": "Star",
+     "note": "Dust to star to supernova to dust, with a heartbeat that stops before the explosion.",
+     "seconds": 63.8
+    },
+    {
+     "id": "seasons",
+     "title": "Seasons",
+     "note": "One oak through a year as a waltz, all smooth morphs.",
+     "seconds": 63.8
+    },
+    {
+     "id": "nova_ace_a",
+     "title": "Nova, on a generated track",
+     "note": "The star scripted from a music-model track; the track is the soundtrack.",
+     "seconds": 57.3
+    },
+    {
+     "id": "nova",
+     "title": "Nova",
+     "note": "The star again with a drum groove as its clock and an ink prompt infused into the collapse and nebula.",
+     "seconds": 63.8
+    },
+    {
+     "id": "nova_standin",
+     "title": "Nova, stand-in track",
+     "note": "Not described in the notes. Probably the first test of scripting Nova from an audio file, using a stand-in track.",
+     "seconds": 63.6
+    }
+   ]
+  },
+  {
+   "id": "images-as-brushes",
+   "title": "Images as brushes",
+   "date": "2026-11-19",
+   "concept": "A reference image is held in the model's memory as if it were the frame the film started from, so its form reappears in the scene's own material: a ring of ink specks, a spiral of smoke. City tests how hard to press. At full pressure drawings are copied almost as they are; letting the model redraw the reference before it is remembered removes the overlay look.",
+   "films": [
+    {
+     "id": "ink",
+     "title": "Ink",
+     "note": "Four brushes (enso ring, aurora, spiral, stained glass) held in memory until smoke and pigment take their shape.",
+     "seconds": 57.3
+    },
+    {
+     "id": "city",
+     "title": "City",
+     "note": "Final version: a valley becomes a city, with each drawing redrawn by the model before it is remembered.",
+     "seconds": 62.1
+    },
+    {
+     "id": "city_heavy",
+     "title": "City, heavy pressure",
+     "note": "Full pressure every second: the flat drawings are reproduced almost as they are.",
+     "seconds": 62.1
+    },
+    {
+     "id": "city_overlay",
+     "title": "City, overlay version",
+     "note": "Not named in the notes. Probably the lighter-pressure pass in which the raw drawings still showed as an overlay.",
+     "seconds": 62.1
+    }
+   ]
+  },
+  {
+   "id": "pulses-and-paint",
+   "title": "Pulses, patterns and paint",
+   "date": "2026-11-19",
+   "concept": "Every beat redraws the scene: on a hit the newest frame is mixed with a reference, a brush, or a folded copy of itself, and placed back in memory, so the scene eats a warped copy of itself in time with the music. Rings and bands of colour were tried as travelling patterns and then as paint that stays in memory. Anemone is the first full piece built from these.",
+   "films": [
+    {
+     "id": "anemone",
+     "title": "Anemone",
+     "note": "Final version: reference redrawn pale on black, and the word painting replaced by vision.",
+     "seconds": 57.3
+    },
+    {
+     "id": "anemone_v1",
+     "title": "Anemone, first render",
+     "note": "The black water turned into a pale pink wall with a framed picture on it.",
+     "seconds": 57.3
+    },
+    {
+     "id": "pulse",
+     "title": "Pulse study, second pass",
+     "note": "Five passages, each a different pulse: mirror, kaleidoscope, a deck of brushes, words, everything.",
+     "seconds": 39.8
+    },
+    {
+     "id": "pulse_v1",
+     "title": "Pulse study, first pass",
+     "note": "First pass, with a half-second change of deep-layer words on the snare that measured no different.",
+     "seconds": 39.8
+    },
+    {
+     "id": "patterns",
+     "title": "Pattern test, third pass",
+     "note": "Rings, bands, ripple and wave on the hits, at the middle setting.",
+     "seconds": 19.8
+    },
+    {
+     "id": "patterns_soft",
+     "title": "Pattern test, soft pass",
+     "note": "The softest setting (0.35).",
+     "seconds": 19.8
+    },
+    {
+     "id": "patterns_v1",
+     "title": "Pattern test, first pass",
+     "note": "Hard amber and cyan shapes at 0.7.",
+     "seconds": 19.8
+    },
+    {
+     "id": "paint",
+     "title": "Rings as paint",
+     "note": "The ring colour is remembered with the frame; near-white paint turned the scene to pale haze in about six seconds.",
+     "seconds": 17.8
+    },
+    {
+     "id": "ring",
+     "title": "Narrow ring test",
+     "note": "A narrower ring, to see whether it holds a circle as it travels.",
+     "seconds": 7.8
+    }
+   ]
+  },
+  {
+   "id": "three-concepts",
+   "title": "Chorus, Duet, Palindrome",
+   "date": "2026-11-19",
+   "concept": "Three structural ideas. Chorus keeps a snapshot of a face the model drew itself and returns to it again and again. Duet puts two worlds in one frame behind a moving boundary. Palindrome tries to run a film back through snapshots of its own past. The kept face returned seven times; the second world only arrived when its side was redrawn on the beat; three of four scenes came back in the palindrome.",
+   "films": [
+    {
+     "id": "chorus",
+     "title": "Chorus",
+     "note": "A face that keeps coming back between journeys away.",
+     "seconds": 61.6
+    },
+    {
+     "id": "duet",
+     "title": "Duet",
+     "note": "Fire and ice share the frame once the ice side is redrawn on timed pulses.",
+     "seconds": 62.1
+    },
+    {
+     "id": "duet_v1",
+     "title": "Duet, first version",
+     "note": "Words alone inside the boundary did not bring the second world in.",
+     "seconds": 62.1
+    },
+    {
+     "id": "palindrome",
+     "title": "Palindrome",
+     "note": "Final version: wheel, tree and seed return from snapshots; the shoal does not.",
+     "seconds": 57.3
+    },
+    {
+     "id": "palindrome_v2",
+     "title": "Palindrome, second version",
+     "note": "An attempt that did not help (slowing the clock or placing snapshots raw).",
+     "seconds": 57.3
+    },
+    {
+     "id": "palindrome_v1",
+     "title": "Palindrome, first version",
+     "note": "An attempt that did not help (slowing the clock or placing snapshots raw).",
+     "seconds": 57.3
+    }
+   ]
+  },
+  {
+   "id": "elegy",
+   "title": "Elegy",
+   "date": "2026-11-19",
+   "concept": "The Chorus structure as a piece about grief, on generated music for strings: a porcelain face is drawn and kept, the music carries the film away in swells, and the face returns in each silence. Three variations change how it returns. Naming the face in the away scenes made the model draw a photographic woman, and it took four renders to make the face sink into a pool at the end of Erosion.",
+   "films": [
+    {
+     "id": "elegy",
+     "title": "Elegy",
+     "note": "Final version, on a track of swells and silences; the face returns in each silence.",
+     "seconds": 57.6
+    },
+    {
+     "id": "elegy_v2",
+     "title": "Elegy, intermediate version",
+     "note": "An intermediate render between the first and final versions.",
+     "seconds": 57.6
+    },
+    {
+     "id": "elegy_v1",
+     "title": "Elegy, first version",
+     "note": "On the first track; the pull toward the kept face weakens return by return.",
+     "seconds": 71.8
+    },
+    {
+     "id": "elegy_erosion",
+     "title": "Elegy: Erosion",
+     "note": "Final: each return is pulled toward the return before it, a memory of a memory, ending in a pool.",
+     "seconds": 64.6
+    },
+    {
+     "id": "elegy_erosion_v2",
+     "title": "Elegy: Erosion, second render",
+     "note": "An earlier try at the ending.",
+     "seconds": 61.6
+    },
+    {
+     "id": "elegy_erosion_v1",
+     "title": "Elegy: Erosion, first render",
+     "note": "An earlier try at the ending.",
+     "seconds": 57.6
+    },
+    {
+     "id": "elegy_remains",
+     "title": "Elegy: What Remains",
+     "note": "Each return is the face rebuilt from what the film has just passed through: rain, letters, smoke.",
+     "seconds": 57.6
+    },
+    {
+     "id": "elegy_arrival",
+     "title": "Elegy: Arrival",
+     "note": "The arc reversed: no face at the start, and the smoke comes closer to making one in each silence.",
+     "seconds": 57.6
+    }
+   ]
+  },
+  {
+   "id": "faces-from-seeds",
+   "title": "Faces drawn from seeds",
+   "date": "2026-11-28",
+   "concept": "One description of a face, drawn again from a different random seed on each hit of the music, so the seed itself becomes a brush. At full pressure a different sculpted head appears on every pulse; at lower pressure each head inherits from the last and they become a lineage. In Procession the words finally ask for a crowd and the model lays a line of small heads along the water.",
+   "films": [
+    {
+     "id": "procession_returns",
+     "title": "Procession: the first face returns",
+     "note": "The full film, with the ending in which the first face comes back.",
+     "seconds": 76.8
+    },
+    {
+     "id": "procession_empty",
+     "title": "Procession: empty ending",
+     "note": "The same film; only the last eight seconds differ.",
+     "seconds": 76.8
+    },
+    {
+     "id": "procession",
+     "title": "Procession, first test",
+     "note": "The first test of seeds as a brush, before the full film.",
+     "seconds": 27.8
+    },
+    {
+     "id": "pressure_strangers",
+     "title": "Pressure: strangers",
+     "note": "Each new draw replaces the last (pressure 1.0).",
+     "seconds": 15.8
+    },
+    {
+     "id": "pressure_cousins",
+     "title": "Pressure: cousins",
+     "note": "Each draw is mostly new (pressure 0.7); one draw came out as a photographic woman.",
+     "seconds": 15.8
+    },
+    {
+     "id": "pressure_lineage",
+     "title": "Pressure: lineage",
+     "note": "Each draw is less than half new (pressure 0.4); the first head lasts longest.",
+     "seconds": 15.8
+    }
+   ]
+  },
+  {
+   "id": "morph-walk-passage",
+   "title": "Morph, Walk and Passage",
+   "date": "2026-11-28",
+   "concept": "Instead of replacing one face with the next, can the film travel smoothly between them, and can the music set the pace? Glide blends finished faces; Walk moves through the noise between two seeds and passes through heads that belong to neither. Passage is the full piece: a road through twelve seeds walked at the pace of a cello. A soft drum part was then added so that each kick sends a ring of gold smoke out from the head.",
+   "films": [
+    {
+     "id": "passage",
+     "title": "Passage",
+     "note": "The full piece: twelve seeds, ending with the head sinking into a pool that outlasts the music.",
+     "seconds": 64.6
+    },
+    {
+     "id": "passage_rings",
+     "title": "Passage with rings",
+     "note": "Drums laid under the strings; the gold rings add up and the ending becomes a pale sunset sea.",
+     "seconds": 64.6
+    },
+    {
+     "id": "rings_test",
+     "title": "Rings test",
+     "note": "Twenty seconds to see beat rings leave the head one inside the other.",
+     "seconds": 15.8
+    },
+    {
+     "id": "walk_carried",
+     "title": "Walk, carried",
+     "note": "The walk carried by a glide whose pressure follows the loudness.",
+     "seconds": 37.8
+    },
+    {
+     "id": "walk_alone",
+     "title": "Walk, alone",
+     "note": "The walk through eight seeds, paced by the music, on its own.",
+     "seconds": 37.8
+    },
+    {
+     "id": "morph_glide",
+     "title": "Morph: glide",
+     "note": "Four heads, each becoming the next by blending the finished faces.",
+     "seconds": 25.8
+    },
+    {
+     "id": "morph_walk",
+     "title": "Morph: walk",
+     "note": "The same four heads, travelling through the noise between their seeds.",
+     "seconds": 25.8
+    }
+   ]
+  },
+  {
+   "id": "shapes-study-tints",
+   "title": "Shapes: one mask, many prompts",
+   "date": "2026-11-29",
+   "concept": "The same beat-timed mask of nested outlines (circle, triangle, square, hexagon, star) is pressed into different prompts as a tint, to see which worlds will hold a drawn shape. A scene that already has a strong layout, such as a pool or a field of flowers, absorbs the mask. Open dark space with one loose material, such as wire, mercury, stars or neon, takes it.",
+   "films": [
+    {
+     "id": "shapes_smoke",
+     "title": "Shapes A: ink and smoke",
+     "note": "Round one: an outline on every beat, remembered; the middle filled with pale fog.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_gold",
+     "title": "Shapes A: molten gold",
+     "note": "Round one: an outline on every beat, remembered; the middle filled with pale fog.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_petals",
+     "title": "Shapes A: petals",
+     "note": "Round one: an outline on every beat, remembered; the middle filled with pale fog.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_neon",
+     "title": "Shapes A: neon",
+     "note": "Round one: an outline on every beat, remembered; the middle filled with pale fog.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_frost",
+     "title": "Shapes A: frost",
+     "note": "Round one: an outline on every beat, remembered; the middle filled with pale fog.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_city",
+     "title": "Shapes A: city",
+     "note": "Round one: an outline on every beat, remembered; the middle filled with pale fog.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_b_smoke",
+     "title": "Shapes B: ink and smoke",
+     "note": "Round two, kick only, nothing remembered. Keeps circles and rounds the other shapes into curls.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_b_gold",
+     "title": "Shapes B: molten gold",
+     "note": "Round two, kick only, nothing remembered. Shows only its own circular ripples.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_b_petals",
+     "title": "Shapes B: petals",
+     "note": "Round two, kick only, nothing remembered. Ignores the mask.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_b_neon",
+     "title": "Shapes B: neon",
+     "note": "Round two, kick only, nothing remembered. Keeps square, hexagon and star as glowing outlines.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_c_gold_white",
+     "title": "Shapes C: gold, white tint",
+     "note": "Round three. Gold with a white tint; the pool still shows round ripples only.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_c_gold_blue",
+     "title": "Shapes C: gold, blue tint",
+     "note": "Round three. Blue turns the pool to steel, still with round ripples only.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_c_petals_crimson",
+     "title": "Shapes C: petals, crimson tint",
+     "note": "Round three. The crimson tint is ignored.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_c_petals_dark",
+     "title": "Shapes C: petals, dark tint",
+     "note": "Round three. The near-black tint is ignored.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_c_neon_cyan",
+     "title": "Shapes C: neon, cyan tint",
+     "note": "Round three. Drawn as real tubes and sparks, with squares as tube frames.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_d_wire",
+     "title": "Shapes D: gold wire",
+     "note": "Round four, open dark space. Holds the triangle and square.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_d_mercury",
+     "title": "Shapes D: mercury beads",
+     "note": "Round four, open dark space. Holds the triangle and square.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_d_plankton",
+     "title": "Shapes D: plankton",
+     "note": "Round four, open dark space. Holds the shapes, and adds a fish in the middle that nobody asked for.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_d_stars",
+     "title": "Shapes D: stars",
+     "note": "Round four, open dark space. Draws the square as points of light and the star as five bright points.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_d_embers",
+     "title": "Shapes D: embers",
+     "note": "Round four, open dark space. A sparkler burst with only a faint ring.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_d_sand",
+     "title": "Shapes D: sand",
+     "note": "Round four, open dark space. Drew a pale pile on a grey plate and ignored the mask.",
+     "seconds": 19.6
+    }
+   ]
+  },
+  {
+   "id": "shapes-mask-through-memory",
+   "title": "Masks fed through memory",
+   "date": "2026-11-29",
+   "concept": "Instead of tinting the half-drawn frame, the mask is drawn as a picture and placed in the model's memory on every frame, so the model draws the outline as the prompt's own object. The cost was a jumping background, and this group is the search for smoothness: the same noise every time, softer pressure, bolder shapes. The best control came from drawing the mask in the scene's own colours with soft edges.",
+   "films": [
+    {
+     "id": "shapes_g_rose_soft",
+     "title": "Shapes G: deep rose, soft edges",
+     "note": "Deeper rose on near-black green, soft edges: the smoothest of the three, and darker.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_g_pink_soft",
+     "title": "Shapes G: pink, soft edges",
+     "note": "Petal pink bands on moss green with soft edges; no bare slab of colour.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_g_pink",
+     "title": "Shapes G: pink, crisp edges",
+     "note": "Petal pink bands on moss green, crisp; one bare pink square frame shows.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_f_thick",
+     "title": "Shapes F: thick lines",
+     "note": "Lines twice as heavy: ribbons of petals round a large centre flower.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_f_thick_full",
+     "title": "Shapes F: thick lines, full weight",
+     "note": "Heavy lines always pressed in at full weight: clearer rings of flowers.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_f_bands",
+     "title": "Shapes F: filled bands",
+     "note": "Half the frame is mask: wreaths and a giant flower, and at times a bare white triangle or square.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_petals_steady",
+     "title": "Shapes E: petals, steady",
+     "note": "The keeper: the same noise on every frame, so only the mask changes what is drawn.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_wire",
+     "title": "Shapes E: gold wire",
+     "note": "The mask through memory: drawn as a wire triangle and square.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_neon",
+     "title": "Shapes E: neon",
+     "note": "The mask through memory: a neon tube circle and triangle with reflections.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_petals",
+     "title": "Shapes E: petals",
+     "note": "The mask through memory: flowers at night that still do not hold shapes.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_wire_firm",
+     "title": "Shapes E: gold wire, firm",
+     "note": "Buried in less noise, so more of the mask's own lines survive.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_petals_lines",
+     "title": "Shapes E: petals, lines only",
+     "note": "Steady noise, and only the mask's lines are pressed in. Smoother, but the picture collapses into flat magenta discs.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_petals_inside",
+     "title": "Shapes E: petals, inside the lines",
+     "note": "Steady noise, lines only, and the redrawing is kept to the lines.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_petals_beat",
+     "title": "Shapes E: petals, on the beat",
+     "note": "Steady noise, lines only, placed on the beat and not on every frame.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_steady_w90",
+     "title": "Shapes E: petals, steady, weight 0.9",
+     "note": "A tenth of the frame kept each time; calmer, mask fainter.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_steady_w80",
+     "title": "Shapes E: petals, steady, weight 0.8",
+     "note": "A fifth of the frame kept each time; one mound of flowers, mask invisible.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_steady_w60",
+     "title": "Shapes E: petals, steady, weight 0.6",
+     "note": "Two fifths of the frame kept each time.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_steady_d900",
+     "title": "Shapes E: petals, steady, less noise",
+     "note": "Buried in less noise; darker, and no smoother.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_steady_half",
+     "title": "Shapes E: petals, steady, every half-second",
+     "note": "Placed every half-second; no smoother.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_swell_80",
+     "title": "Shapes E: petals, swell to 0.8",
+     "note": "Full weight on each kick, easing back to 0.8.",
+     "seconds": 19.6
+    },
+    {
+     "id": "shapes_e_swell_70",
+     "title": "Shapes E: petals, swell to 0.7",
+     "note": "Full weight on each kick, easing back to 0.7.",
+     "seconds": 19.6
+    }
+   ]
+  },
+  {
+   "id": "wreath",
+   "title": "Wreath",
+   "date": "2026-11-29",
+   "concept": "The first full piece from the tinted bands: a mask drawn from the music's own numbers, where every kick sends an outline out from the centre. A ring in the mask becomes a wreath of flowers round bare moss and a filled centre becomes one large bloom, so the picture alternates between the two on the kicks. Blue feeds on itself: versions with a violet night ran away to a saturated wash, so the final film stays between crimson and coral.",
+   "films": [
+    {
+     "id": "wreath",
+     "title": "Wreath",
+     "note": "Final version, kept between crimson and coral.",
+     "seconds": 62.6
+    },
+    {
+     "id": "wreath_v4",
+     "title": "Wreath, fourth version",
+     "note": "Earlier version, kept. One of those whose colour ran away to a blue or magenta wash.",
+     "seconds": 62.6
+    },
+    {
+     "id": "wreath_v3",
+     "title": "Wreath, third version",
+     "note": "Earlier version, kept. One of those whose colour ran away to a blue or magenta wash.",
+     "seconds": 62.6
+    },
+    {
+     "id": "wreath_v2",
+     "title": "Wreath, second version",
+     "note": "Earlier version; the notes do not say what changed.",
+     "seconds": 62.6
+    },
+    {
+     "id": "wreath_v1",
+     "title": "Wreath, first version",
+     "note": "Earlier version, kept. One of those whose colour ran away to a blue or magenta wash.",
+     "seconds": 62.6
+    }
+   ]
+  },
+  {
+   "id": "calibration-and-ember",
+   "title": "Calibration and Ember",
+   "date": "2026-11-29",
+   "concept": "With a studio page that writes the song and the mask from one list of events, which mask gestures does the model actually read? Thirteen gestures were tested, then rate, size, hold and ground colour. The rules: write with large masses and not thin bands, switch or step a held shape on fast hits, show few shapes at once, and choose a tempo where a beat is a whole number of the model's pictures. Ember is the piece the rules were applied to.",
+   "films": [
+    {
+     "id": "calibrate",
+     "title": "Calibration",
+     "note": "Thirteen gestures in rose on near-black green; a held star became one five-petalled flower.",
+     "seconds": 93.8
+    },
+    {
+     "id": "calibrate2",
+     "title": "Calibration 2",
+     "note": "Rate, size, hold and ground: the limit is the picture rate, not the model.",
+     "seconds": 93.8
+    },
+    {
+     "id": "ember_masses",
+     "title": "Ember, masses",
+     "note": "Ember at 100 bpm with its mask rewritten in masses; the sync was weak, which Calibration 2 explained.",
+     "seconds": 79.6
+    },
+    {
+     "id": "ember_120_v1",
+     "title": "Ember 120, first version",
+     "note": "The rules applied at 120 bpm; intro, groove and outro still followed the mask weakly.",
+     "seconds": 66.8
+    },
+    {
+     "id": "ember_weak",
+     "title": "Ember, weak sections test",
+     "note": "Three masks each for the intro and the groove; the winners went into Ember 120.",
+     "seconds": 50.8
+    },
+    {
+     "id": "ember_120_petals",
+     "title": "Ember 120, petals",
+     "note": "Probably the full Ember at 120 bpm with the petals words after the weak sections were fixed; the notes do not name this file.",
+     "seconds": 66.8
+    }
+   ]
+  },
+  {
+   "id": "ember-prompt-worlds",
+   "title": "Ember: worlds and story",
+   "date": "2026-11-29",
+   "concept": "One mask and one piece of music under different words. Six worlds were tried on a short excerpt, and all followed the mask; a world reads best when a mass can become one of its own things, such as a pool, a lantern or a medallion. A Star Is Forged then gives each section a line of story in molten metal, and naming in the words the shape the mask draws made the model draw that shape.",
+   "films": [
+    {
+     "id": "ember_forge",
+     "title": "A Star Is Forged",
+     "note": "Molten metal throughout with one story line per section; the best agreement with the mask of any version.",
+     "seconds": 66.8
+    },
+    {
+     "id": "ember_120",
+     "title": "Ember: A Star Is Forged (as ember_120)",
+     "note": "The same file as A Star Is Forged, under the name of its composition.",
+     "seconds": 66.8
+    },
+    {
+     "id": "ember_cyber_preview",
+     "title": "A Star Is Forged, cyberpunk sound",
+     "note": "The forge film with a harder sound kit laid under it; the picture was not rendered again.",
+     "seconds": 66.8
+    },
+    {
+     "id": "ember_forge_inkmolten",
+     "title": "Ember: ink and molten, no story",
+     "note": "Ink in the quiet sections and molten metal in the builds and drops; the world changes cleanly.",
+     "seconds": 66.8
+    },
+    {
+     "id": "ember_120_inkmolten",
+     "title": "Ember: ink and molten (as ember_120)",
+     "note": "The same file as the ink and molten film, under another name.",
+     "seconds": 66.8
+    },
+    {
+     "id": "ember_prompts_molten",
+     "title": "Ember prompt world: molten metal",
+     "note": "Glowing pools with ripples on black stone; the best follower of the mask.",
+     "seconds": 22.8
+    },
+    {
+     "id": "ember_prompts_ink",
+     "title": "Ember prompt world: ink",
+     "note": "Clusters of luminous orbs and tendrils in black water; no objects.",
+     "seconds": 22.8
+    },
+    {
+     "id": "ember_prompts_lanterns",
+     "title": "Ember prompt world: lanterns",
+     "note": "One large paper lantern per disc among many small ones.",
+     "seconds": 22.8
+    },
+    {
+     "id": "ember_prompts_embroidery",
+     "title": "Ember prompt world: embroidery",
+     "note": "Jewelled gold medallions and flowers in metal thread; the busiest background.",
+     "seconds": 22.8
+    },
+    {
+     "id": "ember_prompts_petals",
+     "title": "Ember prompt world: petals",
+     "note": "Flowers on black earth, close to macro photography.",
+     "seconds": 22.8
+    },
+    {
+     "id": "ember_prompts_embers",
+     "title": "Ember prompt world: embers",
+     "note": "A campfire in the middle throughout; the mask changes its size, not the scene.",
+     "seconds": 22.8
+    }
+   ]
+  },
+  {
+   "id": "six-studies",
+   "title": "Six studies: music, motion, story",
+   "date": "2026-11-29",
+   "concept": "Six short pieces, each with its own instrumental, its own kind of organic motion in the mask (a flock, dividing cells, branches, a spiral, a growing colony) and its own story in the words. The story carried in every film. Organic motion reads when its bodies are large and few; crowds of small bodies are replaced by the model's own crowd. Each study exists with three soundtracks: recorded instruments, the first synthesised kit, and a generated orchestral track with the mask timed to its drums.",
+   "films": [
+    {
+     "id": "study_kintsugi",
+     "title": "Kintsugi",
+     "note": "Gold runs into the cracks of a black bowl, in 3/4. The best study overall. Soundtrack on recorded instruments.",
+     "seconds": 35.8
+    },
+    {
+     "id": "study_murmuration",
+     "title": "Murmuration",
+     "note": "A shoal of golden fish in black water, in 7/8; clusters become large fish. Soundtrack on recorded instruments.",
+     "seconds": 41.3
+    },
+    {
+     "id": "study_mitosis",
+     "title": "Mitosis",
+     "note": "One cell divides into a colony and fuses into a heart, in 5/4; read up to eight cells. Soundtrack on recorded instruments.",
+     "seconds": 42.8
+    },
+    {
+     "id": "study_lanterns",
+     "title": "Lantern Wheel",
+     "note": "Lanterns join a spiral; read while few, lost when many. Soundtrack on recorded instruments.",
+     "seconds": 41.8
+    },
+    {
+     "id": "study_lichen",
+     "title": "Lichen",
+     "note": "Moss overruns a stone and dies back, very slowly, in green; the smoothest film. Soundtrack on recorded instruments.",
+     "seconds": 38.8
+    },
+    {
+     "id": "study_reef",
+     "title": "Reef",
+     "note": "Coral branches into a reef over a 3+3+2 drum pattern; it grows with the mask but keeps its own form. Soundtrack on recorded instruments.",
+     "seconds": 53.6
+    },
+    {
+     "id": "orch_kintsugi",
+     "title": "Kintsugi, generated track",
+     "note": "Mask timed to the drums of a generated orchestral track.",
+     "seconds": 35.8
+    },
+    {
+     "id": "orch_murmuration",
+     "title": "Murmuration, generated track",
+     "note": "Mask timed to the drums of a generated orchestral track.",
+     "seconds": 41.3
+    },
+    {
+     "id": "orch_mitosis",
+     "title": "Mitosis, generated track",
+     "note": "Mask timed to the drums of a generated orchestral track.",
+     "seconds": 42.8
+    },
+    {
+     "id": "orch_lanterns",
+     "title": "Lantern Wheel, generated track",
+     "note": "Mask timed to the drums of a generated orchestral track.",
+     "seconds": 41.8
+    },
+    {
+     "id": "orch_lichen",
+     "title": "Lichen, generated track",
+     "note": "Mask timed to the drums of a generated orchestral track.",
+     "seconds": 38.8
+    },
+    {
+     "id": "orch_reef",
+     "title": "Reef, generated track",
+     "note": "Mask timed to the drums of a generated orchestral track.",
+     "seconds": 53.6
+    },
+    {
+     "id": "study_kintsugi_synth",
+     "title": "Kintsugi, first soundtrack",
+     "note": "Same picture with the first synthesised soundtrack.",
+     "seconds": 35.8
+    },
+    {
+     "id": "study_murmuration_synth",
+     "title": "Murmuration, first soundtrack",
+     "note": "Same picture with the first synthesised soundtrack.",
+     "seconds": 41.3
+    },
+    {
+     "id": "study_mitosis_synth",
+     "title": "Mitosis, first soundtrack",
+     "note": "Same picture with the first synthesised soundtrack.",
+     "seconds": 42.8
+    },
+    {
+     "id": "study_lanterns_synth",
+     "title": "Lantern Wheel, first soundtrack",
+     "note": "Same picture with the first synthesised soundtrack.",
+     "seconds": 41.8
+    },
+    {
+     "id": "study_lichen_synth",
+     "title": "Lichen, first soundtrack",
+     "note": "Same picture with the first synthesised soundtrack.",
+     "seconds": 38.8
+    },
+    {
+     "id": "study_reef_synth",
+     "title": "Reef, first soundtrack",
+     "note": "Same picture with the first synthesised soundtrack.",
+     "seconds": 53.6
+    }
+   ]
+  },
+  {
+   "id": "deep-time",
+   "title": "Deep Time",
+   "date": "2026-11-30",
+   "concept": "The six studies retold as time-lapses of emergence, growth and death: a year, a lifetime or thousands of years in under a minute. In the first pass only the words changed, and growth read but death did not. In the second the mask itself is born small and dies, and death read. The third adds an empty, dark opening so each subject appears out of nothing. The mask sets how much there is; the words set what it is.",
+   "films": [
+    {
+     "id": "time_murmuration",
+     "title": "The Hive",
+     "note": "A year in the life of a honeybee colony; bees stand in for the fish. Third pass, with the dark opening.",
+     "seconds": 41.3
+    },
+    {
+     "id": "time_mitosis",
+     "title": "A Lifetime",
+     "note": "A human life from its first cell to its last heartbeat. Third pass, with the dark opening.",
+     "seconds": 42.8
+    },
+    {
+     "id": "time_kintsugi",
+     "title": "The Ginkgo",
+     "note": "The life of one ginkgo tree; the branching mask becomes a tree. Third pass, with the dark opening.",
+     "seconds": 35.8
+    },
+    {
+     "id": "time_lanterns",
+     "title": "The City",
+     "note": "The rise and fall of a city seen from above at night. Third pass, with the dark opening.",
+     "seconds": 41.8
+    },
+    {
+     "id": "time_lichen",
+     "title": "After the Ice",
+     "note": "A forest growing and dying on bare rock, seen from above. Third pass, with the dark opening.",
+     "seconds": 38.8
+    },
+    {
+     "id": "time_reef",
+     "title": "The Reef",
+     "note": "The life of a coral reef over five thousand years. Third pass, with the dark opening.",
+     "seconds": 53.6
+    },
+    {
+     "id": "time_murmuration_v2",
+     "title": "The Hive, second pass",
+     "note": "The mask is born small and dies with the story.",
+     "seconds": 41.3
+    },
+    {
+     "id": "time_mitosis_v2",
+     "title": "A Lifetime, second pass",
+     "note": "The mask is born small and dies with the story.",
+     "seconds": 42.8
+    },
+    {
+     "id": "time_kintsugi_v2",
+     "title": "The Ginkgo, second pass",
+     "note": "The mask is born small and dies with the story.",
+     "seconds": 35.8
+    },
+    {
+     "id": "time_lanterns_v2",
+     "title": "The City, second pass",
+     "note": "The mask is born small and dies with the story.",
+     "seconds": 41.8
+    },
+    {
+     "id": "time_lichen_v2",
+     "title": "After the Ice, second pass",
+     "note": "The mask is born small and dies with the story.",
+     "seconds": 38.8
+    },
+    {
+     "id": "time_reef_v2",
+     "title": "The Reef, second pass",
+     "note": "The mask is born small and dies with the story.",
+     "seconds": 53.6
+    },
+    {
+     "id": "time_murmuration_v1",
+     "title": "The Hive, first pass",
+     "note": "Same mask as the study; only the words changed.",
+     "seconds": 41.3
+    },
+    {
+     "id": "time_mitosis_v1",
+     "title": "A Lifetime, first pass",
+     "note": "Same mask as the study; only the words changed.",
+     "seconds": 42.8
+    },
+    {
+     "id": "time_kintsugi_v1",
+     "title": "The Ginkgo, first pass",
+     "note": "Same mask as the study; only the words changed.",
+     "seconds": 35.8
+    },
+    {
+     "id": "time_lanterns_v1",
+     "title": "The City, first pass",
+     "note": "Same mask as the study; only the words changed.",
+     "seconds": 41.8
+    },
+    {
+     "id": "time_lichen_v1",
+     "title": "After the Ice, first pass",
+     "note": "Same mask as the study; only the words changed.",
+     "seconds": 38.8
+    },
+    {
+     "id": "time_reef_v1",
+     "title": "The Reef, first pass",
+     "note": "Same mask as the study; only the words changed.",
+     "seconds": 53.6
+    }
+   ]
+  },
+  {
+   "id": "long-prompts",
+   "title": "Long prompts, trained shape",
+   "date": "2026-11-30",
+   "concept": "The Deep Time films again with only the words changed: about 85 words a section, written in the order of the prompts the model was trained on (setting, subject with concrete details, framing, actions as First and Then, camera, background, look). The films are much richer, and emergence is solved in four of them: one cell, one seed, one campfire, one coral bud. Agreement with the mask stayed about the same.",
+   "films": [
+    {
+     "id": "hive_long",
+     "title": "The Hive, long prompts",
+     "note": "Second version: the dark scene names only darkness and the swarm scatters across the whole frame.",
+     "seconds": 41.3
+    },
+    {
+     "id": "hive_long_v1",
+     "title": "The Hive, long prompts, first version",
+     "note": "Much richer than the short-prompt film; the swarm leaves as a hanging column.",
+     "seconds": 41.3
+    },
+    {
+     "id": "long_kintsugi",
+     "title": "The Ginkgo, long prompts",
+     "note": "Three hundred years of one ginkgo tree; the most complete arc of the six.",
+     "seconds": 35.8
+    },
+    {
+     "id": "long_lichen",
+     "title": "After the Ice, long prompts",
+     "note": "Clear arc with a strong opening and ending.",
+     "seconds": 38.8
+    },
+    {
+     "id": "long_mitosis",
+     "title": "A Lifetime, long prompts",
+     "note": "Reworked: the colony as eight large cells, and eight cells drawn.",
+     "seconds": 42.8
+    },
+    {
+     "id": "long_mitosis_v1",
+     "title": "A Lifetime, long prompts, first version",
+     "note": "Before the colony was redrawn as eight large cells.",
+     "seconds": 42.8
+    },
+    {
+     "id": "long_reef",
+     "title": "The Reef, long prompts",
+     "note": "Reworked in coral orange words and mask colour: no drift to violet, weaker bleached ending.",
+     "seconds": 53.6
+    },
+    {
+     "id": "long_reef_v1",
+     "title": "The Reef, long prompts, first version",
+     "note": "The reef's pink drifted to violet.",
+     "seconds": 53.6
+    },
+    {
+     "id": "long_lanterns",
+     "title": "The City, long prompts",
+     "note": "Reworked with about eight larger lights and separate round bonfires; many fires, placed by the model.",
+     "seconds": 41.8
+    },
+    {
+     "id": "long_lanterns_v1",
+     "title": "The City, long prompts, first version",
+     "note": "The spiral was drawn as spokes.",
+     "seconds": 41.8
+    }
+   ]
+  },
+  {
+   "id": "nature-time-lapses",
+   "title": "Six nature time-lapses",
+   "date": "2026-11-30",
+   "concept": "Six new time-lapses from nature, each with a colour theme (a dark ground and three shape colours) and a mask drawn in those colours, so the model is told where each colour goes as well as where each shape goes. Colour in the mask is followed: a pink flower on green pads, orange fire on a green canopy, a green chrysalis turning to orange wings. Each has its own sparse arrangement for strings and soft percussion.",
+   "films": [
+    {
+     "id": "nature_lotus",
+     "title": "Lotus Pond",
+     "note": "Green leaves spread, a pink flower opens on them, and the pond empties.",
+     "seconds": 42.8
+    },
+    {
+     "id": "nature_wildfire",
+     "title": "Wildfire",
+     "note": "A canopy grows, burns, turns to ash, and one shoot comes up. The strongest story of the six.",
+     "seconds": 44.8
+    },
+    {
+     "id": "nature_dandelion",
+     "title": "Dandelion",
+     "note": "A bud, a yellow flower, a white seed head, and seeds on the wind. The clearest colour change.",
+     "seconds": 41.8
+    },
+    {
+     "id": "nature_monarch",
+     "title": "Monarch",
+     "note": "A green chrysalis becomes an orange butterfly, then a flight of them.",
+     "seconds": 44.8
+    },
+    {
+     "id": "nature_fairy_ring",
+     "title": "Fairy Ring",
+     "note": "Threads in the soil, a ring of amber caps around moss, spores, decay.",
+     "seconds": 44.8
+    },
+    {
+     "id": "nature_glacier",
+     "title": "Glacier",
+     "note": "Snow gathers, ice advances down valleys, and melts to a teal lake; the cool colours held.",
+     "seconds": 42.8
+    }
+   ]
+  },
+  {
+   "id": "animal-relay",
+   "title": "A relay of animals",
+   "date": "2026-11-30",
+   "concept": "The nature films again with animals added through the words alone, one creature per section handing on to the next, prey to predator. Animals appear when each is described large, as the subject, and placed on a body the mask already draws; those named only at the edge of the frame were dropped. The relay reads by replacement, since the model never draws the strike itself. The reworks came from the observation that interest lies in repeating shapes and patterns.",
+   "films": [
+    {
+     "id": "nature_lotus_relay3",
+     "title": "Lotus Pond, relay 3 (silver strider)",
+     "note": "A large held silver disc in the mask on each note gives bright ripples round the water strider.",
+     "seconds": 42.8
+    },
+    {
+     "id": "nature_lotus_relay3_small",
+     "title": "Lotus Pond, relay 3, small disc",
+     "note": "The try with a small swelling disc, which gave no rings.",
+     "seconds": 42.8
+    },
+    {
+     "id": "nature_lotus_relay2",
+     "title": "Lotus Pond, relay 2",
+     "note": "The water strider is the subject of the opening; it appears, but faint.",
+     "seconds": 42.1
+    },
+    {
+     "id": "nature_lotus_relay",
+     "title": "Lotus Pond, relay 1",
+     "note": "First relay pass; the water strider was dropped.",
+     "seconds": 42.1
+    },
+    {
+     "id": "nature_fairy_ring_relay2",
+     "title": "Fairy Ring, relay 2 (large animals)",
+     "note": "Springtail, beetle, toad and moth as large characters; the captures themselves are not drawn.",
+     "seconds": 44.8
+    },
+    {
+     "id": "nature_fairy_ring_relay",
+     "title": "Fairy Ring, relay 1",
+     "note": "The first relay test: each creature appears, but small.",
+     "seconds": 44.8
+    },
+    {
+     "id": "nature_monarch_relay2",
+     "title": "Monarch, relay 2",
+     "note": "Reworked second half: monarchs only, wings flat, and an oriole at the roost.",
+     "seconds": 44.1
+    },
+    {
+     "id": "nature_monarch_relay",
+     "title": "Monarch, relay 1",
+     "note": "First relay pass.",
+     "seconds": 44.1
+    },
+    {
+     "id": "nature_glacier_relay2",
+     "title": "Glacier, relay 2",
+     "note": "Reworked second half: a ring of musk oxen and a seal on a round floe.",
+     "seconds": 42.6
+    },
+    {
+     "id": "nature_glacier_relay",
+     "title": "Glacier, relay 1",
+     "note": "First relay pass.",
+     "seconds": 42.6
+    },
+    {
+     "id": "nature_wildfire_relay2",
+     "title": "Wildfire, relay 2",
+     "note": "Squirrel, egrets and hawk all appear now; the fire is smaller and follows the mask less.",
+     "seconds": 44.3
+    },
+    {
+     "id": "nature_wildfire_relay",
+     "title": "Wildfire, relay 1",
+     "note": "First relay pass; the squirrel and hawk were dropped.",
+     "seconds": 44.3
+    },
+    {
+     "id": "nature_dandelion_relay",
+     "title": "Dandelion, relay",
+     "note": "The most complete relay; it needed only one pass.",
+     "seconds": 41.1
+    }
+   ]
+  },
+  {
+   "id": "pattern-and-model",
+   "title": "Pattern and model",
+   "date": "2026-11-30",
+   "concept": "The framing of the whole project: the human paints the patterns and sequences, the model chooses how to fill the space, and the pull between them is the art. Each film imposes one clear repeated pattern and names it in the words. Repeated round shapes are kept and dressed as umbrellas, skirts and jellyfish; where the pattern runs out the model overfills or changes the view; one spiral was read five ways.",
+   "films": [
+    {
+     "id": "tension_umbrellas",
+     "title": "Umbrellas",
+     "note": "The reference piece, left unchanged: a rain shower over a city square seen from above.",
+     "seconds": 44.8
+    },
+    {
+     "id": "tension_whirling",
+     "title": "Whirling",
+     "note": "Second version: each dancer's body described and the view tilted, so they are people and not discs.",
+     "seconds": 44.8
+    },
+    {
+     "id": "tension_whirling_v1",
+     "title": "Whirling, first version",
+     "note": "The ring of dancers read as discs, with standing dancers at the end.",
+     "seconds": 44.8
+    },
+    {
+     "id": "tension_hands",
+     "title": "Hands",
+     "note": "Second version: faster, with a new frenzy section; the five-lobed shape becomes an open hand.",
+     "seconds": 44.8
+    },
+    {
+     "id": "tension_hands_v1",
+     "title": "Hands, first version",
+     "note": "The hand was drawn as skin and not clay.",
+     "seconds": 43.6
+    },
+    {
+     "id": "tension_spiral",
+     "title": "One Spiral, Five Lives",
+     "note": "Second version: each spiral is found inside the next (fern, shell, storm, galaxy, fern).",
+     "seconds": 41.8
+    },
+    {
+     "id": "tension_spiral_v1",
+     "title": "One Spiral, Five Lives, first version",
+     "note": "One spiral arm read five ways.",
+     "seconds": 42.8
+    },
+    {
+     "id": "tension_jellyfish",
+     "title": "Jellyfish",
+     "note": "Second version: one crimson jellyfish given real area in the mask among the pastel ones.",
+     "seconds": 42.8
+    },
+    {
+     "id": "tension_jellyfish_v1",
+     "title": "Jellyfish, first version",
+     "note": "A disc that swells on each drum beat, read as a swimming bell.",
+     "seconds": 42.8
+    },
+    {
+     "id": "tension_fireflies",
+     "title": "Fireflies",
+     "note": "Final version: a light runs round a ring of eight places and the film follows its position.",
+     "seconds": 44.8
+    },
+    {
+     "id": "tension_fireflies_ring",
+     "title": "Fireflies, whole ring lit",
+     "note": "The try where the whole ring lit up instead of the running light.",
+     "seconds": 44.8
+    },
+    {
+     "id": "tension_fireflies_v1",
+     "title": "Fireflies, first version",
+     "note": "The shared flash follows the mask but the scattered flashes are mostly lost.",
+     "seconds": 44.1
+    }
+   ]
+  },
+  {
+   "id": "overnight-gallery",
+   "title": "Overnight gallery",
+   "date": "2026-11-30",
+   "concept": "Twenty-four films made in one unattended overnight run: fourteen new patterns, and ten re-fillings that keep the mask and music of an earlier piece and change only the words. Round things in a ring are still the model's strongest ground, people appear when each has a mask body of their own, and a re-filling changes the film completely while the rhythm stays. Left to choose its own subject, the model makes small glossy objects on a dark table and no story.",
+   "films": [
+    {
+     "id": "g_garden",
+     "title": "Sequencer Garden",
+     "note": "New pattern. Frogs on lily pads and pink lotus flowers switch on in turn, then the pond empties to one frog on one pad.",
+     "seconds": 38.8
+    },
+    {
+     "id": "g_two_tempos",
+     "title": "Two Tempos",
+     "note": "New pattern. A silver school and one crimson fish, clearly two different things, with the red one large and among the school at the strike.",
+     "seconds": 31.3
+    },
+    {
+     "id": "g_water_ballet",
+     "title": "Water Ballet",
+     "note": "New pattern. Swimmers in red caps form a ring round a light, seen from above; the ring holds for the whole middle of the film.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_drum_circle",
+     "title": "Drum Circle",
+     "note": "New pattern. A ring of drumheads round a fire, with hands and drummers' heads seen from above.",
+     "seconds": 38.8
+    },
+    {
+     "id": "g_duet",
+     "title": "Duet",
+     "note": "New pattern. A woman in red and a man in white circle, embrace in amber light, and walk apart.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_bubbles",
+     "title": "Bubbles",
+     "note": "New pattern. Iridescent soap bubbles gather, and one red balloon rises through them and is left alone.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_chorus",
+     "title": "Chorus",
+     "note": "New pattern. One singer with a candle, then three, then a full choir under a red window, then one candle.",
+     "seconds": 42.8
+    },
+    {
+     "id": "g_generations",
+     "title": "Generations",
+     "note": "New pattern. A child's face behind a candle, an older face, a grey-haired woman, and a small child again.",
+     "seconds": 42.8
+    },
+    {
+     "id": "g_tree_rings",
+     "title": "Tree Rings",
+     "note": "New pattern. The cut end of a log grows from a small disc to a wide face of rings, then darkens to a grey stump.",
+     "seconds": 42.8
+    },
+    {
+     "id": "g_eclipse",
+     "title": "Eclipse",
+     "note": "New pattern. A yellow sun, a crescent, a black disc with a white corona, and a thin returning edge.",
+     "seconds": 42.8
+    },
+    {
+     "id": "g_rain",
+     "title": "Rain on a Pond",
+     "note": "New pattern. Orange koi under rings of rain, with a downpour of streaks in the third section.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_potter",
+     "title": "Potter's Wheel",
+     "note": "New pattern. Two hands shape a wide clay bowl on a wheel, seen from above; it ends as a small lump on a dark wheel.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_eyespots",
+     "title": "Eyespots",
+     "note": "New pattern. The peacock and the single glowing eye are striking; the owl never appeared in the sampled frames.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_branching",
+     "title": "Branching",
+     "note": "New pattern. A glowing tree and a green leaf read well; the lightning became a tree at once and the delta is a single river.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_balloons",
+     "title": "Balloons",
+     "note": "Re-filling of Umbrellas. The Umbrellas rhythm as glowing red and yellow balloons over dark ground.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_poppies",
+     "title": "Night Poppies",
+     "note": "Re-filling of Umbrellas. Red poppies open first, yellow flowers join, and the peak is a crowded meadow with white daisies.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_choice_discs",
+     "title": "The Model's Choice: Discs",
+     "note": "Re-filling of Umbrellas. With the subject left open, the model made glossy red and yellow sweets, or small tomatoes, on a dark table.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_feast",
+     "title": "The Feast",
+     "note": "Re-filling of Whirling. White plates gather in a ring round a red bowl, hands reach in, and it ends by candlelight.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_orrery",
+     "title": "Orrery",
+     "note": "Re-filling of Whirling. Grey cratered moons gather round a red star, shrink to beads on a ring, and drift apart.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_choice_ring",
+     "title": "The Model's Choice: Ring",
+     "note": "Re-filling of Whirling. With the subject left open, the model made white balls round a red ball, then glowing white discs.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_spotlight",
+     "title": "Spotlight",
+     "note": "Re-filling of Fireflies. Pools of amber light with one dancer in each, a full ring of lights and dancers, then one figure alone on a dark stage.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_juggler",
+     "title": "Juggler",
+     "note": "Re-filling of Fireflies. Glowing green and yellow balls with hands beneath; they look hung on strings more than thrown.",
+     "seconds": 44.8
+    },
+    {
+     "id": "g_parachutes",
+     "title": "Parachutes",
+     "note": "Re-filling of Jellyfish. Pale canopies seen from above with crimson ones among them, ending on a single red parachute.",
+     "seconds": 42.8
+    },
+    {
+     "id": "g_starfish",
+     "title": "Starfish",
+     "note": "Re-filling of Hands. The five-lobed hand shape became an orange starfish; the circle became orange shells round a white starfish.",
+     "seconds": 44.8
+    }
+   ]
+  }
+ ]
+}

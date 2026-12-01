@@ -1,0 +1,24 @@
+FastFrames Art Machine: personal use licence
+
+Copyright (c) 2026 the FastFrames Art Machine author. All rights reserved.
+
+This licence covers the code in artmachine/, the agent skill in .claude/skills/ and the example composition
+files in examples/ ("the Software"). It does not cover Apple's FastFrames code or weights, the Wan 2.1 or Causal
+Forcing++ weights, GarageBand's sound library, or any other third-party part. Those are under their owners'
+terms: see LICENSES.md.
+
+You may:
+
+1. use the Software on your own computer to make art for yourself;
+2. change the Software for your own use.
+
+You may not:
+
+1. use the Software, or a changed copy of it, for a commercial purpose, or to provide a paid service;
+2. sell, sublicense or redistribute the Software, or a changed copy of it, without the author's written
+   permission;
+3. remove this notice or LICENSES.md from a copy.
+
+The Software is provided "as is", without warranty of any kind, express or implied, including the warranties of
+merchantability, fitness for a particular purpose and non-infringement. In no event is the author liable for
+any claim, damages or other liability arising from the Software or its use.

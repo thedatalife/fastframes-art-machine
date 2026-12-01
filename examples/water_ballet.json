@@ -1,0 +1,754 @@
+{
+ "name": "water_ballet",
+ "title": "Water Ballet",
+ "about": "synchronised swimmers forming a ring, a wheel and a flower",
+ "pattern": "A ring of discs that steps round on each beat, three then six then eight, with a five-lobed gold shape that opens at the centre on the tambourine.",
+ "theme": "",
+ "bpm": 80,
+ "steps": 16,
+ "key": 33,
+ "kit": "orchestra",
+ "arrangement": {
+  "kick": "deep",
+  "snare": "tambourine",
+  "bass": "pizz",
+  "lead": "octaves"
+ },
+ "soft": 14,
+ "blend": 1,
+ "tail": 3,
+ "lead": 0.0625,
+ "bed": null,
+ "levels": {
+  "kick": 0.5,
+  "snare": 0.3,
+  "hat": 0.4,
+  "bass": 0.8,
+  "lead": 0.7
+ },
+ "worlds": [
+  {
+   "name": "scene",
+   "text": "",
+   "action": ""
+  }
+ ],
+ "sections": [
+  {
+   "name": "One swimmer",
+   "bars": 2,
+   "patternBars": 1,
+   "level": 0.7,
+   "band": [
+    240,
+    232,
+    220
+   ],
+   "tones": [
+    [
+     215,
+     40,
+     50
+    ],
+    [
+     245,
+     200,
+     90
+    ]
+   ],
+   "ground": [
+    4,
+    20,
+    24
+   ],
+   "world": "scene",
+   "colours": "pale skin and white, bright red, golden yellow",
+   "moment": "A dark swimming pool at night, seen from above at a steep angle. One synchronised swimmer floats on her back in the centre of the frame, a person with arms stretched wide, a bright red swimming cap, legs kicking, pale against dark teal water. First, she spreads her arms and legs into a star. Then, she turns slowly on the surface, making a circle of white water around her. The camera holds perfectly still. Underwater light on dark teal water, bubbles, sharp detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 14
+     }
+    ],
+    "lead": []
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.36,
+     "decay": 0.5,
+     "count": 1,
+     "spread": 0,
+     "hold": 0,
+     "step": 0,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "born": 3,
+   "life": [
+    0.5,
+    0.9
+   ]
+  },
+  {
+   "name": "Three",
+   "bars": 3,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    240,
+    232,
+    220
+   ],
+   "tones": [
+    [
+     215,
+     40,
+     50
+    ],
+    [
+     245,
+     200,
+     90
+    ]
+   ],
+   "ground": [
+    4,
+    20,
+    24
+   ],
+   "world": "scene",
+   "colours": "pale skin and white, bright red, golden yellow",
+   "moment": "A dark swimming pool at night, seen from above at a steep angle. Three synchronised swimmers float in a triangle, three people each with arms stretched wide, a bright red swimming cap, legs kicking, pale against dark teal water. First, they link hands and turn. Then, they let go, swim one place round the circle and link again, exactly together. The camera holds perfectly still. Underwater light on dark teal water, bubbles, sharp detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 8
+     },
+     {
+      "step": 8,
+      "pitch": 5,
+      "len": 8
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 7,
+      "len": 16
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.28,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.5,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   }
+  },
+  {
+   "name": "The wheel",
+   "bars": 5,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    240,
+    232,
+    220
+   ],
+   "tones": [
+    [
+     215,
+     40,
+     50
+    ],
+    [
+     245,
+     200,
+     90
+    ]
+   ],
+   "ground": [
+    4,
+    20,
+    24
+   ],
+   "world": "scene",
+   "colours": "pale skin and white, bright red, golden yellow",
+   "moment": "A dark swimming pool at night, seen from above at a steep angle. Eight synchronised swimmers float in a wide ring, eight people each with arms stretched wide, a bright red swimming cap, legs kicking, feet pointing to the centre like the spokes of a wheel on dark teal water. First, the wheel of swimmers turns one place round on every beat. Then, they raise their arms together and a flower of golden yellow light opens in the centre of the ring. The camera holds perfectly still. Underwater light on dark teal water, bubbles, sharp detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 8
+     },
+     {
+      "step": 8,
+      "pitch": 7,
+      "len": 8
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 12,
+      "len": 8
+     },
+     {
+      "step": 8,
+      "pitch": 15,
+      "len": 8
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.22,
+     "decay": 0.5,
+     "count": 8,
+     "spread": 0.72,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "gate",
+     "shape": "flower",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.4,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0.8,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 2
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "impact": true
+  },
+  {
+   "name": "Under",
+   "bars": 4,
+   "patternBars": 1,
+   "level": 0.6,
+   "band": [
+    120,
+    116,
+    110
+   ],
+   "tones": [
+    [
+     108,
+     20,
+     25
+    ],
+    [
+     122,
+     100,
+     45
+    ]
+   ],
+   "ground": [
+    4,
+    20,
+    24
+   ],
+   "world": "scene",
+   "colours": "pale skin and white, bright red, golden yellow",
+   "moment": "A dark swimming pool late at night, seen from above at a steep angle. Three swimmers float close together, small in the middle of wide dark teal water. First, they turn once more, slowly. Then, they sink under the surface one by one and the water goes still. The camera holds perfectly still. Dim light fading on dark water, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 14
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 7,
+      "len": 16
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.28,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.5,
+     "hold": 0,
+     "step": 0.25,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "life": [
+    1,
+    0.3
+   ]
+  }
+ ]
+}

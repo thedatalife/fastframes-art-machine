@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collection · FastFrames Art Machine</title>
+<meta name="description" content="Every film made with the FastFrames Art Machine, grouped by the experiment it came from.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2307090d'/%3E%3Ccircle cx='6' cy='7' r='4' fill='%23d73237'/%3E%3Ccircle cx='11' cy='10' r='3' fill='%23f5c83c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="site.css">
+<style>
+.index { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.index a { text-decoration: none; color: var(--fg); font-size: 13px; background: var(--panel); border: 1px solid var(--line); border-radius: 99px; padding: 4px 12px; }
+.index a:hover { border-color: var(--accent); } .index a span { color: var(--dim); margin-left: 6px; font: 12px "JetBrains Mono", monospace; }
+.tools { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 18px; }
+.tools input { font: inherit; color: var(--fg); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; min-width: 0; flex: 1 1 220px; max-width: 360px; }
+.group { margin-top: 64px; scroll-margin-top: 64px; }
+.group h2 { margin-top: 6px; }
+.group .meta { font: 12px "JetBrains Mono", monospace; color: var(--dim); }
+.films { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px 12px; margin-top: 18px; }
+.film { min-width: 0; }
+.film .shot { position: relative; aspect-ratio: 512 / 296; border-radius: 9px; overflow: hidden; background: #000; border: 1px solid var(--line); display: block; width: 100%; padding: 0; cursor: pointer; }
+.film .shot img, .film .shot video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.film .shot::after { content: "▶"; position: absolute; right: 8px; bottom: 6px; font-size: 13px; color: #fff; text-shadow: 0 0 6px #000; opacity: 0.85; }
+.film .shot.playing::after { content: none; }
+.film .shot:hover { border-color: var(--accent); }
+.film .secs { position: absolute; left: 8px; bottom: 6px; font: 600 11px "JetBrains Mono", monospace; color: #fff; text-shadow: 0 0 5px #000, 0 0 2px #000; }
+.film .shot.playing .secs { display: none; }
+.film h3 { font: 600 14px Inter, sans-serif; margin-top: 7px; }
+.film p { font-size: 12.5px; line-height: 1.4; color: var(--dim); margin: 2px 0 0; }
+.film[hidden], .group[hidden] { display: none; }
+.film.wide { grid-column: span 2; }
+@media (max-width: 560px) { .films { grid-template-columns: repeat(2, minmax(0, 1fr)); } .film.wide { grid-column: span 2; } }
+</style>
+</head>
+<body>
+<nav class="site" aria-label="Site"><div>
+  <a class="brand" href="index.html">FastFrames <b>Art Machine</b></a>
+  <a href="index.html">How it works</a>
+  <a href="umbrellas.html">Umbrellas, taken apart</a>
+  <a href="collection.html" aria-current="page">Collection</a>
+  <a href="museum.html">Museum</a>
+  <a href="start.html">Get started</a>
+  <a href="https://github.com/thedatalife/fastframes-art-machine">GitHub</a>
+</div></nav>
+<main>
+<header>
+  <div class="eyebrow">The collection</div>
+  <h1>Every film, by experiment</h1>
+  <p class="lede" id="lede">Nothing is left out: the first tests, the dead ends and the pieces that worked, in the order we made them.</p>
+  <p>Each group asked one question of the model. The films are the answers, kept as they came out. Later groups build on what earlier ones found, so reading down the page is reading the method being discovered. Select a film to play it; the newest groups are at the bottom.</p>
+  <div class="tools"><input id="find" type="search" placeholder="Find a film by name" aria-label="Find a film by name"><span class="note" id="count"></span></div>
+  <div class="index" id="index" aria-label="Experiment groups"></div>
+</header>
+<div id="groups"></div>
+<footer>
+  <p>All films were rendered at 832 × 480 on a MacBook and are shown here at reduced size. A personal, non-commercial art project made with Apple's FastFrames-S research model; not affiliated with or endorsed by Apple.</p>
+</footer>
+</main>
+<script type="module">
+const $ = (id) => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+const data = await (await fetch('collection.json')).json();
+const total = data.groups.reduce((a, g) => a + g.films.length, 0), minutes = Math.round(data.groups.reduce((a, g) => a + g.films.reduce((b, f) => b + f.seconds, 0), 0) / 60);
+$('lede').textContent = `${total} films in ${data.groups.length} experiments, about ${Math.floor(minutes / 60)} hours ${minutes % 60} minutes in all. Nothing is left out: the first tests, the dead ends and the pieces that worked, in the order we made them.`;
+let current = null;
+function play(shot, film) {
+  if (current && current !== shot) stop(current);
+  if (shot.classList.contains('playing')) return;
+  const video = el('video', { src: `media/films/${film.id}.mp4`, controls: true, autoplay: true, playsInline: true });
+  video.addEventListener('click', (event) => event.stopPropagation());
+  shot.append(video); shot.classList.add('playing'); shot.closest('.film').classList.add('wide'); current = shot;
+}
+function stop(shot) { shot.querySelector('video')?.remove(); shot.classList.remove('playing'); shot.closest('.film').classList.remove('wide'); }
+const when = (date) => new Date(`${date}T12:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+data.groups.forEach((g, n) => {
+  $('index').append(el('a', { href: `#${g.id}`, textContent: g.title }, el('span', { textContent: g.films.length })));
+  const films = el('div', { className: 'films' });
+  for (const f of g.films) {
+    const shot = el('button', { className: 'shot' }, el('img', { src: `media/posters/${f.id}.jpg`, alt: '', loading: 'lazy' }), el('span', { className: 'secs', textContent: `${Math.round(f.seconds)} s` }));
+    shot.setAttribute('aria-label', `Play ${f.title}`);
+    shot.addEventListener('click', () => play(shot, f));
+    const card = el('div', { className: 'film' }, shot, el('h3', { textContent: f.title }), ...(f.note ? [el('p', { textContent: f.note })] : []));
+    card.dataset.find = `${f.title} ${f.note || ''} ${f.id}`.toLowerCase();
+    films.append(card);
+  }
+  $('groups').append(el('section', { className: 'group', id: g.id }, el('div', { className: 'meta', textContent: `Experiment ${n + 1} of ${data.groups.length} · ${when(g.date)} · ${g.films.length} film${g.films.length > 1 ? 's' : ''}` }),
+    el('h2', { textContent: g.title }), el('p', { textContent: g.concept }), films));
+});
+$('find').addEventListener('input', () => {
+  const q = $('find').value.trim().toLowerCase();
+  let shown = 0;
+  document.querySelectorAll('.group').forEach((group) => {
+    let any = 0;
+    group.querySelectorAll('.film').forEach((card) => { card.hidden = !!q && !card.dataset.find.includes(q); any += card.hidden ? 0 : 1; });
+    group.hidden = !any; shown += any;
+  });
+  $('count').textContent = q ? `${shown} of ${total} films` : '';
+});
+if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+</script>
+</body>
+</html>

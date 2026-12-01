@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get started · FastFrames Art Machine</title>
+<meta name="description" content="Set up the FastFrames Art Machine on a Mac, hand the work to an AI agent, and fine-tune your film in a browser page.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2307090d'/%3E%3Ccircle cx='6' cy='7' r='4' fill='%23d73237'/%3E%3Ccircle cx='11' cy='10' r='3' fill='%23f5c83c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="site.css">
+<style>
+.say { background: var(--panel); border: 1px solid var(--accent); border-radius: 12px; padding: 16px 18px; margin-top: 14px; font-size: 18px; display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.say q { quotes: "“" "”"; }
+.cmd { position: relative; }
+.cmd button { position: absolute; top: 8px; right: 8px; font-size: 12px; padding: 3px 9px; }
+ol.path { padding-left: 0; list-style: none; counter-reset: s; margin: 18px 0 0; }
+ol.path > li { counter-increment: s; position: relative; padding: 0 0 22px 44px; border-left: 1px solid var(--line); margin-left: 14px; }
+ol.path > li::before { content: counter(s); position: absolute; left: -15px; top: -2px; width: 28px; height: 28px; border-radius: 50%; background: var(--panel2); border: 1px solid var(--line); font: 600 13px/28px "JetBrains Mono", monospace; text-align: center; color: var(--fg); }
+ol.path > li:last-child { border-left-color: transparent; }
+ol.path h3 { margin-bottom: 4px; }
+ol.path p { margin-top: 4px; font-size: 15px; }
+.tabs { display: flex; gap: 8px; margin-top: 18px; }
+td code { white-space: nowrap; }
+</style>
+</head>
+<body>
+<nav class="site" aria-label="Site"><div>
+  <a class="brand" href="index.html">FastFrames <b>Art Machine</b></a>
+  <a href="index.html">How it works</a>
+  <a href="umbrellas.html">Umbrellas, taken apart</a>
+  <a href="collection.html">Collection</a>
+  <a href="museum.html">Museum</a>
+  <a href="start.html" aria-current="page">Get started</a>
+  <a href="https://github.com/thedatalife/fastframes-art-machine">GitHub</a>
+</div></nav>
+<main>
+<header>
+  <div class="eyebrow">Get started</div>
+  <h1>Make your first film</h1>
+  <p class="lede">You do not need to write code. An AI agent sets the machine up, writes the film as one file, and renders it. You listen, watch, and steer.</p>
+</header>
+
+<section>
+  <h2 style="margin-top:36px">What you need</h2>
+  <div class="scroll" style="margin-top:12px"><table>
+    <tr><th>Thing</th><th>Why</th></tr>
+    <tr><td><b>A Mac with Apple silicon</b></td><td>The model runs on the Mac's own graphics chip. It was built and tested on one machine, an M5 Max with 36 GB of memory. 16 GB is the least it will try; nothing below 36 GB has been tested.</td></tr>
+    <tr><td><b>About 20 GB of free disk</b></td><td>For the model's weights, which you download once.</td></tr>
+    <tr><td><b>An AI coding agent</b></td><td>Such as Claude Code. It reads the skill that ships with the project and does the typing. You can also run every command yourself.</td></tr>
+    <tr><td><b>Chrome, Edge or Brave</b></td><td>Renders the music and the mask in the background, and shows the page where you fine-tune.</td></tr>
+    <tr><td><b>GarageBand</b> <span class="dim">(optional)</span></td><td>Its sound library gives the films real recorded strings, horns and drums. Without it, synthesized stand-ins play.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>The short way: ask your agent</h2>
+  <ol class="path">
+    <li><h3>Get the project</h3>
+      <div class="cmd"><pre>git clone https://github.com/thedatalife/fastframes-art-machine.git
+cd fastframes-art-machine</pre><button data-copy>Copy</button></div>
+    </li>
+    <li><h3>Open the folder in your agent and say</h3>
+      <div class="say"><q>Set up the Art Machine on this Mac.</q><button data-say>Copy</button></div>
+      <p>The agent checks your Mac and tells you what is missing. It asks before each download, because every download is someone else's work under its own terms. The three model downloads are about 17 GB together.</p>
+    </li>
+    <li><h3>Ask for a film</h3>
+      <div class="say"><q>Make me a film of paper boats crossing a dark lake, in a slow ring that speeds up.</q><button data-say>Copy</button></div>
+      <p>The agent writes one composition file: a short piece of music, a mask drawn from the same notes, and a few sentences per section. It checks it, renders it, and shows you the result. About four to six minutes for 30 seconds of film.</p>
+    </li>
+    <li><h3>Steer it</h3>
+      <p>Say what you want changed: <i>more boats at the peak</i>, <i>a red one in the middle</i>, <i>slower ending</i>. The agent cannot hear the music or watch motion, so tell it what you hear and see.</p>
+    </li>
+    <li><h3>Fine-tune by ear and eye</h3>
+      <div class="say"><q>Open the studio page for this film.</q><button data-say>Copy</button></div>
+      <p>The Mask Studio page opens in your browser. Play the music, move notes, change the mask's shapes and colours, and edit the words. It saves to the same file the agent wrote. Then ask for a new render.</p>
+    </li>
+  </ol>
+</section>
+
+<section>
+  <h2>The same thing by hand</h2>
+  <p>Every step is one command. Run them from the project folder. You need <a href="https://docs.astral.sh/uv/">uv</a>, git and ffmpeg first: <code>brew install uv ffmpeg</code>.</p>
+  <div class="scroll" style="margin-top:14px"><table>
+    <tr><th>Command</th><th>What it does</th></tr>
+    <tr><td><code>uv sync</code></td><td>Installs the Python packages.</td></tr>
+    <tr><td><code>uv run art-machine doctor</code></td><td>Lists what your Mac still needs, with the command that fixes each item. Run it until it says <b>Ready to make films</b>.</td></tr>
+    <tr><td><code>uv run art-machine setup-model</code></td><td>Fetches Apple's FastFrames code and applies the small patch that makes it run on a Mac. The weights are three more downloads that <code>doctor</code> prints.</td></tr>
+    <tr><td><code>uv run art-machine samples</code></td><td>Collects instrument recordings from your own GarageBand library. Nothing is downloaded.</td></tr>
+    <tr><td><code>uv run art-machine new lanterns</code></td><td>Starts a film called "lanterns" from the starter example.</td></tr>
+    <tr><td><code>uv run art-machine render lanterns</code></td><td>Checks the file, makes the music and the mask, renders the film and measures it.</td></tr>
+    <tr><td><code>uv run art-machine ui</code></td><td>Opens the Mask Studio page for fine tuning.</td></tr>
+    <tr><td><code>uv run art-machine list</code></td><td>Shows your films and the eleven examples. <code>new NAME --like umbrellas</code> starts from one of them.</td></tr>
+  </table></div>
+  <p>Your films land in the <code>workspace/films</code> folder, each with a sheet of frames beside it.</p>
+</section>
+
+<section>
+  <h2>What a film file looks like</h2>
+  <p>A film is a list of sections. Each section says how long it is, what the drums and strings play, what each instrument draws in the mask, and what the model should see there. This is one section of the starter film.</p>
+<pre>{
+ "name": "Ring of five",
+ "bars": 3,
+ "patterns": {
+   "kick":  "x.......x.......",       <span class="dim">← a bass drum on beats 1 and 3</span>
+   "snare": "....o.......o...",       <span class="dim">← a soft knock between them</span>
+   "bass":  [[0, 0, 4], [8, 5, 4]]    <span class="dim">← two plucked notes</span>
+ },
+ "mask": {
+   "kick": { "type": "masses", "count": 5, "spread": 0.62, "size": 0.3, "step": 0.5 }
+ },                                    <span class="dim">← five discs in a ring; each bass drum turns the ring half a place</span>
+ "moment": "A still pond at night, seen from directly above. Five round paper lanterns of amber
+            float large in a wide ring on black water, around a dark centre. First, the five
+            lanterns glow evenly. Then, the whole ring turns one step round on every drum beat …"
+}</pre>
+  <p>The agent's skill holds the full reference: every key of the file, the fifteen mask gestures, and what about 280 test films taught us about which masks and words the model follows. It is in <a href="https://github.com/thedatalife/fastframes-art-machine/tree/main/.claude/skills/fastframes-art-machine">the repository</a>.</p>
+</section>
+
+<section>
+  <h2>Five things that make a film work</h2>
+  <div class="scroll" style="margin-top:12px"><table>
+    <tr><th>Do this</th><th>Because</th></tr>
+    <tr><td>Paint with a few large, soft discs</td><td>The model follows masses about a third of the frame's height. It ignores thin lines, and above about eight bodies it draws a crowd.</td></tr>
+    <tr><td>Use 120, 80 or 60 beats a minute</td><td>The model draws four pictures a second. At these tempos every beat lands on a picture.</td></tr>
+    <tr><td>Say in words what the mask draws</td><td>The same count, the same colours, the same place. The mask sets the pattern; the words say what it is made of.</td></tr>
+    <tr><td>One clear subject per section</td><td>A second subject named in passing is usually dropped.</td></tr>
+    <tr><td>Open in the dark</td><td>The first subject is the one the model most easily loses. A few dark seconds let it arrive with its mask.</td></tr>
+  </table></div>
+  <p>See them at work in <a href="umbrellas.html">Umbrellas, taken apart</a>.</p>
+</section>
+
+<section>
+  <h2>Whose work you are using</h2>
+  <p>The project ships only its own code. The model is Apple's research model; its weights, the Wan 2.1 text encoder and the Causal Forcing++ generator are downloaded by you under their owners' terms. The instrument recordings are Apple's, read from your own copy of GarageBand, and must stay on your Mac. This is a personal, non-commercial art project. Read <a href="https://github.com/thedatalife/fastframes-art-machine/blob/main/LICENSES.md">LICENSES.md</a> before you download or share.</p>
+</section>
+
+<footer>
+  <p>FastFrames Art Machine is not affiliated with or endorsed by Apple.</p>
+</footer>
+</main>
+<script>
+function copy(button, text) {
+  const done = () => { const was = button.textContent; button.textContent = 'Copied'; setTimeout(() => { button.textContent = was; }, 1400); };
+  navigator.clipboard.writeText(text).then(done, () => { const r = document.createRange(); r.selectNodeContents(button.previousElementSibling); getSelection().removeAllRanges(); getSelection().addRange(r); });
+}
+document.querySelectorAll('[data-copy]').forEach((b) => b.addEventListener('click', () => copy(b, b.previousElementSibling.textContent.trim())));
+document.querySelectorAll('[data-say]').forEach((b) => b.addEventListener('click', () => copy(b, b.previousElementSibling.textContent.replace(/[“”]/g, '').trim())));
+</script>
+</body>
+</html>

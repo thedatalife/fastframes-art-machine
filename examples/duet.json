@@ -1,0 +1,705 @@
+{
+ "name": "duet",
+ "title": "Duet",
+ "about": "two dancers who circle, join and part",
+ "pattern": "Two discs, one red and one ivory, on opposite sides of a circle; each steps an eighth of the way round on its own beat. In the third section they are one disc.",
+ "theme": "",
+ "bpm": 60,
+ "steps": 12,
+ "key": 33,
+ "kit": "orchestra",
+ "arrangement": {
+  "kick": "deep",
+  "snare": "silent",
+  "bass": "bowed",
+  "lead": "violins"
+ },
+ "soft": 14,
+ "blend": 1,
+ "tail": 3,
+ "lead": 0.0625,
+ "bed": null,
+ "levels": {
+  "kick": 0.5,
+  "snare": 0.3,
+  "hat": 0.4,
+  "bass": 0.8,
+  "lead": 0.7
+ },
+ "worlds": [
+  {
+   "name": "scene",
+   "text": "",
+   "action": ""
+  }
+ ],
+ "sections": [
+  {
+   "name": "She",
+   "bars": 2,
+   "patternBars": 1,
+   "level": 0.7,
+   "band": [
+    215,
+    35,
+    45
+   ],
+   "tones": [
+    [
+     235,
+     228,
+     215
+    ],
+    [
+     245,
+     200,
+     110
+    ]
+   ],
+   "ground": [
+    9,
+    6,
+    6
+   ],
+   "world": "scene",
+   "colours": "deep red, ivory white, warm gold",
+   "moment": "A dark stage at night, seen from above at a steep angle. One dancer stands alone in a pool of light, a woman in a long dress of deep red with her arms lifted and her head turned, against a black floor. First, she raises one arm. Then, she turns once, slowly, the red dress opening around her. The camera holds perfectly still. One warm spotlight on a dark stage, sharp detail, soft motion blur, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 10
+     }
+    ],
+    "lead": []
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.34,
+     "decay": 0.5,
+     "count": 1,
+     "spread": 0,
+     "hold": 0,
+     "step": 0,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "born": 3,
+   "life": [
+    0.5,
+    0.9
+   ]
+  },
+  {
+   "name": "And he",
+   "bars": 4,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    215,
+    35,
+    45
+   ],
+   "tones": [
+    [
+     235,
+     228,
+     215
+    ],
+    [
+     245,
+     200,
+     110
+    ]
+   ],
+   "ground": [
+    9,
+    6,
+    6
+   ],
+   "world": "scene",
+   "colours": "deep red, ivory white, warm gold",
+   "moment": "A dark stage at night, seen from above at a steep angle. Two dancers face each other across a pool of light: a woman in a long dress of deep red and a man in a suit of ivory white, arms held out toward each other, on a black floor. First, she steps one pace round the circle. Then, he answers with a step of his own, and they circle each other, always opposite, never touching. The camera holds perfectly still. One warm spotlight on a dark stage, sharp detail, soft motion blur, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 6
+     },
+     {
+      "step": 6,
+      "pitch": 5,
+      "len": 6
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 7,
+      "len": 12
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.3,
+     "decay": 0.5,
+     "count": 1,
+     "spread": 0.42,
+     "hold": 0,
+     "step": 0.125,
+     "turn": 0,
+     "start": 0,
+     "tone": 0
+    },
+    "snare": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.3,
+     "decay": 0.5,
+     "count": 1,
+     "spread": 0.42,
+     "hold": 0,
+     "step": 0.125,
+     "turn": 180,
+     "start": 0,
+     "tone": 1
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   }
+  },
+  {
+   "name": "Together",
+   "bars": 4,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    215,
+    35,
+    45
+   ],
+   "tones": [
+    [
+     235,
+     228,
+     215
+    ],
+    [
+     245,
+     200,
+     110
+    ]
+   ],
+   "ground": [
+    9,
+    6,
+    6
+   ],
+   "world": "scene",
+   "colours": "deep red, ivory white, warm gold",
+   "moment": "A dark stage at night, seen from above at a steep angle. Two dancers hold each other close in the centre of a pool of warm gold light, a woman in deep red and a man in ivory white, turning as one body on a black floor. First, they spin together, the red dress wrapping around the white suit. Then, he lifts her and they turn faster, one shape of red and white. The camera holds perfectly still. One warm spotlight on a dark stage, sharp detail, soft motion blur, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 6
+     },
+     {
+      "step": 6,
+      "pitch": 7,
+      "len": 6
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 12,
+      "len": 6
+     },
+     {
+      "step": 6,
+      "pitch": 15,
+      "len": 6
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 1,
+     "spread": 0,
+     "hold": 0,
+     "step": 0,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "size",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.3,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 1
+    },
+    "lead": {
+     "type": "gate",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.14,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 1,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 2
+    }
+   },
+   "impact": true
+  },
+  {
+   "name": "Apart",
+   "bars": 4,
+   "patternBars": 1,
+   "level": 0.6,
+   "band": [
+    108,
+    18,
+    22
+   ],
+   "tones": [
+    [
+     118,
+     114,
+     108
+    ],
+    [
+     122,
+     100,
+     55
+    ]
+   ],
+   "ground": [
+    9,
+    6,
+    6
+   ],
+   "world": "scene",
+   "colours": "deep red, ivory white, warm gold",
+   "moment": "A dark stage late at night, seen from above at a steep angle. Two dancers stand far apart, small on a wide black floor: a woman in dull red and a man in ivory white, facing away from each other. First, she takes one step away. Then, he takes one step away, and the light on each of them goes out. The camera holds perfectly still. Dim light fading on a black floor, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 12
+     }
+    ],
+    "lead": []
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.26,
+     "decay": 0.5,
+     "count": 1,
+     "spread": 0.42,
+     "hold": 0,
+     "step": 0.125,
+     "turn": 0,
+     "start": 0,
+     "tone": 0
+    },
+    "snare": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.26,
+     "decay": 0.5,
+     "count": 1,
+     "spread": 0.42,
+     "hold": 0,
+     "step": 0.125,
+     "turn": 180,
+     "start": 0,
+     "tone": 1
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "life": [
+    1,
+    0.5
+   ]
+  }
+ ]
+}

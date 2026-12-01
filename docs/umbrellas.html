@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umbrellas, taken apart · FastFrames Art Machine</title>
+<meta name="description" content="An interactive walk through one film: how a composition file, a mask and a few sentences give a text-to-video model a false memory.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav class="site" aria-label="Site"><div>
+  <a class="brand" href="index.html">FastFrames <b>Art Machine</b></a>
+  <a href="index.html">How it works</a>
+  <a href="umbrellas.html" aria-current="page">Umbrellas, taken apart</a>
+  <a href="collection.html">Collection</a>
+  <a href="museum.html">Museum</a>
+  <a href="start.html">Get started</a>
+  <a href="https://github.com/thedatalife/fastframes-art-machine">GitHub</a>
+</div></nav>
+<main>
+<header>
+  <div class="eyebrow">One film, taken apart</div>
+  <h1>Umbrellas</h1>
+  <p class="lede">A text-to-video model takes only words. It has no input for a picture, a shape or a beat. We give it visual control and timing anyway, by giving it a <b>false memory</b>: four times a second we replace what it remembers drawing with a shape of our own.</p>
+  <p>This page plays one 45-second film against the mask that shaped it, and lets you open every step: the four a person or an agent curates, and the two the model generates. The film was rendered on a MacBook with Apple's FastFrames-S.</p>
+</header>
+
+<section id="explorer" aria-label="The film and its mask">
+  <div class="stage">
+    <figure>
+      <div class="frame"><canvas id="mask" width="832" height="480" aria-label="The mask at this moment"></canvas></div>
+      <figcaption><b>What the model was given.</b> The mask, drawn live from the composition file, at the model's four pictures a second.</figcaption>
+    </figure>
+    <figure>
+      <div class="frame"><video id="film" src="umbrellas.mp4" poster="poster.jpg" playsinline preload="metadata"></video></div>
+      <figcaption><b>What it made.</b> The film. Every disc became an umbrella with a person under it.</figcaption>
+    </figure>
+  </div>
+  <div class="transport">
+    <button id="play" aria-label="Play or pause the film">Play</button>
+    <span id="clock">0.0 s</span>
+    <span class="dim" style="font-size:13px">Click or drag the timeline. Arrow keys step a quarter-second.</span>
+  </div>
+  <canvas id="timeline" tabindex="0" role="slider" aria-label="Position in the film" aria-valuemin="0" aria-valuemax="45" aria-valuenow="0"></canvas>
+  <div class="legend">
+    <span><i style="background:var(--red)"></i>bass drum: red discs move</span>
+    <span><i style="background:var(--yellow)"></i>wood knock: yellow discs move</span>
+    <span><i style="background:var(--white)"></i>glockenspiel: white discs move</span>
+    <span><i style="background:var(--machine);border-radius:2px"></i>how hard the mask is pressed into memory</span>
+  </div>
+  <div class="now">
+    <div class="card">
+      <h3>Section</h3>
+      <div class="big" id="secName">—</div>
+      <dl class="kv" id="secFacts"></dl>
+    </div>
+    <div class="card">
+      <h3>Words the model is reading</h3>
+      <div id="words"></div>
+      <div class="note" id="blendNote" style="margin-top:8px"></div>
+      <div class="meter" aria-hidden="true"><i id="blendBar"></i></div>
+    </div>
+    <div class="card">
+      <h3>Planted this quarter-second</h3>
+      <div class="big mono" id="picName">—</div>
+      <dl class="kv">
+        <dt>pressure</dt><dd id="weight">—</dd>
+        <dt>buried in noise</dt><dd>930 of 1000</dd>
+        <dt>since the last bass drum</dt><dd id="since">—</dd>
+      </dl>
+      <div class="meter" aria-hidden="true"><i id="weightBar" style="background:var(--machine)"></i></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Who decides what</h2>
+  <div class="three">
+    <div class="card"><h3>The mask</h3><div class="big">How much, where, when</div><p class="note">Discs of colour on a dark ground, moved by the music's own notes. It carries count, size, place and timing.</p></div>
+    <div class="card"><h3>The words</h3><div class="big">What</div><p class="note">A few sentences per section name the subject. The same mask with other words is a different film with the same rhythm.</p></div>
+    <div class="card"><h3>The model</h3><div class="big">How to fill the space</div><p class="note">It keeps stepping back towards what it was trained on. The pull between its habits and our pattern is the art.</p></div>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="step"><span class="num">1</span><h2>An idea and a pattern</h2><span class="who human">curation</span></div>
+  <p id="about"></p>
+  <p>The film is five sections. Each one adds bodies, colours and speed until the downpour, then empties. Select a section to jump there.</p>
+  <div class="scroll" style="margin-top:14px"><table id="arc"><thead><tr><th>Section</th><th>Time</th><th>What the mask draws</th><th>Why</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="s2">
+  <div class="step"><span class="num">2</span><h2>Music, written as events</h2><span class="who human">curation</span></div>
+  <p>The music is not a recording that gets analysed. It is a list of notes in the composition file, at 80 beats a minute so that every beat is exactly three of the model's pictures. The same list plays the instruments and moves the mask, so sound and picture cannot drift.</p>
+  <div class="two">
+    <div class="card">
+      <h3>The section playing now: <span id="gridName"></span></h3>
+      <div class="grid" id="grid"></div>
+      <p class="note">One bar of sixteenth notes. A bright cell is a full hit, a grey one a soft hit. The outline follows the film.</p>
+    </div>
+    <div class="card">
+      <h3>The instruments</h3>
+      <div class="scroll"><table>
+        <tr><th>Voice</th><th>Plays</th><th>Moves</th></tr>
+        <tr><td>Bass drum</td><td>low and soft</td><td><span class="sw" style="background:var(--red)"></span>red discs</td></tr>
+        <tr><td>Wood knock</td><td>a low rim sound</td><td><span class="sw" style="background:var(--yellow)"></span>yellow discs</td></tr>
+        <tr><td>Glockenspiel</td><td>one note</td><td><span class="sw" style="background:var(--white)"></span>white discs</td></tr>
+        <tr><td>Double bass</td><td>plucked</td><td>nothing</td></tr>
+        <tr><td>Violins</td><td>bowed</td><td>nothing</td></tr>
+      </table></div>
+      <p class="note">The instruments are recorded notes from GarageBand's sound library, read from the maker's own Mac.</p>
+    </div>
+  </div>
+</section>
+
+<section id="s3">
+  <div class="step"><span class="num">3</span><h2>A mask, drawn from the same notes</h2><span class="who human">curation</span></div>
+  <p>Each voice can draw one gesture. Here it is a <b>flock</b>: a loose crowd of discs that trails a wandering point, bursts apart on every hit and closes up again. Change the settings and watch the pattern. This is the real drawing code, running in your browser.</p>
+  <div class="two">
+    <figure style="margin:0">
+      <div class="frame"><canvas id="sand" width="832" height="480" aria-label="A mask you can change"></canvas></div>
+      <figcaption>Looping one section of the mask with your settings.</figcaption>
+    </figure>
+    <div class="card">
+      <h3>Try it</h3>
+      <div class="chips" id="sandSecs" style="margin-top:0"></div>
+      <div class="sliders">
+        <label for="sCount">Discs</label><input id="sCount" type="range" min="1" max="14" step="1"><output id="oCount"></output>
+        <label for="sSize">Size</label><input id="sSize" type="range" min="0.08" max="0.6" step="0.01"><output id="oSize"></output>
+        <label for="sSpread">Spread</label><input id="sSpread" type="range" min="0" max="1.4" step="0.05"><output id="oSpread"></output>
+        <label for="sSoft">Soft edge</label><input id="sSoft" type="range" min="0" max="30" step="1"><output id="oSoft"></output>
+      </div>
+      <button id="sReset" style="margin-top:14px">Back to the film's settings</button>
+      <p class="note" id="sandNote"></p>
+    </div>
+  </div>
+</section>
+
+<section id="s4">
+  <div class="step"><span class="num">4</span><h2>Words, in the order the model learned</h2><span class="who human">curation</span></div>
+  <p>The model was trained on long, ordered descriptions and has no way to be told "not this". So each section's text names only what is there, in a fixed order, and says the same count, size and colour that the mask draws.</p>
+  <div class="chips" id="wordSecs"></div>
+  <div class="card anat" id="anat" style="margin-top:14px; font-size:15px; line-height:1.9"></div>
+  <div class="key">
+    <span><b style="border-color:#7fb4ff"></b>time and place</span><span><b style="border-color:var(--red)"></b>subject: count, size, colour</span>
+    <span><b style="border-color:var(--yellow)"></b>first …</span><span><b style="border-color:#9ad6a0"></b>then …</span>
+    <span><b style="border-color:#c9a3ff"></b>camera</span><span><b style="border-color:#9aa3b2"></b>surroundings and look</span>
+  </div>
+  <p class="note">The film opens on three seconds of darkness with its own text, so the first umbrella arrives together with its disc and not before it.</p>
+</section>
+
+<section id="s5">
+  <div class="step"><span class="num">5</span><h2>The false memory</h2><span class="who machine">generation</span></div>
+  <p>The model draws a quarter-second of film at a time by looking back at what it drew before. One slot of that memory is pinned: the model treats it as where the film began, and keeps drifting towards it. Before every new frame we rewrite that slot. These pictures were captured from inside the model while it rendered this film.</p>
+  <div class="chips" id="moments"></div>
+  <div class="two">
+    <figure style="margin:0">
+      <div class="frame"><img id="sliceImg" alt=""></div>
+      <figcaption id="sliceMeta"></figcaption>
+    </figure>
+    <div class="card">
+      <h3 id="sliceStep">—</h3>
+      <div class="big" id="sliceTitle">—</div>
+      <p id="sliceText" style="font-size:15px"></p>
+      <div class="transport"><button id="prev">← Previous</button><button id="next">Next →</button></div>
+    </div>
+  </div>
+  <div class="thumbs" id="thumbs"></div>
+  <p class="note">Each picture is the model's own compressed frame at that stage, decoded so it can be seen. Stages 1 to 5 build the memory and are never shown in the film. Stages 6 to 9 are the model drawing the next frame, with that memory behind it.</p>
+</section>
+
+<section id="s6">
+  <div class="step"><span class="num">6</span><h2>The film, measured</h2><span class="who machine">generation</span></div>
+  <p>After a render we compare film and mask as coarse maps of brightness. A score of 1 means the film's bright masses are exactly the mask's; about 0.2 is chance, marked by the line.</p>
+  <div class="two">
+    <div class="card"><h3>Agreement with the mask, by section</h3><div class="bars" id="agree"></div></div>
+    <div class="card">
+      <h3>How to read it</h3>
+      <p class="note" style="margin-top:0">The number measures placement, not quality. In the first three sections the umbrellas sit where the discs are. In the downpour the model fills the whole frame with umbrellas, far more than the mask's fourteen discs: the pattern ran out and the model overfilled it. That is the lowest score in the film and the moment people remember.</p>
+      <p class="note">The colours held: red landed where the mask put red in every section, yellow in most frames, white in a quarter of them.</p>
+    </div>
+  </div>
+  <p>Then the loop closes. A person watches and listens; an agent reads frames and numbers. What they find goes back into the mask or the words, and the film is rendered again. The same mask and music with new words gave us balloons over a fairground and poppies in a field, with the same rhythm.</p>
+</section>
+
+<section>
+  <h2>The whole film is one file</h2>
+  <p>Everything above comes from one composition file that an agent can write and a person can fine-tune in a browser page. This is the opening section of Umbrellas in its short form.</p>
+<pre>{
+ "name": "First drops", "bars": 2, "born": 3, "life": [0.45, 0.9],
+ "patterns": { "kick": "x.......x.......", "bass": [[0, 0, 8]] },
+ "mask":     { "kick": { "type": "masses", "count": 1, "spread": 0, "size": 0.34 } },
+ "moment":   "A city square at night in the rain, seen from directly above. One person stands alone …"
+}</pre>
+  <p>The code, the agent skill and ten example compositions are in the <a href="https://github.com/thedatalife/fastframes-art-machine">fastframes-art-machine</a> repository. It runs on a Mac with Apple silicon.</p>
+</section>
+
+<footer>
+  <p>FastFrames Art Machine is a personal art project. The film was made with Apple's FastFrames-S research model, a Wan 2.1 text encoder and a Causal Forcing++ generator, each under its owner's terms; see LICENSES.md in the repository. It is not affiliated with or endorsed by Apple.</p>
+  <p>The measurements were made from sampled frames. Rendered locally on an M5 Max MacBook with 36 GB of memory.</p>
+</footer>
+</main>
+
+<script type="module">
+import { events, drawMask, frameTime, hex, scenes, DARK } from './engine.js';
+
+const $ = (id) => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const ease = (t) => { t = clamp(t, 0, 1); return t * t * (3 - 2 * t); };
+
+const comp = await (await fetch('umbrellas.json')).json();
+const E = events(comp), DUR = E.duration, lead = comp.lead ?? 0;
+const kicks = E.ev.kick.map((e) => e.t + lead);
+const film = $('film');
+const AGREE = [0.381, 0.467, 0.319, 0.215, 0.218];           // measured on the finished film (measures/umbrellas.json)
+const WHY = [
+  'One thing, large and alone, in the middle. The opening subject is the one the model most easily loses, so it gets the simplest mask.',
+  'The same disc, repeated. The crowd jumps to a new place on every bass drum.',
+  'A second colour on a second drum. Two crowds that move at different moments.',
+  'The peak: three colours, the most bodies, the widest spread, the fastest steps.',
+  'Three dull discs that shrink away as the mask fades to dark.',
+];
+const VOICE = { kick: 'bass drum', snare: 'wood knock', hat: 'glockenspiel', bass: 'double bass', lead: 'violins' };
+const TONE = ['red', 'yellow', 'white'];
+
+// ---- the mask, drawn by the project's own engine. Safari has no canvas blur, so there the blur is done in CSS.
+const canBlur = 'filter' in CanvasRenderingContext2D.prototype;
+function paint(canvas, piece, ev, t) {
+  const soft = piece.soft ?? 14;
+  if (canBlur) { drawMask(canvas.getContext('2d'), piece, ev, t); return; }
+  drawMask(canvas.getContext('2d'), { ...piece, soft: 0 }, ev, t);
+  canvas.style.filter = soft > 0 ? `blur(${soft * canvas.clientWidth / 832}px)` : 'none';
+}
+const shown = (t) => { const f = Math.floor((16 * t + 3) / 4); return f < 1 ? 1 : f; };      // the mask picture on screen at film time t
+
+// ---- what is planted, and how hard: the numbers the renderer uses (plan.py)
+function pressure(f) {
+  const m = (f - 1) / 4, since = Math.min(...kicks.filter((k) => k <= m + 0.13).map((k) => m - k), 99);
+  return { since: Math.max(0, since), weight: 0.8 + 0.2 * Math.max(0, 1 - Math.max(0, since) / 0.75) };
+}
+const SC = scenes(comp, E);
+function reading(t) {                                          // which scene's words, and how far they have blended into the next
+  let i = 0;
+  while (i + 1 < SC.length && t >= SC[i + 1].at) i++;
+  const end = i + 1 < SC.length ? SC[i + 1].at : DUR, morph = i + 1 < SC.length ? SC[i].morph : 0;
+  return { i, mix: morph ? ease((t - (end - morph)) / morph) : 0 };
+}
+const secAt = (t) => { const s = E.sections.find((q) => t < q.end); return s ? s.index : E.sections.length - 1; };
+
+// ---- the timeline
+const tl = $('timeline'), tx = tl.getContext('2d');
+function sizeTimeline() { const r = devicePixelRatio || 1; tl.width = tl.clientWidth * r; tl.height = tl.clientHeight * r; tx.setTransform(r, 0, 0, r, 0, 0); }
+function drawTimeline(t) {
+  const w = tl.clientWidth, h = tl.clientHeight, x = (s) => s / DUR * w;
+  tx.clearRect(0, 0, w, h);
+  E.sections.forEach((s, i) => {
+    tx.fillStyle = i % 2 ? '#161b24' : '#1b212c'; tx.fillRect(x(s.start), 0, x(s.end) - x(s.start), h);
+  });
+  tx.fillStyle = '#0b0e13'; tx.fillRect(0, 0, x(comp.sections[0].born || 0), h);                       // the dark opening
+  E.sections.forEach((s, i) => {
+    const from = x(s.start + (comp.sections[i].born || 0));
+    tx.fillStyle = secAt(t) === i && t < E.music && t >= s.start + (comp.sections[i].born || 0) ? '#ece8e1' : '#9aa3b2'; tx.font = '600 12px Inter, sans-serif';
+    tx.save(); tx.beginPath(); tx.rect(from, 0, x(s.end) - from - 4, 24); tx.clip(); tx.fillText(s.name, from + 8, 17); tx.restore();
+  });
+  tx.fillStyle = '#6b7484'; tx.font = '11px Inter, sans-serif'; tx.fillText('dark', 8, 40);
+  tx.fillStyle = '#0b0e13'; tx.fillRect(x(E.music), 0, w - x(E.music), h);
+  const rows = [['kick', '#d73237', 50], ['snare', '#f5c83c', 66], ['hat', '#ebebe6', 82]];
+  for (const [v, colour, y] of rows) for (const e of E.ev[v]) { tx.fillStyle = colour; tx.globalAlpha = 0.45 + 0.55 * e.vel; tx.beginPath(); tx.arc(x(e.t + lead), y, 4, 0, 7); tx.fill(); }
+  tx.globalAlpha = 1;
+  tx.strokeStyle = '#7fb4ff'; tx.lineWidth = 1.5; tx.beginPath();                                    // pressure, 0.8 to 1.0
+  for (let f = 2; f <= Math.floor(DUR * 4); f++) { const p = pressure(f), px = x((f - 1) / 4), py = h - 8 - (p.weight - 0.8) / 0.2 * 22; f === 2 ? tx.moveTo(px, py) : tx.lineTo(px, py); }
+  tx.stroke();
+  tx.fillStyle = '#f5c83c'; tx.fillRect(x(t) - 1, 0, 2, h);
+  tl.setAttribute('aria-valuenow', t.toFixed(1));
+}
+function seek(t) { film.currentTime = clamp(t, 0, DUR - 0.05); render(); }
+let dragging = false;
+const at = (event) => (event.clientX - tl.getBoundingClientRect().left) / tl.clientWidth * DUR;
+tl.addEventListener('pointerdown', (event) => { dragging = true; tl.setPointerCapture(event.pointerId); seek(at(event)); });
+tl.addEventListener('pointermove', (event) => { if (dragging) seek(at(event)); });
+tl.addEventListener('pointerup', () => { dragging = false; });
+tl.addEventListener('keydown', (event) => {
+  const step = { ArrowLeft: -0.25, ArrowRight: 0.25, PageDown: -3, PageUp: 3 }[event.key];
+  if (step) { event.preventDefault(); seek(film.currentTime + step); }
+  if (event.key === ' ') { event.preventDefault(); toggle(); }
+});
+function toggle() { if (film.paused) film.play(); else film.pause(); }
+$('play').addEventListener('click', toggle);
+film.addEventListener('click', toggle);
+for (const name of ['play', 'pause', 'ended']) film.addEventListener(name, () => { $('play').textContent = film.paused ? 'Play' : 'Pause'; });
+
+// ---- the cards under the film
+const describe = (s) => Object.entries(s.mask).filter(([, g]) => g.type !== 'none')
+  .map(([v, g]) => `${g.count} ${TONE[g.tone || 0]} disc${g.count > 1 ? 's' : ''} on the ${VOICE[v]}`).join(', ');
+let lastSec = -1, lastWords = '';
+function render() {
+  const t = clamp(film.currentTime || 0, 0, DUR), f = shown(t), i = secAt(t), s = comp.sections[i], part = E.sections[i];
+  paint($('mask'), comp, E, frameTime(f));
+  drawTimeline(t);
+  $('clock').textContent = `${t.toFixed(1)} s of ${DUR.toFixed(0)}`;
+  const after = t >= E.music, before = t < (comp.sections[0].born || 0);
+  $('secName').textContent = after ? 'Fade to dark' : before ? 'Dark opening' : s.name;
+  if (i !== lastSec || before || after) {
+    lastSec = before || after ? -1 : i;
+    $('secFacts').replaceChildren(...(after ? [['mask', 'fades to the ground colour']] : before ? [['mask', 'empty: only the dark ground'], ['why', 'so the first subject arrives with its disc']] :
+      [['time', `${part.start.toFixed(0)} to ${part.end.toFixed(0)} s`], ['mask', describe(s)], ['scale', s.life ? `${s.life[0]} to ${s.life[1]} of full size` : 'full size'],
+        ['measured', `agreement ${AGREE[i].toFixed(2)}`]]).flatMap(([k, v]) => [el('dt', { textContent: k }), el('dd', { textContent: v })]));
+    document.querySelectorAll('#arc tr.pick').forEach((row, n) => row.classList.toggle('cur', !before && !after && n === i));
+    grid(i);
+  }
+  const r = reading(t), text = SC[r.i].text;
+  if (text !== lastWords) { lastWords = text; $('words').textContent = text; }
+  const next = SC[r.i + 1];
+  $('blendNote').textContent = r.mix > 0.005 && next ? `Blending into the next section's words: ${Math.round(r.mix * 100)}%` : next ? 'These words alone' : 'These words to the end';
+  $('blendBar').style.width = `${r.mix * 100}%`;
+  const p = pressure(f);
+  $('picName').textContent = `picture ${String(f).padStart(3, '0')} of ${Math.floor(DUR * 4) - 1}`;
+  $('weight').textContent = `${p.weight.toFixed(2)} (0.80 at rest, 1.00 on a bass drum)`;
+  $('since').textContent = p.since > 50 ? 'none yet' : `${p.since.toFixed(2)} s`;
+  $('weightBar').style.width = `${(p.weight - 0.8) / 0.2 * 100}%`;
+  const cell = Math.floor((t - part.start) / E.step) % (comp.steps || 16);
+  document.querySelectorAll('#grid .cells i').forEach((c) => c.classList.toggle('at', !after && Number(c.dataset.k) === cell));
+}
+function loop() { if (!film.paused) render(); sand(); requestAnimationFrame(loop); }
+film.addEventListener('seeked', render); film.addEventListener('loadedmetadata', render);
+
+// ---- step 1: the arc
+$('about').textContent = `Umbrellas is ${comp.about}. ${comp.pattern}`;
+comp.sections.forEach((s, i) => {
+  const part = E.sections[i], row = el('tr', { className: 'pick', tabIndex: 0 }, el('td', {}, el('b', { textContent: s.name })), el('td', { textContent: `${part.start.toFixed(0)}–${part.end.toFixed(0)} s` }),
+    el('td', { textContent: describe(s) + (s.life ? `, ${s.life[0] < s.life[1] ? 'growing' : 'shrinking'}` : '') }), el('td', { textContent: WHY[i] }));
+  const go = () => { seek(part.start + (s.born || 0) + 0.6); $('explorer').scrollIntoView({ block: 'start' }); };
+  row.addEventListener('click', go); row.addEventListener('keydown', (event) => { if (event.key === 'Enter') go(); });
+  $('arc').tBodies[0].append(row);
+});
+
+// ---- step 2: the pattern grid of the section that is playing
+function grid(i) {
+  const s = comp.sections[i], n = comp.steps || 16;
+  $('gridName').textContent = s.name;
+  $('grid').replaceChildren(...['kick', 'snare', 'hat'].map((v) => {
+    const cells = el('div', { className: 'cells' }); cells.style.gridTemplateColumns = `repeat(${n}, 1fr)`;
+    for (let k = 0; k < n; k++) { const vel = (s.patterns[v] || [])[k] || 0; cells.append(el('i', { className: vel >= 1 ? 'hit' : vel > 0 ? 'soft' : '' })); cells.lastChild.dataset.k = k; }
+    return el('div', { className: 'row' }, el('span', { textContent: VOICE[v] }), cells);
+  }));
+}
+
+// ---- step 3: a mask to change
+let sandSec = 2, sandComp = null, sandE = null, sandStart = performance.now();
+const KNOBS = [['sCount', 'oCount', 'count', 0], ['sSize', 'oSize', 'size', 2], ['sSpread', 'oSpread', 'spread', 2]];
+function sandSet(i, reset = true) {
+  sandSec = i;
+  if (reset || !sandComp) sandComp = JSON.parse(JSON.stringify(comp));
+  const g = sandComp.sections[i].mask.kick;
+  for (const [input, output, key, digits] of KNOBS) { $(input).value = g[key]; $(output).textContent = Number(g[key]).toFixed(digits); }
+  $('sSoft').value = sandComp.soft; $('oSoft').textContent = `${sandComp.soft} px`;
+  sandE = events(sandComp);
+  document.querySelectorAll('#sandSecs button').forEach((b, n) => b.classList.toggle('on', n === i));
+  sandNote();
+}
+function sandNote() {
+  const s = sandComp.sections[sandSec], bodies = Object.values(s.mask).filter((g) => g.type !== 'none').reduce((a, g) => a + g.count, 0), g = s.mask.kick;
+  $('sandNote').textContent = g.size < 0.2 ? 'Discs this small are mostly ignored: in our tests the model followed masses of about 0.3 of the frame height and larger.'
+    : bodies > 8 ? `${bodies} bodies in all. Above about eight the model draws a crowd or a texture and stops counting.`
+      : sandComp.soft < 4 ? 'Hard edges tend to show through as a drawing. Soft edges read as forms.' : 'Within the range the model reads: a few large, soft masses near the middle.';
+}
+comp.sections.forEach((s, i) => $('sandSecs').append(el('button', { textContent: s.name, onclick: () => sandSet(i) })));
+for (const [input, output, key, digits] of KNOBS) $(input).addEventListener('input', () => {
+  sandComp.sections[sandSec].mask.kick[key] = Number($(input).value); $(output).textContent = Number($(input).value).toFixed(digits); sandNote();
+});
+$('sSoft').addEventListener('input', () => { sandComp.soft = Number($('sSoft').value); $('oSoft').textContent = `${sandComp.soft} px`; sandNote(); });
+$('sReset').addEventListener('click', () => sandSet(sandSec));
+let sandSeen = false;
+new IntersectionObserver(([entry]) => { sandSeen = entry.isIntersecting; }).observe($('sand'));
+function sand() {
+  if (!sandSeen || !sandE) return;
+  const part = sandE.sections[sandSec], from = part.start + (sandComp.sections[sandSec].born || 0), span = part.end - from - 0.05;
+  const t = from + ((performance.now() - sandStart) / 1000) % span;
+  paint($('sand'), sandComp, sandE, frameTime(shown(t)));
+}
+
+// ---- step 4: the anatomy of a prompt
+function anatomy(i) {
+  const parts = comp.sections[i].moment.match(/[^.!?]+[.!?]+\s*/g) || [comp.sections[i].moment];
+  let seen = 0;
+  $('anat').replaceChildren(...parts.map((p, n) => {
+    const kind = n === 0 ? 0 : /^First\b/.test(p) ? 2 : /^Then\b/.test(p) ? 3 : /^The camera\b/.test(p) ? 4 : seen >= 3 ? 5 : 1;
+    if (kind >= 2) seen = kind;
+    return el('span', { className: `p${kind}`, textContent: p });
+  }));
+  document.querySelectorAll('#wordSecs button').forEach((b, n) => b.classList.toggle('on', n === i));
+}
+comp.sections.forEach((s, i) => $('wordSecs').append(el('button', { textContent: s.name, onclick: () => anatomy(i) })));
+
+// ---- step 5: one quarter-second, taken apart
+const STAGES = [
+  ['newest', 'Take the newest frame', 'What the model drew a quarter-second ago, as its own internal picture. This is where the film is.'],
+  ['mask', 'Take the mask picture', 'The picture the mask shows for this quarter-second: discs of colour on a dark ground. This is where we want the film to go.'],
+  ['mix', 'Mix them', 'The mask is laid over the frame at the pressure for this moment: 0.8 at rest, rising to 1.0 on a bass drum.'],
+  ['buried', 'Bury it in noise', 'Noise is added until almost nothing is left: level 930 of 1000. Only the broadest masses and colours survive. This is what keeps the mask from showing through as a drawing.'],
+  ['planted', 'Let the model redraw it', 'The model cleans the noise in one pass while reading the section\'s words. Discs come back as what the words name. This picture is written into the pinned memory slot. It is never shown.'],
+  ['noise0', 'The next frame starts as noise', 'Now the model draws the real frame, the usual way: it begins from pure noise.'],
+  ['pass0', 'First pass', 'It removes the noise while reading the words and looking back at its memory, including the slot we just rewrote.'],
+  ['noise1', 'Some noise goes back', 'Part of the noise is added again, so a second pass can sharpen the picture.'],
+  ['pass1', 'Second pass: the frame in the film', 'This is what you see. The model was never told about a mask. It remembers a film that began with these shapes, and continues it.'],
+];
+let slices = [], moment = 0, stage = 4;
+function slice() {
+  const m = slices[moment], [key, title, text] = STAGES[stage], id = String(m.frame).padStart(3, '0');
+  $('sliceImg').src = `slices/f${id}_${key}.jpg`; $('sliceImg').alt = title;
+  $('sliceStep').textContent = `Stage ${stage + 1} of ${STAGES.length} · ${stage < 5 ? 'building the memory' : 'drawing the frame'}`;
+  $('sliceTitle').textContent = title; $('sliceText').textContent = text;
+  $('sliceMeta').textContent = `Latent frame ${m.frame}, ${m.seconds.toFixed(1)} s into the film, in "${comp.sections[secAt(m.seconds)].name}". Pressure ${Number(m.pressure ?? 1).toFixed(2)}.`;
+  $('thumbs').replaceChildren(...STAGES.map(([k, name], n) => {
+    const b = el('button', { className: n === stage ? 'on' : '', title: name, onclick: () => { stage = n; slice(); } }, el('img', { src: `slices/f${id}_${k}.jpg`, alt: name, loading: 'lazy' }), el('span', { textContent: n + 1 }));
+    b.setAttribute('aria-label', `Stage ${n + 1}: ${name}`);
+    return b;
+  }));
+  document.querySelectorAll('#moments button').forEach((b, n) => b.classList.toggle('on', n === moment));
+}
+$('prev').addEventListener('click', () => { stage = (stage + STAGES.length - 1) % STAGES.length; slice(); });
+$('next').addEventListener('click', () => { stage = (stage + 1) % STAGES.length; slice(); });
+try {
+  slices = await (await fetch('slices/slices.json')).json();
+  slices.forEach((m, n) => $('moments').append(el('button', { textContent: `${comp.sections[secAt(m.seconds)].name} · ${m.seconds.toFixed(1)} s`, onclick: () => { moment = n; slice(); } })));
+  moment = Math.min(2, slices.length - 1); slice();
+} catch (_) { $('s5').querySelector('.two').replaceWith(el('p', { className: 'note', textContent: 'The captured pictures could not be loaded.' })); }
+
+// ---- step 6: the measurements
+comp.sections.forEach((s, i) => $('agree').append(el('span', { textContent: s.name }), (() => { const b = el('div', { className: 'bar' }, el('i'), el('u')); b.firstChild.style.width = `${AGREE[i] * 100}%`; return b; })(),
+  el('span', { className: 'mono', textContent: AGREE[i].toFixed(2) })));
+
+sizeTimeline(); addEventListener('resize', () => { sizeTimeline(); render(); });
+sandSet(2); anatomy(0); render(); requestAnimationFrame(loop);
+</script>
+</body>
+</html>

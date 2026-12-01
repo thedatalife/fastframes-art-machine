@@ -1,0 +1,7 @@
+# What you make, and what belongs to other people, stays out of the repository.
+workspace/
+vendor/
+.venv/
+__pycache__/
+*.egg-info/
+.DS_Store

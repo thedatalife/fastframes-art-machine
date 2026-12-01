@@ -1,0 +1,1154 @@
+{
+ "name": "starfish",
+ "title": "Starfish",
+ "about": "a tide pool at night (the Hands pattern: the five-lobed shape as a starfish)",
+ "pattern": "The mask and music of Hands, unchanged. A five-lobed shape appears on each drum beat and a small disc on each wood knock: open hand, closed fist. Then two discs that pulse together, a ring of six, and at the peak a flock of eight that bursts apart on every beat.",
+ "theme": "clay",
+ "bpm": 120,
+ "steps": 16,
+ "key": 33,
+ "kit": "orchestra",
+ "arrangement": {
+  "kick": "deep",
+  "snare": "rim",
+  "hat": "silent",
+  "bass": "bowed",
+  "lead": "pizz"
+ },
+ "soft": 14,
+ "blend": 1,
+ "tail": 3,
+ "lead": 0.0625,
+ "bed": null,
+ "levels": {
+  "kick": 0.5,
+  "snare": 0.3,
+  "hat": 0.4,
+  "bass": 0.8,
+  "lead": 0.7
+ },
+ "worlds": [
+  {
+   "name": "scene",
+   "text": "",
+   "action": ""
+  }
+ ],
+ "sections": [
+  {
+   "name": "Fist",
+   "bars": 2,
+   "patternBars": 1,
+   "level": 0.7,
+   "band": [
+    205,
+    120,
+    80
+   ],
+   "tones": [
+    [
+     240,
+     215,
+     185
+    ],
+    [
+     240,
+     185,
+     80
+    ]
+   ],
+   "ground": [
+    8,
+    6,
+    5
+   ],
+   "world": "scene",
+   "colours": "terracotta, pale cream, warm gold",
+   "moment": "A tide pool at night, seen from directly above. One round sea urchin of terracotta orange rests alone in the centre of the frame on black rock under still water. First, its spines stir. Then, it settles, as if breathing. The camera looks straight down, perfectly still. Warm low light in dark water, sharp macro detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 14
+     }
+    ],
+    "lead": []
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.34,
+     "decay": 0.5,
+     "count": 1,
+     "spread": 0,
+     "hold": 0,
+     "step": 0,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "born": 2,
+   "life": [
+    0.5,
+    0.9
+   ]
+  },
+  {
+   "name": "Open",
+   "bars": 4,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    205,
+    120,
+    80
+   ],
+   "tones": [
+    [
+     240,
+     215,
+     185
+    ],
+    [
+     240,
+     185,
+     80
+    ]
+   ],
+   "ground": [
+    8,
+    6,
+    5
+   ],
+   "world": "scene",
+   "colours": "terracotta, pale cream, warm gold",
+   "moment": "A tide pool at night, seen from directly above. One starfish of terracotta orange fills the centre of the frame on black rock under still water, five thick arms spread like a star. First, the starfish flattens and spreads its five arms. Then, it curls into a ball and spreads again, quick and even, like a pulse. The camera looks straight down, perfectly still. Warm low light in dark water, sharp macro detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 16
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 12,
+      "len": 2
+     },
+     {
+      "step": 8,
+      "pitch": 7,
+      "len": 2
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "gate",
+     "shape": "flower",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.62,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0.5,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "gate",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.3,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0.45,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   }
+  },
+  {
+   "name": "Two hands",
+   "bars": 4,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    205,
+    120,
+    80
+   ],
+   "tones": [
+    [
+     240,
+     215,
+     185
+    ],
+    [
+     240,
+     185,
+     80
+    ]
+   ],
+   "ground": [
+    8,
+    6,
+    5
+   ],
+   "world": "scene",
+   "colours": "terracotta, pale cream, warm gold",
+   "moment": "A tide pool at night, seen from directly above. Two round sea urchins of terracotta orange sit side by side on black rock under still water, the same shape mirrored. First, one urchin becomes two as a second rolls up beside it. Then, the two press together and part on every beat, spines meshing. The camera looks straight down, perfectly still. Warm low light in dark water, sharp macro detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 8
+     },
+     {
+      "step": 8,
+      "pitch": 5,
+      "len": 8
+     }
+    ],
+    "lead": [
+     {
+      "step": 4,
+      "pitch": 12,
+      "len": 2
+     },
+     {
+      "step": 12,
+      "pitch": 10,
+      "len": 2
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "cells",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 2,
+     "spread": 0.55,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   }
+  },
+  {
+   "name": "Circle",
+   "bars": 4,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    205,
+    120,
+    80
+   ],
+   "tones": [
+    [
+     240,
+     215,
+     185
+    ],
+    [
+     240,
+     185,
+     80
+    ]
+   ],
+   "ground": [
+    8,
+    6,
+    5
+   ],
+   "world": "scene",
+   "colours": "terracotta, pale cream, warm gold",
+   "moment": "A tide pool at night, seen from directly above. Six round sea urchins of terracotta orange sit in a ring on black rock under still water, around one starfish of pale cream in the middle. First, the six urchins close the ring. Then, the ring turns slowly as the pale starfish in the centre spreads and curls. The camera looks straight down, perfectly still. Warm low light in dark water, sharp macro detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 16
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 12,
+      "len": 2
+     },
+     {
+      "step": 4,
+      "pitch": 10,
+      "len": 2
+     },
+     {
+      "step": 8,
+      "pitch": 7,
+      "len": 2
+     },
+     {
+      "step": 12,
+      "pitch": 10,
+      "len": 2
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.24,
+     "decay": 0.5,
+     "count": 6,
+     "spread": 0.64,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "gate",
+     "shape": "flower",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.34,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0.45,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 1
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   }
+  },
+  {
+   "name": "Frenzy",
+   "bars": 5,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    205,
+    120,
+    80
+   ],
+   "tones": [
+    [
+     240,
+     215,
+     185
+    ],
+    [
+     240,
+     185,
+     80
+    ]
+   ],
+   "ground": [
+    8,
+    6,
+    5
+   ],
+   "world": "scene",
+   "colours": "terracotta, pale cream, warm gold",
+   "moment": "A tide pool at night as the tide rushes in, seen from directly above. Dozens of starfish and sea urchins of terracotta orange and pale cream fill the whole frame, tumbling in churning water over black rock. First, a wave breaks over the pool and everything is thrown about. Then, starfish and urchins crash together and scatter on every surge, arms flashing gold. The camera looks straight down, perfectly still. Warm low light in dark water, sharp macro detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0.55,
+     0
+    ],
+    "hat": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 4
+     },
+     {
+      "step": 4,
+      "pitch": 3,
+      "len": 4
+     },
+     {
+      "step": 8,
+      "pitch": 7,
+      "len": 4
+     },
+     {
+      "step": 12,
+      "pitch": 5,
+      "len": 4
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 12,
+      "len": 2
+     },
+     {
+      "step": 2,
+      "pitch": 15,
+      "len": 2
+     },
+     {
+      "step": 6,
+      "pitch": 12,
+      "len": 2
+     },
+     {
+      "step": 8,
+      "pitch": 10,
+      "len": 2
+     },
+     {
+      "step": 12,
+      "pitch": 15,
+      "len": 2
+     },
+     {
+      "step": 14,
+      "pitch": 12,
+      "len": 2
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.25,
+     "decay": 0.3,
+     "count": 8,
+     "spread": 1.15,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "gate",
+     "shape": "flower",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0.25,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 2
+    },
+    "hat": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.22,
+     "decay": 0.2,
+     "count": 5,
+     "spread": 1.1,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 1
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "impact": true
+  },
+  {
+   "name": "Letting go",
+   "bars": 2,
+   "patternBars": 1,
+   "level": 0.6,
+   "band": [
+    102,
+    60,
+    40
+   ],
+   "tones": [
+    [
+     120,
+     108,
+     92
+    ],
+    [
+     120,
+     92,
+     40
+    ]
+   ],
+   "ground": [
+    8,
+    6,
+    5
+   ],
+   "world": "scene",
+   "colours": "terracotta, pale cream, warm gold",
+   "moment": "A tide pool late at night, seen from directly above. One sea urchin of dull terracotta rests alone, small on wide black rock, as the water drains away. First, its spines droop. Then, it dries and goes still. The camera looks straight down, perfectly still. Dim light fading on black rock, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 14
+     }
+    ],
+    "lead": []
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.34,
+     "decay": 0.5,
+     "count": 1,
+     "spread": 0,
+     "hold": 0,
+     "step": 0,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "life": [
+    1,
+    0.3
+   ]
+  }
+ ]
+}

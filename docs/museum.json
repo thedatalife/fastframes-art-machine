@@ -1,0 +1,144 @@
+{
+ "pieces": [
+  {
+   "id": "tension_umbrellas",
+   "title": "Umbrellas",
+   "note": "The reference piece, left unchanged: a rain shower over a city square seen from above.",
+   "group": "Pattern and model",
+   "seconds": 44.8
+  },
+  {
+   "id": "tension_whirling",
+   "title": "Whirling",
+   "note": "Second version: each dancer's body described and the view tilted, so they are people and not discs.",
+   "group": "Pattern and model",
+   "seconds": 44.8
+  },
+  {
+   "id": "tension_hands",
+   "title": "Hands",
+   "note": "Second version: faster, with a new frenzy section; the five-lobed shape becomes an open hand.",
+   "group": "Pattern and model",
+   "seconds": 44.8
+  },
+  {
+   "id": "tension_spiral",
+   "title": "One Spiral, Five Lives",
+   "note": "Second version: each spiral is found inside the next (fern, shell, storm, galaxy, fern).",
+   "group": "Pattern and model",
+   "seconds": 41.8
+  },
+  {
+   "id": "tension_jellyfish",
+   "title": "Jellyfish",
+   "note": "Second version: one crimson jellyfish given real area in the mask among the pastel ones.",
+   "group": "Pattern and model",
+   "seconds": 42.8
+  },
+  {
+   "id": "tension_fireflies",
+   "title": "Fireflies",
+   "note": "Final version: a light runs round a ring of eight places and the film follows its position.",
+   "group": "Pattern and model",
+   "seconds": 44.8
+  },
+  {
+   "id": "g_garden",
+   "title": "Sequencer Garden",
+   "note": "New pattern. Frogs on lily pads and pink lotus flowers switch on in turn, then the pond empties to one frog on one pad.",
+   "group": "Overnight gallery",
+   "seconds": 38.8
+  },
+  {
+   "id": "g_two_tempos",
+   "title": "Two Tempos",
+   "note": "New pattern. A silver school and one crimson fish, clearly two different things, with the red one large and among the school at the strike.",
+   "group": "Overnight gallery",
+   "seconds": 31.3
+  },
+  {
+   "id": "g_water_ballet",
+   "title": "Water Ballet",
+   "note": "New pattern. Swimmers in red caps form a ring round a light, seen from above; the ring holds for the whole middle of the film.",
+   "group": "Overnight gallery",
+   "seconds": 44.8
+  },
+  {
+   "id": "g_drum_circle",
+   "title": "Drum Circle",
+   "note": "New pattern. A ring of drumheads round a fire, with hands and drummers' heads seen from above.",
+   "group": "Overnight gallery",
+   "seconds": 38.8
+  },
+  {
+   "id": "g_duet",
+   "title": "Duet",
+   "note": "New pattern. A woman in red and a man in white circle, embrace in amber light, and walk apart.",
+   "group": "Overnight gallery",
+   "seconds": 44.8
+  },
+  {
+   "id": "g_bubbles",
+   "title": "Bubbles",
+   "note": "New pattern. Iridescent soap bubbles gather, and one red balloon rises through them and is left alone.",
+   "group": "Overnight gallery",
+   "seconds": 44.8
+  },
+  {
+   "id": "g_chorus",
+   "title": "Chorus",
+   "note": "New pattern. One singer with a candle, then three, then a full choir under a red window, then one candle.",
+   "group": "Overnight gallery",
+   "seconds": 42.8
+  },
+  {
+   "id": "g_balloons",
+   "title": "Balloons",
+   "note": "Re-filling of Umbrellas. The Umbrellas rhythm as glowing red and yellow balloons over dark ground.",
+   "group": "Overnight gallery",
+   "seconds": 44.8
+  },
+  {
+   "id": "g_poppies",
+   "title": "Night Poppies",
+   "note": "Re-filling of Umbrellas. Red poppies open first, yellow flowers join, and the peak is a crowded meadow with white daisies.",
+   "group": "Overnight gallery",
+   "seconds": 44.8
+  },
+  {
+   "id": "g_feast",
+   "title": "The Feast",
+   "note": "Re-filling of Whirling. White plates gather in a ring round a red bowl, hands reach in, and it ends by candlelight.",
+   "group": "Overnight gallery",
+   "seconds": 44.8
+  },
+  {
+   "id": "g_spotlight",
+   "title": "Spotlight",
+   "note": "Re-filling of Fireflies. Pools of amber light with one dancer in each, a full ring of lights and dancers, then one figure alone on a dark stage.",
+   "group": "Overnight gallery",
+   "seconds": 44.8
+  },
+  {
+   "id": "nature_fairy_ring_relay2",
+   "title": "Fairy Ring",
+   "note": "Springtail, beetle, toad and moth as large characters; the captures themselves are not drawn.",
+   "group": "A relay of animals",
+   "seconds": 44.8
+  },
+  {
+   "id": "nature_lotus_relay3",
+   "title": "Lotus Pond",
+   "note": "A large held silver disc in the mask on each note gives bright ripples round the water strider.",
+   "group": "A relay of animals",
+   "seconds": 42.8
+  },
+  {
+   "id": "wreath",
+   "title": "Wreath",
+   "note": "Final version, kept between crimson and coral.",
+   "group": "Wreath",
+   "seconds": 62.6
+  }
+ ]
+}

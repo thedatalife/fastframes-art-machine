@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fastframes-art-machine"
+version = "0.1.0"
+description = "Agentic framework for creating local generative art with the FastFrames text-to-video model."
+readme = "README.md"
+requires-python = ">=3.12"
+# The versions below are the ones this was developed with on macOS (Apple silicon). Newer ones have not been tried.
+dependencies = [
+  "torch>=2.15",
+  "transformers>=5.10",      # the umT5 tokenizer, for Apple's FastFrames code
+  "safetensors>=0.4",
+  "sentencepiece",
+  "protobuf",
+  "einops",
+  "ftfy",
+  "regex",
+  "pyyaml",
+  "numpy",
+  "pillow",
+  "psutil",
+  "huggingface-hub",         # gives the `hf download` command that doctor prints
+]
+
+[project.scripts]
+art-machine = "artmachine.cli:main"
+
+[tool.setuptools]
+packages = ["artmachine"]
+
+[tool.setuptools.package-data]
+artmachine = ["web/*", "tables.json"]
+
+[tool.ruff]
+line-length = 160

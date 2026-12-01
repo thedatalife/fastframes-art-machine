@@ -1,0 +1,999 @@
+{
+ "name": "umbrellas",
+ "title": "Umbrellas",
+ "about": "a rain shower over a city square, seen from above, from the first umbrella to the last",
+ "pattern": "A crowd of discs that scatters and regroups on each hit: red on the bass drum, yellow on the wood knock, white on the glockenspiel.",
+ "theme": "rain",
+ "bpm": 80,
+ "steps": 16,
+ "key": 33,
+ "kit": "orchestra",
+ "arrangement": {
+  "kick": "deep",
+  "snare": "rim",
+  "hat": "glock",
+  "bass": "pizz",
+  "lead": "violins"
+ },
+ "soft": 14,
+ "blend": 1.0,
+ "tail": 3,
+ "lead": 0.0625,
+ "bed": null,
+ "levels": {
+  "kick": 0.5,
+  "snare": 0.3,
+  "hat": 0.4,
+  "bass": 0.8,
+  "lead": 0.7
+ },
+ "worlds": [
+  {
+   "name": "scene",
+   "text": "",
+   "action": ""
+  }
+ ],
+ "sections": [
+  {
+   "name": "First drops",
+   "bars": 2,
+   "patternBars": 1,
+   "level": 0.7,
+   "band": [
+    215,
+    50,
+    55
+   ],
+   "tones": [
+    [
+     245,
+     200,
+     60
+    ],
+    [
+     235,
+     235,
+     230
+    ]
+   ],
+   "ground": [
+    6,
+    8,
+    12
+   ],
+   "world": "scene",
+   "colours": "crimson red, bright yellow, white",
+   "moment": "A city square at night in the rain, seen from directly above. One person stands alone in the centre of the frame under a round umbrella of crimson red, a perfect glossy disc on wet black paving stones that shine with reflections. First, the umbrella opens and turns slowly as rain beads on it. Then the person under it takes one step and stops, and the umbrella tilts. The camera looks straight down, perfectly still. Dark wet stone fills the rest of the frame. Soft streetlight on wet black stone, long reflections, rain streaks, sharp detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 8
+     }
+    ],
+    "lead": []
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.34,
+     "decay": 0.5,
+     "count": 1,
+     "spread": 0,
+     "hold": 0,
+     "step": 0,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "born": 3,
+   "life": [
+    0.45,
+    0.9
+   ]
+  },
+  {
+   "name": "Gathering",
+   "bars": 3,
+   "patternBars": 1,
+   "level": 1.0,
+   "band": [
+    215,
+    50,
+    55
+   ],
+   "tones": [
+    [
+     245,
+     200,
+     60
+    ],
+    [
+     235,
+     235,
+     230
+    ]
+   ],
+   "ground": [
+    6,
+    8,
+    12
+   ],
+   "world": "scene",
+   "colours": "crimson red, bright yellow, white",
+   "moment": "A city square at night in the rain, seen from directly above. A small group of people crosses the middle of the frame, each hidden under a round umbrella of crimson red, the same glossy disc repeated four times on wet black paving stones. First, the umbrellas drift together and bump edges. Then the group moves as one to a new place and gathers again, rain bouncing off the red discs. The camera looks straight down, perfectly still. Soft streetlight on wet black stone, long reflections, rain streaks, sharp detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 4
+     },
+     {
+      "step": 8,
+      "pitch": 5,
+      "len": 4
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 7,
+      "len": 16
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.28,
+     "decay": 0.9,
+     "count": 4,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   }
+  },
+  {
+   "name": "Crossing",
+   "bars": 4,
+   "patternBars": 2,
+   "level": 1.0,
+   "band": [
+    215,
+    50,
+    55
+   ],
+   "tones": [
+    [
+     245,
+     200,
+     60
+    ],
+    [
+     235,
+     235,
+     230
+    ]
+   ],
+   "ground": [
+    6,
+    8,
+    12
+   ],
+   "world": "scene",
+   "colours": "crimson red, bright yellow, white",
+   "moment": "A busy city square at night in the rain, seen from directly above. Two crowds cross each other: people under round umbrellas of crimson red moving one way and people under round umbrellas of bright yellow moving the other, glossy discs on wet black paving stones. First, the red group and the yellow group approach from different sides. Then they pass through one another, discs sliding between discs, and regroup on the far side. The camera looks straight down, perfectly still. Soft streetlight on wet black stone, long reflections, rain streaks, sharp detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 4
+     },
+     {
+      "step": 8,
+      "pitch": 7,
+      "len": 4
+     },
+     {
+      "step": 16,
+      "pitch": 5,
+      "len": 4
+     },
+     {
+      "step": 24,
+      "pitch": 3,
+      "len": 4
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 12,
+      "len": 14
+     },
+     {
+      "step": 16,
+      "pitch": 10,
+      "len": 14
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.27,
+     "decay": 0.8,
+     "count": 5,
+     "spread": 0.8,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.27,
+     "decay": 0.8,
+     "count": 4,
+     "spread": 0.8,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 1
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   }
+  },
+  {
+   "name": "Downpour",
+   "bars": 3,
+   "patternBars": 1,
+   "level": 1.0,
+   "band": [
+    215,
+    50,
+    55
+   ],
+   "tones": [
+    [
+     245,
+     200,
+     60
+    ],
+    [
+     235,
+     235,
+     230
+    ]
+   ],
+   "ground": [
+    6,
+    8,
+    12
+   ],
+   "world": "scene",
+   "colours": "crimson red, bright yellow, white",
+   "moment": "A crowded city square at night in a sudden downpour, seen from directly above. Round umbrellas of crimson red, bright yellow and white fill the whole frame, a pattern of glossy discs packed edge to edge on wet black paving stones. First, the rain hammers down and every umbrella shakes. Then the crowd scatters, discs rushing apart in every direction and pressing together again under the storm. The camera looks straight down, perfectly still. Soft streetlight on wet black stone, long reflections, rain streaks, sharp detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 4
+     },
+     {
+      "step": 8,
+      "pitch": 3,
+      "len": 4
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 12,
+      "len": 8
+     },
+     {
+      "step": 8,
+      "pitch": 15,
+      "len": 8
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.26,
+     "decay": 0.6,
+     "count": 6,
+     "spread": 1.1,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.26,
+     "decay": 0.6,
+     "count": 5,
+     "spread": 1.0,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 1
+    },
+    "hat": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.26,
+     "decay": 0.6,
+     "count": 3,
+     "spread": 0.9,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 2
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "impact": true
+  },
+  {
+   "name": "After",
+   "bars": 2,
+   "patternBars": 1,
+   "level": 0.6,
+   "band": [
+    108,
+    25,
+    28
+   ],
+   "tones": [
+    [
+     122,
+     100,
+     30
+    ],
+    [
+     118,
+     118,
+     115
+    ]
+   ],
+   "ground": [
+    6,
+    8,
+    12
+   ],
+   "world": "scene",
+   "colours": "crimson red, bright yellow, white",
+   "moment": "A city square late at night as the rain stops, seen from directly above. Three people under round umbrellas of dull crimson red stand far apart, small in the middle of wide wet black paving stones. First, the last drops fall and the puddles go still. Then the umbrellas fold shut one by one and the people walk out of the frame. The camera looks straight down, perfectly still. Dim streetlight fading on wet black stone, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 14
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 7,
+      "len": 14
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.27,
+     "decay": 1.4,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "life": [
+    0.9,
+    0.25
+   ]
+  }
+ ]
+}

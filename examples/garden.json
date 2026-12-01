@@ -1,0 +1,747 @@
+{
+ "name": "garden",
+ "title": "Sequencer Garden",
+ "about": "a pond played like a step sequencer",
+ "pattern": "Eight places on a ring. A green light steps to the next place on every plucked note (the frog); a pink light answers opposite it (a lotus); at the peak eight gold discs flash together.",
+ "theme": "",
+ "bpm": 120,
+ "steps": 16,
+ "key": 33,
+ "kit": "orchestra",
+ "arrangement": {
+  "kick": "deep",
+  "snare": "silent",
+  "hat": "pluck",
+  "bass": "bowed",
+  "lead": "violins"
+ },
+ "soft": 14,
+ "blend": 1,
+ "tail": 3,
+ "lead": 0.0625,
+ "bed": null,
+ "levels": {
+  "kick": 0.5,
+  "snare": 0.3,
+  "hat": 0.4,
+  "bass": 0.8,
+  "lead": 0.7
+ },
+ "worlds": [
+  {
+   "name": "scene",
+   "text": "",
+   "action": ""
+  }
+ ],
+ "sections": [
+  {
+   "name": "One frog",
+   "bars": 3,
+   "patternBars": 1,
+   "level": 0.7,
+   "band": [
+    70,
+    160,
+    80
+   ],
+   "tones": [
+    [
+     235,
+     120,
+     150
+    ],
+    [
+     245,
+     205,
+     110
+    ]
+   ],
+   "ground": [
+    4,
+    12,
+    10
+   ],
+   "world": "scene",
+   "colours": "frog green, lotus pink, golden yellow",
+   "moment": "A still pond at night, seen from directly above. One bright green frog sits large on a round lily pad on black water, far from the centre of the frame; the rest of the frame is dark. First, the frog crouches. Then, it leaps and lands on the next lily pad round the circle, and leaps again on every beat, travelling around the dark centre of the pond. The camera looks straight down, perfectly still. Time-lapse, soft dawn light on black water, sharp macro detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 14
+     }
+    ],
+    "lead": []
+   },
+   "mask": {
+    "kick": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "chase",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.42,
+     "decay": 0.5,
+     "count": 8,
+     "spread": 0.72,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 1
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "born": 2
+  },
+  {
+   "name": "Frog and lotus",
+   "bars": 5,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    70,
+    160,
+    80
+   ],
+   "tones": [
+    [
+     235,
+     120,
+     150
+    ],
+    [
+     245,
+     205,
+     110
+    ]
+   ],
+   "ground": [
+    4,
+    12,
+    10
+   ],
+   "world": "scene",
+   "colours": "frog green, lotus pink, golden yellow",
+   "moment": "A still pond at night, seen from directly above. One bright green frog on a lily pad and, on the opposite side of the pond, one lotus flower of lotus pink, both large on black water. First, the frog leaps one pad round the circle. Then, the pink lotus closes and opens again one place further round, and the two chase each other around the pond, taking turns, always opposite. The camera looks straight down, perfectly still. Time-lapse, soft dawn light on black water, sharp macro detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "hat": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 8
+     },
+     {
+      "step": 8,
+      "pitch": 5,
+      "len": 8
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 7,
+      "len": 16
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "chase",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.42,
+     "decay": 0.5,
+     "count": 8,
+     "spread": 0.72,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 180,
+     "start": 1,
+     "tone": 1
+    },
+    "hat": {
+     "type": "chase",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.42,
+     "decay": 0.5,
+     "count": 8,
+     "spread": 0.72,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 1
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   }
+  },
+  {
+   "name": "The whole pond",
+   "bars": 6,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    70,
+    160,
+    80
+   ],
+   "tones": [
+    [
+     235,
+     120,
+     150
+    ],
+    [
+     245,
+     205,
+     110
+    ]
+   ],
+   "ground": [
+    4,
+    12,
+    10
+   ],
+   "world": "scene",
+   "colours": "frog green, lotus pink, golden yellow",
+   "moment": "A still pond at night, seen from directly above. Two bright green frogs and two lotus flowers of lotus pink sit at the four points of a cross on black water, and a ring of eight golden yellow fireflies flashes above them. First, the frogs leap a place round and the lotuses follow. Then, the whole pond turns like a wheel, frogs and flowers stepping round on every beat as the golden ring flashes on and off. The camera looks straight down, perfectly still. Time-lapse, soft dawn light on black water, sharp macro detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "hat": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 8
+     },
+     {
+      "step": 8,
+      "pitch": 7,
+      "len": 8
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 12,
+      "len": 8
+     },
+     {
+      "step": 8,
+      "pitch": 15,
+      "len": 8
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.16,
+     "decay": 0.5,
+     "count": 8,
+     "spread": 0.3,
+     "hold": 0.5,
+     "step": 0,
+     "turn": 0,
+     "start": 0,
+     "tone": 2
+    },
+    "snare": {
+     "type": "chase",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.42,
+     "decay": 0.5,
+     "count": 8,
+     "spread": 0.72,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 90,
+     "start": 2,
+     "tone": 1
+    },
+    "hat": {
+     "type": "chase",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.42,
+     "decay": 0.5,
+     "count": 8,
+     "spread": 0.72,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 2
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "impact": true
+  },
+  {
+   "name": "Last leap",
+   "bars": 4,
+   "patternBars": 1,
+   "level": 0.6,
+   "band": [
+    35,
+    80,
+    40
+   ],
+   "tones": [
+    [
+     118,
+     60,
+     75
+    ],
+    [
+     122,
+     102,
+     55
+    ]
+   ],
+   "ground": [
+    4,
+    12,
+    10
+   ],
+   "world": "scene",
+   "colours": "frog green, lotus pink, golden yellow",
+   "moment": "A still pond late at night, seen from directly above. One dull green frog sits on a lily pad, small in the middle of wide black water. First, it leaps to the next pad, slowly. Then, it leaps once more and slips under the water, leaving rings. The camera looks straight down, perfectly still. Dim light fading on black water, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 14
+     }
+    ],
+    "lead": []
+   },
+   "mask": {
+    "kick": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "chase",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.42,
+     "decay": 0.5,
+     "count": 8,
+     "spread": 0.72,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 1
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "life": [
+    1,
+    0.35
+   ]
+  }
+ ]
+}

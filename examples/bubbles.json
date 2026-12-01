@@ -1,0 +1,745 @@
+{
+ "name": "bubbles",
+ "title": "Bubbles",
+ "about": "a child's soap bubbles, and one red balloon",
+ "pattern": "A cluster that gains two discs on each drum beat. One large red disc is held by the low strings. At the end the cluster is gone and the red disc remains.",
+ "theme": "",
+ "bpm": 80,
+ "steps": 16,
+ "key": 33,
+ "kit": "orchestra",
+ "arrangement": {
+  "kick": "deep",
+  "snare": "silent",
+  "hat": "glock",
+  "bass": "pizz",
+  "lead": "harmonics"
+ },
+ "soft": 14,
+ "blend": 1,
+ "tail": 3,
+ "lead": 0.0625,
+ "bed": null,
+ "levels": {
+  "kick": 0.5,
+  "snare": 0.3,
+  "hat": 0.4,
+  "bass": 0.8,
+  "lead": 0.7
+ },
+ "worlds": [
+  {
+   "name": "scene",
+   "text": "",
+   "action": ""
+  }
+ ],
+ "sections": [
+  {
+   "name": "One bubble",
+   "bars": 2,
+   "patternBars": 1,
+   "level": 0.7,
+   "band": [
+    200,
+    225,
+    240
+   ],
+   "tones": [
+    [
+     225,
+     35,
+     45
+    ],
+    [
+     240,
+     215,
+     235
+    ]
+   ],
+   "ground": [
+    6,
+    7,
+    12
+   ],
+   "world": "scene",
+   "colours": "pale iridescent blue, bright red, soap-film pink",
+   "moment": "A dark garden at night. One large soap bubble floats in the centre of the frame against deep black, a perfect sphere of pale iridescent blue and soap-film pink. First, it wobbles and drifts. Then, a second bubble floats up and touches it. The camera holds perfectly still. Soft backlight on deep black, rainbow sheen on soap film, sharp macro detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 14
+     }
+    ],
+    "lead": []
+   },
+   "mask": {
+    "kick": {
+     "type": "growth",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.3,
+     "decay": 1,
+     "count": 1,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "born": 3,
+   "life": [
+    0.5,
+    0.9
+   ]
+  },
+  {
+   "name": "A child blows",
+   "bars": 4,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    200,
+    225,
+    240
+   ],
+   "tones": [
+    [
+     225,
+     35,
+     45
+    ],
+    [
+     240,
+     215,
+     235
+    ]
+   ],
+   "ground": [
+    6,
+    7,
+    12
+   ],
+   "world": "scene",
+   "colours": "pale iridescent blue, bright red, soap-film pink",
+   "moment": "A dark garden at night. A small child holds a bubble wand to pursed lips at the edge of the frame, and a cluster of soap bubbles of pale iridescent blue and soap-film pink grows in the centre against deep black. First, the child blows and two new bubbles join the cluster. Then, more bubbles pour out with every breath and stick together, shimmering. The camera holds perfectly still. Soft backlight on deep black, rainbow sheen on soap film, sharp macro detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 8
+     },
+     {
+      "step": 8,
+      "pitch": 5,
+      "len": 8
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 7,
+      "len": 16
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "growth",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.28,
+     "decay": 0.8,
+     "count": 2,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 1
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   }
+  },
+  {
+   "name": "The red balloon",
+   "bars": 5,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    200,
+    225,
+    240
+   ],
+   "tones": [
+    [
+     225,
+     35,
+     45
+    ],
+    [
+     240,
+     215,
+     235
+    ]
+   ],
+   "ground": [
+    6,
+    7,
+    12
+   ],
+   "world": "scene",
+   "colours": "pale iridescent blue, bright red, soap-film pink",
+   "moment": "A dark garden at night. One large balloon of bright red floats in the middle of a great cluster of soap bubbles of pale iridescent blue and soap-film pink that fills the frame against deep black. First, the bubbles crowd around the red balloon. Then, they burst one after another in bright sparks, and the red balloon rises through them. The camera holds perfectly still. Soft backlight on deep black, rainbow sheen on soap film, sharp macro detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 16
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 12,
+      "len": 8
+     },
+     {
+      "step": 8,
+      "pitch": 15,
+      "len": 8
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "growth",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.28,
+     "decay": 0.6,
+     "count": 2,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 9
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "size",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.4,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 1
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "impact": true
+  },
+  {
+   "name": "Gone",
+   "bars": 3,
+   "patternBars": 1,
+   "level": 0.6,
+   "band": [
+    120,
+    135,
+    144
+   ],
+   "tones": [
+    [
+     135,
+     21,
+     27
+    ],
+    [
+     144,
+     129,
+     141
+    ]
+   ],
+   "ground": [
+    6,
+    7,
+    12
+   ],
+   "world": "scene",
+   "colours": "pale iridescent blue, bright red, soap-film pink",
+   "moment": "A dark garden late at night. One balloon of dull red floats alone, small in the middle of a wide black frame, on a long string. First, it drifts upward. Then, it shrinks into the dark sky and is gone. The camera holds perfectly still. Dim red light fading on deep black, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 16
+     }
+    ],
+    "lead": []
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.36,
+     "decay": 0.5,
+     "count": 1,
+     "spread": 0,
+     "hold": 0,
+     "step": 0,
+     "turn": 0,
+     "start": 0,
+     "tone": 1
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "life": [
+    1,
+    0.3
+   ]
+  }
+ ]
+}

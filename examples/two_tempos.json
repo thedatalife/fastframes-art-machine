@@ -1,0 +1,699 @@
+{
+ "name": "two_tempos",
+ "title": "Two Tempos",
+ "about": "a silver school and one crimson hunter, moving to different counts",
+ "pattern": "Two rhythms in one bar. A group of seven silver discs moves on four hits a bar; one large crimson disc moves on three. They meet where the counts coincide.",
+ "theme": "",
+ "bpm": 120,
+ "steps": 12,
+ "key": 33,
+ "kit": "orchestra",
+ "arrangement": {
+  "kick": "deep",
+  "snare": "rim",
+  "bass": "bowed",
+  "lead": "violins"
+ },
+ "soft": 14,
+ "blend": 1,
+ "tail": 3,
+ "lead": 0.0625,
+ "bed": null,
+ "levels": {
+  "kick": 0.5,
+  "snare": 0.3,
+  "hat": 0.4,
+  "bass": 0.8,
+  "lead": 0.7
+ },
+ "worlds": [
+  {
+   "name": "scene",
+   "text": "",
+   "action": ""
+  }
+ ],
+ "sections": [
+  {
+   "name": "The school",
+   "bars": 3,
+   "patternBars": 1,
+   "level": 0.7,
+   "band": [
+    225,
+    232,
+    238
+   ],
+   "tones": [
+    [
+     215,
+     30,
+     55
+    ],
+    [
+     245,
+     200,
+     110
+    ]
+   ],
+   "ground": [
+    4,
+    8,
+    14
+   ],
+   "world": "scene",
+   "colours": "silver, deep crimson red, pale gold",
+   "moment": "The open sea at night, seen from directly above. A small school of silver fish swims in the centre of the frame in deep black water, each fish a bright silver oval, the same shape repeated. First, the school tightens. Then, it darts to a new place and regroups, and darts again, quick and even. The camera looks straight down, perfectly still. Time-lapse, cold light in deep black water, sharp detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 10
+     }
+    ],
+    "lead": []
+   },
+   "mask": {
+    "kick": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.25,
+     "decay": 0.5,
+     "count": 5,
+     "spread": 0.7,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "born": 2
+  },
+  {
+   "name": "The hunter",
+   "bars": 5,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    225,
+    232,
+    238
+   ],
+   "tones": [
+    [
+     215,
+     30,
+     55
+    ],
+    [
+     245,
+     200,
+     110
+    ]
+   ],
+   "ground": [
+    4,
+    8,
+    14
+   ],
+   "world": "scene",
+   "colours": "silver, deep crimson red, pale gold",
+   "moment": "The open sea at night, seen from directly above. One large fish of deep crimson red swims slowly through deep black water near a school of bright silver fish. First, the silver school darts away from it. Then, the crimson hunter turns and follows at its own slower pace, crossing the school's path again and again. The camera looks straight down, perfectly still. Time-lapse, cold light in deep black water, sharp detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "snare": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 6
+     },
+     {
+      "step": 6,
+      "pitch": 5,
+      "len": 6
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 7,
+      "len": 12
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.25,
+     "decay": 0.5,
+     "count": 6,
+     "spread": 0.9,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.42,
+     "decay": 0.9,
+     "count": 1,
+     "spread": 0.8,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 1
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   }
+  },
+  {
+   "name": "The strike",
+   "bars": 7,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    225,
+    232,
+    238
+   ],
+   "tones": [
+    [
+     215,
+     30,
+     55
+    ],
+    [
+     245,
+     200,
+     110
+    ]
+   ],
+   "ground": [
+    4,
+    8,
+    14
+   ],
+   "world": "scene",
+   "colours": "silver, deep crimson red, pale gold",
+   "moment": "The open sea at night, seen from directly above. A great school of bright silver fish fills the frame in deep black water, and one large fish of deep crimson red cuts through the middle of it. First, the crimson hunter lunges and the school bursts apart around it. Then, the silver fish scatter and close up again, over and over, flashing pale gold where the hunter passes. The camera looks straight down, perfectly still. Time-lapse, cold light in deep black water, sharp detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "snare": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 6
+     },
+     {
+      "step": 6,
+      "pitch": 7,
+      "len": 6
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 12,
+      "len": 6
+     },
+     {
+      "step": 6,
+      "pitch": 15,
+      "len": 6
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.24,
+     "decay": 0.35,
+     "count": 8,
+     "spread": 1.1,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.46,
+     "decay": 0.6,
+     "count": 1,
+     "spread": 0.9,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 1
+    },
+    "hat": {
+     "type": "gate",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.3,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0.4,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 2
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "impact": true
+  },
+  {
+   "name": "Alone",
+   "bars": 4,
+   "patternBars": 1,
+   "level": 0.6,
+   "band": [
+    135,
+    139,
+    143
+   ],
+   "tones": [
+    [
+     129,
+     18,
+     33
+    ],
+    [
+     147,
+     120,
+     66
+    ]
+   ],
+   "ground": [
+    4,
+    8,
+    14
+   ],
+   "world": "scene",
+   "colours": "silver, deep crimson red, pale gold",
+   "moment": "The open sea late at night, seen from directly above. One fish of dull crimson red swims alone, small in the middle of wide black water. First, it circles slowly. Then, it sinks and fades out of sight. The camera looks straight down, perfectly still. Dim red light fading in deep black water, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 12
+     }
+    ],
+    "lead": []
+   },
+   "mask": {
+    "kick": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "flock",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.42,
+     "decay": 1.2,
+     "count": 1,
+     "spread": 0.5,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 1
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "life": [
+    1,
+    0.3
+   ]
+  }
+ ]
+}

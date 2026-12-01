@@ -1,0 +1,44 @@
+{
+ "name": "starter",
+ "title": "Starter",
+ "about": "paper lanterns set down one by one on a black pond, seen from above",
+ "pattern": "One disc, then a ring of five that steps round on every drum, then one red disc alone.",
+ "theme": "ember",
+ "bpm": 80,
+ "kit": "orchestra",
+ "arrangement": {"kick": "deep", "snare": "rim", "hat": "silent", "bass": "pizz", "lead": "violins"},
+ "levels": {"kick": 0.5, "snare": 0.3, "bass": 0.8, "lead": 0.7},
+ "sections": [
+  {
+   "name": "First lantern",
+   "bars": 2,
+   "born": 2,
+   "moment": "A still pond at night, seen from directly above. One round paper lantern of amber floats large in the middle of black water; the rest of the frame is dark. First, the lantern glows softly. Then, it brightens and dims on every slow drum beat, its light spreading on the water. The camera looks straight down, perfectly still. Warm candlelight, deep black water, soft reflections, gentle film grain.",
+   "patterns": {"kick": "x.......x.......", "bass": [[0, 0, 8], [8, 0, 8]]},
+   "mask": {"kick": {"type": "masses", "count": 1, "spread": 0, "size": 0.42}}
+  },
+  {
+   "name": "Ring of five",
+   "bars": 3,
+   "moment": "A still pond at night, seen from directly above. Five round paper lanterns of amber float large in a wide ring on black water, around a dark centre. First, the five lanterns glow evenly. Then, the whole ring turns one step round on every drum beat, like a slow wheel of light. The camera looks straight down, perfectly still. Warm candlelight, deep black water, soft reflections, gentle film grain.",
+   "patterns": {"kick": "x.......x.......", "snare": "....o.......o...", "bass": [[0, 0, 4], [8, 5, 4]], "lead": [[0, 7, 16]]},
+   "mask": {"kick": {"type": "masses", "count": 5, "spread": 0.62, "size": 0.3, "step": 0.5}}
+  },
+  {
+   "name": "The red one",
+   "bars": 3,
+   "moment": "A still pond at night, seen from directly above. Five round paper lanterns of amber float in a wide ring on black water, and in the centre of the ring floats one large lantern of crimson. First, the amber ring turns one step round on every drum beat. Then, the crimson lantern in the centre swells brightly on every off-beat and fades again. The camera looks straight down, perfectly still. Warm candlelight, deep black water, soft reflections, gentle film grain.",
+   "patterns": {"kick": "x.......x.......", "snare": "....x.......x...", "bass": [[0, 0, 4], [8, 3, 4]], "lead": [[0, 10, 8], [8, 7, 8]]},
+   "mask": {"kick": {"type": "masses", "count": 5, "spread": 0.62, "size": 0.3, "step": 0.5},
+            "snare": {"type": "pulse", "size": 0.55, "decay": 1.2, "tone": 1}}
+  },
+  {
+   "name": "Last light",
+   "bars": 2,
+   "life": [1, 0.5],
+   "moment": "A still pond late at night, seen from directly above. One round paper lantern of crimson floats small in the middle of wide black water. First, it glows faintly. Then, it dims slowly and goes out, leaving the water dark. The camera looks straight down, perfectly still. Dim candlelight fading on black water, gentle film grain.",
+   "patterns": {"kick": "x...............", "bass": [[0, 0, 16]]},
+   "mask": {"kick": {"type": "masses", "count": 1, "spread": 0, "size": 0.4, "tone": 1}}
+  }
+ ]
+}

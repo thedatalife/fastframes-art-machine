@@ -1,0 +1,761 @@
+{
+ "name": "chorus",
+ "title": "Chorus",
+ "about": "a choir that sings one voice at a time, then all together",
+ "pattern": "A ring of six discs that appear for the length of each sung note and vanish between; a red five-lobed shape opens at the centre in the peak.",
+ "theme": "",
+ "bpm": 60,
+ "steps": 16,
+ "key": 33,
+ "kit": "orchestra",
+ "arrangement": {
+  "kick": "deep",
+  "snare": "silent",
+  "bass": "bowed",
+  "lead": "octaves"
+ },
+ "soft": 14,
+ "blend": 1,
+ "tail": 3,
+ "lead": 0.0625,
+ "bed": null,
+ "levels": {
+  "kick": 0.5,
+  "snare": 0.3,
+  "hat": 0.4,
+  "bass": 0.8,
+  "lead": 0.7
+ },
+ "worlds": [
+  {
+   "name": "scene",
+   "text": "",
+   "action": ""
+  }
+ ],
+ "sections": [
+  {
+   "name": "One voice",
+   "bars": 2,
+   "patternBars": 1,
+   "level": 0.7,
+   "band": [
+    235,
+    190,
+    160
+   ],
+   "tones": [
+    [
+     200,
+     40,
+     50
+    ],
+    [
+     245,
+     215,
+     130
+    ]
+   ],
+   "ground": [
+    8,
+    6,
+    6
+   ],
+   "world": "scene",
+   "colours": "candlelit skin, deep red, warm gold",
+   "moment": "A dark chapel at night, seen from above. One singer stands in the centre of the frame holding a candle, a face of candlelit skin turned up to the camera, eyes closed, mouth open in a long note, against deep black. First, the singer draws a breath. Then, the mouth opens wide and the candle flame leans with the sound. The camera holds perfectly still. Candlelight on deep black, soft faces, sharp detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 14
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 7,
+      "len": 12
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.4,
+     "decay": 0.5,
+     "count": 1,
+     "spread": 0,
+     "hold": 1.6,
+     "step": 0,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "born": 3
+  },
+  {
+   "name": "Three voices",
+   "bars": 3,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    235,
+    190,
+    160
+   ],
+   "tones": [
+    [
+     200,
+     40,
+     50
+    ],
+    [
+     245,
+     215,
+     130
+    ]
+   ],
+   "ground": [
+    8,
+    6,
+    6
+   ],
+   "world": "scene",
+   "colours": "candlelit skin, deep red, warm gold",
+   "moment": "A dark chapel at night, seen from above. Three singers stand in a triangle holding candles, three faces of candlelit skin turned up to the camera, mouths open, against deep black. First, all three sing one chord and their faces glow. Then, they fall silent and dim, then sing again, exactly together. The camera holds perfectly still. Candlelight on deep black, soft faces, sharp detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 8
+     },
+     {
+      "step": 8,
+      "pitch": 5,
+      "len": 8
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 12,
+      "len": 8
+     },
+     {
+      "step": 8,
+      "pitch": 10,
+      "len": 8
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.3,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.5,
+     "hold": 1.5,
+     "step": 0,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   }
+  },
+  {
+   "name": "Full choir",
+   "bars": 3,
+   "patternBars": 1,
+   "level": 1,
+   "band": [
+    235,
+    190,
+    160
+   ],
+   "tones": [
+    [
+     200,
+     40,
+     50
+    ],
+    [
+     245,
+     215,
+     130
+    ]
+   ],
+   "ground": [
+    8,
+    6,
+    6
+   ],
+   "world": "scene",
+   "colours": "candlelit skin, deep red, warm gold",
+   "moment": "A dark chapel at night, seen from above. Six singers stand in a ring holding candles, six faces of candlelit skin turned up to the camera, mouths wide open in song, around a great rose window of deep red glass set in the floor. First, the whole choir sings and every face glows warm gold. Then, the sound swells and the red rose window in the centre blazes and fades with each chord. The camera holds perfectly still. Candlelight on deep black, soft faces, sharp detail, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.55,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 8
+     },
+     {
+      "step": 8,
+      "pitch": 7,
+      "len": 8
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 12,
+      "len": 8
+     },
+     {
+      "step": 8,
+      "pitch": 15,
+      "len": 8
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.26,
+     "decay": 0.5,
+     "count": 6,
+     "spread": 0.66,
+     "hold": 0.8,
+     "step": 0,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "gate",
+     "shape": "flower",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.4,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0.9,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0,
+     "tone": 1
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "impact": true
+  },
+  {
+   "name": "Amen",
+   "bars": 2,
+   "patternBars": 1,
+   "level": 0.6,
+   "band": [
+    118,
+    95,
+    80
+   ],
+   "tones": [
+    [
+     100,
+     20,
+     25
+    ],
+    [
+     122,
+     108,
+     65
+    ]
+   ],
+   "ground": [
+    8,
+    6,
+    6
+   ],
+   "world": "scene",
+   "colours": "candlelit skin, deep red, warm gold",
+   "moment": "A dark chapel late at night, seen from above. One singer stands alone with a guttering candle, a small face in the middle of a wide black frame, mouth closing on the last note. First, the note fades. Then, the singer bows and blows out the candle. The camera holds perfectly still. Dim candlelight fading on deep black, gentle film grain, dreamlike.",
+   "blend": 2,
+   "patterns": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bass": [
+     {
+      "step": 0,
+      "pitch": 0,
+      "len": 14
+     }
+    ],
+    "lead": [
+     {
+      "step": 0,
+      "pitch": 7,
+      "len": 14
+     }
+    ]
+   },
+   "mask": {
+    "kick": {
+     "type": "masses",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.4,
+     "decay": 0.5,
+     "count": 1,
+     "spread": 0,
+     "hold": 3,
+     "step": 0,
+     "turn": 0,
+     "start": 0
+    },
+    "snare": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "hat": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "bass": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    },
+    "lead": {
+     "type": "none",
+     "shape": "circle",
+     "speed": 0.5,
+     "spin": 0,
+     "size": 0.5,
+     "decay": 0.5,
+     "count": 3,
+     "spread": 0.6,
+     "hold": 0,
+     "step": 0.5,
+     "turn": 0,
+     "start": 0
+    }
+   },
+   "life": [
+    1,
+    0.35
+   ]
+  }
+ ]
+}

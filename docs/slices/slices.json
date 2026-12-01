@@ -1,0 +1,66 @@
+[
+ {
+  "frame": 19,
+  "seconds": 4.656,
+  "pressure": 1.0,
+  "stages": [
+   "buried",
+   "mask",
+   "mix",
+   "newest",
+   "noise0",
+   "noise1",
+   "pass0",
+   "pass1",
+   "planted"
+  ]
+ },
+ {
+  "frame": 43,
+  "seconds": 10.656,
+  "pressure": 1.0,
+  "stages": [
+   "buried",
+   "mask",
+   "mix",
+   "newest",
+   "noise0",
+   "noise1",
+   "pass0",
+   "pass1",
+   "planted"
+  ]
+ },
+ {
+  "frame": 85,
+  "seconds": 21.156,
+  "pressure": 1.0,
+  "stages": [
+   "buried",
+   "mask",
+   "mix",
+   "newest",
+   "noise0",
+   "noise1",
+   "pass0",
+   "pass1",
+   "planted"
+  ]
+ },
+ {
+  "frame": 127,
+  "seconds": 31.656,
+  "pressure": 1.0,
+  "stages": [
+   "buried",
+   "mask",
+   "mix",
+   "newest",
+   "noise0",
+   "noise1",
+   "pass0",
+   "pass1",
+   "planted"
+  ]
+ }
+]

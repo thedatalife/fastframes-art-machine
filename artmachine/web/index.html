@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mask Studio</title>
+<style>
+  :root {
+    --bg: #141110; --panel: #1d1917; --raised: #272220; --line: #3a322e; --fg: #f1e9e3; --dim: #a8998f;
+    --accent: #ff8a4c; --accent-ink: #1b0f08; --kick: #ff8a4c; --snare: #ffd166; --hat: #9fd8c7; --bass: #e0709b;
+    --mono: ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { color-scheme: dark; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 13px/1.4 -apple-system, "Inter", system-ui, sans-serif; }
+  main { max-width: 1500px; margin: 0 auto; padding: 14px 18px 40px; display: grid; gap: 12px; }
+  header { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  header h1 { font-size: 15px; font-weight: 650; letter-spacing: 0.02em; margin: 0 8px 0 0; }
+  header h1 span { color: var(--accent); }
+  .grow { flex: 1; }
+  button, select, input[type=text], input[type=number] {
+    font: inherit; color: var(--fg); background: var(--raised); border: 1px solid var(--line); border-radius: 6px; padding: 5px 9px;
+  }
+  button { cursor: pointer; }
+  button:hover { border-color: var(--dim); }
+  button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 650; }
+  button.on { border-color: var(--accent); color: var(--accent); }
+  button:disabled { opacity: 0.45; cursor: default; }
+  input[type=number] { width: 64px; }
+  input[type=color] { width: 34px; height: 26px; padding: 0; border: 1px solid var(--line); border-radius: 6px; background: none; }
+  input[type=range] { accent-color: var(--accent); width: 100%; min-width: 60px; }
+  label { color: var(--dim); }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; min-width: 0; }
+  .panel h2 { font-size: 11px; text-transform: uppercase; letter-spacing: 0.09em; color: var(--dim); margin: 0 0 10px; font-weight: 600; }
+  .top { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(320px, 1fr); gap: 12px; align-items: start; }
+  @media (max-width: 980px) { .top { grid-template-columns: 1fr; } }
+  #stage { width: 100%; aspect-ratio: 832 / 480; display: block; border-radius: 6px; background: #000; }
+  .transport { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-top: 10px; }
+  .transport .clock { font: 600 15px var(--mono); min-width: 150px; }
+  .transport .clock small { color: var(--dim); font-weight: 400; }
+  .field { display: inline-flex; gap: 6px; align-items: center; }
+  .hint { color: var(--dim); font-size: 12px; margin: 8px 0 0; }
+  .voice { border-top: 1px solid var(--line); padding: 9px 0 3px; display: grid; grid-template-columns: 54px 1fr; gap: 6px 10px; align-items: center; }
+  .voice b { font-weight: 650; text-transform: capitalize; }
+  .voice .picks { display: flex; gap: 6px; flex-wrap: wrap; }
+  .voice .picks select { flex: 1; min-width: 110px; }
+  .knobs { grid-column: 2; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 4px 18px; }
+  .knob { display: grid; grid-template-columns: 50px minmax(60px, 1fr) 96px; gap: 8px; align-items: center; min-width: 0; }
+  .knob output { font: 12px var(--mono); color: var(--fg); text-align: right; white-space: nowrap; }
+  .levels .knob { grid-template-columns: 104px minmax(60px, 1fr) 36px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+  #timeline { width: 100%; height: 116px; display: block; border-radius: 6px; cursor: pointer; }
+  textarea { font: 13px/1.45 inherit; color: var(--fg); background: var(--raised); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; width: 100%; min-height: 78px; resize: vertical; }
+  .words { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 12px 18px; align-items: start; }
+  @media (max-width: 980px) { .words { grid-template-columns: 1fr; } }
+  .words input[type=text] { width: 100%; }
+  .words .field { display: flex; }
+  .told { font: 12px/1.5 var(--mono); color: var(--dim); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; margin: 0; white-space: pre-wrap; }
+  .stack { display: grid; gap: 8px; min-width: 0; }
+  .gridwrap { display: grid; grid-template-columns: 62px minmax(0, 1fr); margin-top: 10px; }
+  .labels { display: grid; align-content: start; font-size: 12px; color: var(--dim); }
+  .labels div { display: flex; align-items: center; }
+  .scroll { overflow-x: auto; }
+  .scroll canvas { display: block; cursor: crosshair; }
+  .levels { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 6px 24px; }
+  #status { color: var(--dim); font-size: 12px; }
+  #status.bad { color: #ff7a7a; }
+  dialog { background: var(--panel); color: var(--fg); border: 1px solid var(--line); border-radius: 10px; max-width: 560px; }
+  dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
+  code { font: 12px var(--mono); color: var(--snare); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Mask <span>Studio</span></h1>
+    <select id="comps" title="Composition"></select>
+    <button id="new">New</button>
+    <button id="copy">Save a copy</button>
+    <span class="field"><label for="title">Title</label><input id="title" type="text" size="18"></span>
+    <span class="grow"></span>
+    <span id="status">Loading…</span>
+    <button id="export" class="primary">Export for the model</button>
+  </header>
+
+  <div class="top">
+    <section class="panel">
+      <canvas id="stage" width="832" height="480"></canvas>
+      <div class="transport">
+        <button id="play" class="primary">Play</button>
+        <button id="loop" title="Repeat the selected section">Loop section</button>
+        <span class="clock" id="clock">0:00.0 <small>bar 1</small></span>
+        <button id="rate" title="Show the mask as the film will: one picture every quarter-second, against the sound as exported">Model rate</button>
+        <span class="field"><label for="bpm">Tempo</label><input id="bpm" type="number" min="50" max="180"></span>
+        <span class="field"><label for="key">Key</label><select id="key"></select></span>
+        <span class="field" title="Sixteenth notes in a bar"><label for="steps">Bar</label><select id="steps"><option value="12">3/4</option><option value="14">7/8</option><option value="16">4/4</option><option value="20">5/4</option><option value="24">6/4</option></select></span>
+        <span class="field"><label for="soft">Soft edge</label><input id="soft" type="number" min="0" max="40"></span>
+        <span class="field" title="In the exported film the sound is set this much later than the mask. 62.5 ms puts a hit on the video frame where its picture first shows."><label for="delay">Sound delay in export (ms)</label><input id="delay" type="number" min="0" max="250" step="0.5"></span>
+      </div>
+      <p class="hint">This picture is the mask the model is given, in the scene's own colours. Space bar plays and stops.</p>
+    </section>
+
+    <section class="panel">
+      <h2 id="maskhead">Mask for this section</h2>
+      <div class="row">
+        <span class="field"><label for="band">Shape colour (1)</label><input id="band" type="color"></span>
+        <span class="field"><label for="theme">Colour theme</label><select id="theme" title="A preset ground and three shape colours for the whole piece"></select></span>
+        <span class="field"><label for="tone2">Colour 2</label><input id="tone2" type="color"></span>
+        <span class="field"><label for="tone3">Colour 3</label><input id="tone3" type="color"></span>
+        <span class="field"><label for="ground">Ground colour</label><input id="ground" type="color"></span>
+        <span class="grow"></span>
+        <button id="maskall" title="Use this section's mask settings and colours in every section">Copy to all sections</button>
+      </div>
+      <div id="voices"></div>
+      <p class="hint">Every voice draws into one picture, in colour 1, 2 or 3 (the shape colour is colour 1); where shapes of one colour overlap they cut holes in each other. Warm colours hold steady in the model; blue and violet ran away in earlier tests.</p>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h2 id="wordhead">Words for this section</h2>
+    <div class="words">
+      <div class="stack">
+        <div class="row">
+          <span class="field"><label for="world">World</label><select id="world"></select></span>
+          <span class="field"><label for="worldname">Name</label><input id="worldname" type="text" size="12"></span>
+          <button id="worldnew" title="Add a world to this piece's library">New world</button>
+          <button id="worlddel" title="Remove this world from the library">Remove</button>
+          <span class="grow"></span>
+          <button id="worldall" title="Use this world in every section (each keeps its own colour words)">Use in all sections</button>
+        </div>
+        <textarea id="worldtext" spellcheck="true" aria-label="The world's sentence"></textarea>
+        <span class="field"><label for="worldaction">Unless a section says otherwise</label><input id="worldaction" type="text" style="flex:1"></span>
+        <p class="hint" style="margin:0">The world is the setting, shared by every section that uses it. <code>{colours}</code> is replaced by the section's colour words. A world works best when a mass of the mask can be one of its things: a pool, a lantern, a bloom.</p>
+      </div>
+      <div class="stack">
+        <div class="row">
+          <span class="field" style="flex:1"><label for="colours">Colour words</label><input id="colours" type="text"></span>
+          <button id="coloursauto" title="Name the mask's shape colour">From mask colour</button>
+        </div>
+        <label for="moment">What happens in this section (the story)</label>
+        <textarea id="moment" spellcheck="true" style="min-height:52px"></textarea>
+        <div class="row">
+          <span class="field"><label for="blend">Blend into the next section's words over</label><input id="blend" type="number" min="0" max="16" step="0.5"> s</span>
+        </div>
+        <p class="told" id="told"></p>
+        <p class="hint" style="margin:0">Above: what the model is told in this section. Warm colours hold steady; blue and violet ran away in earlier tests.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <canvas id="timeline" height="116"></canvas>
+    <div class="row" style="margin-top:10px">
+      <span class="field"><label for="name">Section</label><input id="name" type="text" size="12"></span>
+      <span class="field"><label for="bars">Bars</label><input id="bars" type="number" min="1" max="32"></span>
+      <span class="field"><label for="pbars">Pattern repeats every</label><select id="pbars"></select></span>
+      <button id="riser" title="A rising noise sweep through the whole section">Riser</button>
+      <button id="impact" title="A low boom and crash on the first beat">Impact</button>
+      <button id="invert" title="Swap the shape colour and the ground colour through this section">Invert mask</button>
+      <span class="field"><label for="level">Level</label><input id="level" type="range" min="0.2" max="1.2" step="0.05" style="width:110px"><output id="levelOut" style="font:12px var(--mono);width:30px"></output></span>
+      <span class="grow"></span>
+      <button id="left" title="Move this section earlier">◀</button>
+      <button id="right" title="Move this section later">▶</button>
+      <button id="dup">Duplicate</button>
+      <button id="add">Add section</button>
+      <button id="del">Delete</button>
+    </div>
+    <div class="gridwrap">
+      <div class="labels" id="drumlabels"></div>
+      <div class="scroll" id="drumscroll"><canvas id="drums"></canvas></div>
+    </div>
+    <div class="gridwrap">
+      <div class="labels" id="basslabels"></div>
+      <div class="scroll" id="bassscroll"><canvas id="bass"></canvas></div>
+    </div>
+    <div class="gridwrap">
+      <div class="labels" id="leadlabels"></div>
+      <div class="scroll" id="leadscroll"><canvas id="lead"></canvas></div>
+    </div>
+    <p class="hint">Drums: click or drag to draw hits; hold Shift for a soft hit. Bass (pink) and lead (violet, two octaves higher): click to place a note and drag right to lengthen it; click a note to remove it. Rows are semitones above the key.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Sound</h2>
+    <div class="row" style="margin-bottom:8px">
+      <span class="field"><label for="kit">Sound kit</label><select id="kit"></select></span>
+      <span class="field"><label for="bed">Bed track</label><select id="bed"></select></span>
+      <span class="hint" style="margin:0">A generated bed plays under the drums and bass, and dips on every kick.</span>
+    </div>
+    <div class="levels" id="levels"></div>
+  </section>
+</main>
+
+<dialog id="done">
+  <h3 style="margin-top:0">Exported</h3>
+  <div id="doneText"></div>
+  <form method="dialog" style="margin-top:14px;text-align:right"><button class="primary">Close</button></form>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

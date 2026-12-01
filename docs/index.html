@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FastFrames Art Machine</title>
+<meta name="description" content="Local generative art on a Mac: films made by giving Apple's FastFrames text-to-video model a false memory, four times a second.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2307090d'/%3E%3Ccircle cx='6' cy='7' r='4' fill='%23d73237'/%3E%3Ccircle cx='11' cy='10' r='3' fill='%23f5c83c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="site.css">
+<style>
+.hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 28px; align-items: center; padding-top: 48px; }
+.hero h1 { font-size: clamp(34px, 5.2vw, 54px); }
+.cta { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+.cta a { text-decoration: none; font-weight: 600; font-size: 15px; padding: 9px 16px; border-radius: 8px; border: 1px solid var(--line); color: var(--fg); background: var(--panel2); }
+.cta a.main { background: var(--accent); color: #14110a; border-color: var(--accent); }
+.facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+
+/* the memory animation */
+.machine { margin-top: 22px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+.rig { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 4fr); gap: 18px; align-items: start; }
+.rig h3 { font: 600 12px Inter, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); margin-bottom: 8px; }
+.slots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.tile { position: relative; aspect-ratio: 832 / 480; border-radius: 7px; overflow: hidden; background: #000; border: 1px solid var(--line); transition: box-shadow .35s, opacity .5s, transform .5s, border-color .35s; }
+.tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .6s; }
+.tile img.b { opacity: 0; } .tile.swap img.b { opacity: 1; }
+.tile span { position: absolute; left: 5px; bottom: 3px; font: 600 10px "JetBrains Mono", monospace; color: #fff; text-shadow: 0 0 4px #000, 0 0 2px #000; }
+.tile.pin { border-color: var(--machine); } .tile.pin span { color: var(--machine); }
+.tile.hot { box-shadow: 0 0 0 2px var(--accent), 0 0 22px #f5c83c55; border-color: var(--accent); }
+.tile.cool { box-shadow: 0 0 0 2px var(--machine), 0 0 22px #7fb4ff55; }
+.tile.gone { opacity: 0.15; transform: scale(0.92); }
+.tile.look { box-shadow: 0 0 0 1px #7fb4ff88; }
+.bench .tile, .out .tile { border-radius: 10px; }
+.tag { display: inline-block; margin-top: 8px; font: 500 13px Inter, sans-serif; color: var(--fg); min-height: 20px; }
+.words { margin-top: 6px; font-size: 12.5px; line-height: 1.45; color: var(--dim); font-style: italic; opacity: 0; transition: opacity .5s; min-height: 54px; }
+.words.on { opacity: 1; }
+.say { margin-top: 16px; display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: start; }
+.say .n { font: 600 13px "JetBrains Mono", monospace; color: var(--dim); padding-top: 4px; white-space: nowrap; }
+.say p { margin: 0; font-size: 17px; min-height: 82px; max-width: 70ch; }
+.ctl { display: flex; align-items: center; gap: 10px; margin-top: 6px; flex-wrap: wrap; }
+.dots { display: flex; gap: 5px; }
+.dots button { width: 22px; height: 8px; padding: 0; border-radius: 4px; border: 0; background: var(--panel2); }
+.dots button.on { background: var(--accent); }
+.dots button.us { box-shadow: inset 0 -2px 0 var(--human); } .dots button.it { box-shadow: inset 0 -2px 0 var(--machine); }
+.fill { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+.fill figure { margin: 0; }
+.fill video { width: 100%; display: block; border-radius: 10px; background: #000; aspect-ratio: 832 / 480; border: 1px solid var(--line); cursor: pointer; }
+@media (max-width: 860px) { .hero, .rig { grid-template-columns: minmax(0, 1fr); } .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .fill { grid-template-columns: minmax(0, 1fr); } .say p { min-height: 130px; } }
+</style>
+</head>
+<body>
+<nav class="site" aria-label="Site"><div>
+  <a class="brand" href="index.html">FastFrames <b>Art Machine</b></a>
+  <a href="index.html" aria-current="page">How it works</a>
+  <a href="umbrellas.html">Umbrellas, taken apart</a>
+  <a href="collection.html">Collection</a>
+  <a href="museum.html">Museum</a>
+  <a href="start.html">Get started</a>
+  <a href="https://github.com/thedatalife/fastframes-art-machine">GitHub</a>
+</div></nav>
+<main>
+<header class="hero">
+  <div>
+    <div class="eyebrow">Local generative art on a Mac</div>
+    <h1>Films from a model that is given a false memory</h1>
+    <p class="lede">You paint a pattern and a rhythm. A text-to-video model, running on your own Mac, decides how to fill it. The pull between the two is the art.</p>
+    <div class="cta"><a class="main" href="museum.html">Walk the museum</a><a href="collection.html">See the collection</a><a href="umbrellas.html">Take one film apart</a><a href="start.html">Get started</a></div>
+  </div>
+  <figure style="margin:0">
+    <div class="frame"><video id="heroFilm" src="umbrellas.mp4" poster="poster.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
+    <figcaption><b>Umbrellas.</b> Every umbrella began as a soft disc of colour, moved by a drum. <a href="#" id="heroSound">Play with sound</a></figcaption>
+  </figure>
+</header>
+
+<section>
+  <h2>The model: FastFrames</h2>
+  <p>FastFrames is a research model from Apple that turns a sentence into video. It was built to be fast enough to draw video as you watch. We use the small one, FastFrames-S, which runs on a MacBook. Four things about it matter here.</p>
+  <div class="facts">
+    <div class="card"><h3>It reads only words</h3><p class="note" style="margin:0">There is no input for a picture, a shape, a mask or a beat. A sentence goes in; video comes out.</p></div>
+    <div class="card"><h3>It draws in small steps</h3><p class="note" style="margin:0">A quarter-second of film at a time, each one started from noise and finished in two passes.</p></div>
+    <div class="card"><h3>It looks back</h3><p class="note" style="margin:0">To draw a step it reads the words and looks at a short memory of the frames it has just drawn.</p></div>
+    <div class="card"><h3>It can run without end</h3><p class="note" style="margin:0">Old frames drop out of the memory as new ones arrive, so a film can be as long as you like.</p></div>
+  </div>
+  <p>One slot of that memory does not move: the frame the model takes for the start of the film. We found early that the model keeps drifting back towards whatever sits there, whatever the words say. For long films that is a flaw. For us it is the handle.</p>
+</section>
+
+<section id="memory">
+  <h2>Rewriting what it remembers</h2>
+  <p>Before every new frame we replace the pinned memory with a picture of our own. The model is never told. It wakes up on the next frame remembering a film that began with our shapes, and carries on from there. These are real pictures, captured from inside the model during one quarter-second of Umbrellas.</p>
+  <div class="machine" id="machine" aria-label="Animation of one quarter-second">
+    <div class="rig">
+      <div>
+        <h3>The model's memory</h3>
+        <div class="slots" id="slots"></div>
+        <span class="tag dim" id="memTag">One pinned frame and the last five it drew</span>
+      </div>
+      <div class="bench">
+        <h3 id="benchHead">Our workbench</h3>
+        <div class="tile" id="bench"><img class="a" alt=""><img class="b" alt=""></div>
+        <span class="tag" id="benchTag"></span>
+        <div class="words" id="benchWords">“Two crowds cross each other: people under round umbrellas of crimson red moving one way and people under round umbrellas of bright yellow moving the other …”</div>
+      </div>
+      <div class="out">
+        <h3>The next frame of the film</h3>
+        <div class="tile" id="out"><img class="a" alt=""><img class="b" alt=""></div>
+        <span class="tag" id="outTag"></span>
+      </div>
+    </div>
+    <div class="say"><span class="n" id="sayN">1 / 8</span><p id="say" aria-live="polite"></p></div>
+    <div class="ctl">
+      <button id="animPlay">Pause</button><button id="animPrev" aria-label="Previous step">←</button><button id="animNext" aria-label="Next step">→</button>
+      <div class="dots" id="dots"></div>
+      <span class="note"><span style="color:var(--human)">▁</span> our step &nbsp; <span style="color:var(--machine)">▁</span> the model's step</span>
+    </div>
+  </div>
+  <p class="note">This happens four times a second, about 180 times in a 45-second film. The noise in step 4 is what keeps our picture from showing through as a drawing: only its broad masses and colours survive, and the model rebuilds the rest in its own way.</p>
+</section>
+
+<section>
+  <h2>Three hands on one film</h2>
+  <div class="three">
+    <div class="card"><h3>The mask</h3><div class="big">How much, where, when</div><p class="note">Soft discs of colour on a dark ground. A piece of music is written as notes, and the same notes move the discs, so sound and picture cannot drift apart.</p></div>
+    <div class="card"><h3>The words</h3><div class="big">What</div><p class="note">A few sentences per section name the subject. The model has no way to be told "not this", so the words only say what is there.</p></div>
+    <div class="card"><h3>The model</h3><div class="big">How to fill the space</div><p class="note">It keeps stepping back towards what it was trained on. We do not fight that. We paint the pattern and let it choose the rest.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>One mask, three films</h2>
+  <p>These three films share the same mask and the same music. Only the words changed. The rhythm and the crowding are identical; the world is not.</p>
+  <div class="fill">
+    <figure><video src="media/films/tension_umbrellas.mp4" poster="media/posters/tension_umbrellas.jpg" preload="none" playsinline controls></video><figcaption><b>Umbrellas.</b> People crossing a city square in the rain.</figcaption></figure>
+    <figure><video src="media/films/g_balloons.mp4" poster="media/posters/g_balloons.jpg" preload="none" playsinline controls></video><figcaption><b>Balloons.</b> The same discs, as balloons.</figcaption></figure>
+    <figure><video src="media/films/g_poppies.mp4" poster="media/posters/g_poppies.jpg" preload="none" playsinline controls></video><figcaption><b>Poppies.</b> The same discs, as flowers.</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2>Where to go next</h2>
+  <div class="doors">
+    <a class="door" href="museum.html"><div class="eyebrow">Wander</div><div class="big">The museum</div><p>Twenty films hang in a dark room as clouds of light. Walk towards one and it gathers into the film, with its music.</p><span class="go">Walk in →</span></a>
+    <a class="door" href="umbrellas.html"><div class="eyebrow">Explore</div><div class="big">Umbrellas, taken apart</div><p>Play one film against its mask and open every step, from the idea to the measurement.</p><span class="go">Open the breakdown →</span></a>
+    <a class="door" href="collection.html"><div class="eyebrow">Watch</div><div class="big">The collection</div><p>Every film we made, grouped by the experiment it came from, with what each one was testing.</p><span class="go">See the films →</span></a>
+    <a class="door" href="start.html"><div class="eyebrow">Make</div><div class="big">Get started</div><p>Set it up on your Mac, hand the work to an AI agent, and fine-tune by ear and eye in a browser page.</p><span class="go">Set it up →</span></a>
+  </div>
+</section>
+
+<footer>
+  <p>FastFrames Art Machine is a personal, non-commercial art project. The films were made with Apple's FastFrames-S research model, a Wan 2.1 text encoder and a Causal Forcing++ generator, each under its owner's terms; see LICENSES.md in the repository. It is not affiliated with or endorsed by Apple.</p>
+</footer>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+// ---- the hero film: silent until asked
+$('heroSound').addEventListener('click', (event) => {
+  event.preventDefault();
+  const v = $('heroFilm'); v.muted = !v.muted; if (!v.muted) { v.currentTime = 0; v.play(); }
+  event.target.textContent = v.muted ? 'Play with sound' : 'Mute';
+});
+
+// ---- one quarter-second, animated with pictures captured from the model (latent frame 85 of Umbrellas)
+const S = (stage) => `slices/f085_${stage}.jpg`, W = (n) => `media/anim/w${n}.jpg`;
+const slots = $('slots');
+function tile(label, pin) { const t = document.createElement('div'); t.className = 'tile' + (pin ? ' pin' : ''); t.innerHTML = `<img class="a" alt=""><img class="b" alt=""><span>${label}</span>`; slots.append(t); return t; }
+const pinned = tile('pinned', true), recent = [80, 81, 82, 83, 84].map((n, i) => tile(i === 4 ? 'newest' : `${4 - i} back`));
+const show = (t, src, alt = '') => {                             // cross-fade a tile to a new picture
+  const on = t.classList.contains('swap'), next = t.querySelector(on ? '.a' : '.b');
+  if ((t.dataset.src || '') === src) return;
+  t.dataset.src = src; next.src = src; next.alt = alt; t.classList.toggle('swap', !on);
+};
+const mark = (t, name, yes) => t.classList.toggle(name, yes);
+const STEPS = [
+  { who: 'it', text: 'The model keeps a short memory: the last five frames it drew, and one pinned frame that it takes for the start of the film. It keeps drifting towards that pinned frame.', bench: null, tag: '', out: null, outTag: 'not drawn yet', pin: 'old', look: true },
+  { who: 'us', text: 'We take its newest frame. This is where the film is now.', bench: 'newest', tag: 'the newest frame', hotNewest: true, pin: 'old', outTag: 'not drawn yet' },
+  { who: 'us', text: 'We lay this quarter-second\'s mask picture over it: soft discs of colour, placed by the music. This is where we want the film to go.', bench: 'mix', tag: 'the mask, pressed onto the frame', pin: 'old', outTag: 'not drawn yet' },
+  { who: 'us', text: 'We bury it in noise until almost nothing is left. Only the broadest masses and colours survive.', bench: 'buried', tag: 'buried in noise', pin: 'old', outTag: 'not drawn yet' },
+  { who: 'it', text: 'The model clears the noise in one pass while reading the section\'s words. The discs come back as umbrellas. This is its own reading of our picture.', bench: 'planted', tag: 'redrawn by the model', words: true, pin: 'old', outTag: 'not drawn yet' },
+  { who: 'us', text: 'That picture goes into the pinned slot. It is never shown in the film. The model now remembers starting from it.', bench: 'planted', tag: 'planted in memory', pin: 'new', hotPin: true, outTag: 'not drawn yet' },
+  { who: 'it', text: 'Now the model draws the next frame the usual way: from pure noise, reading the words and looking back at its memory, including the slot we just rewrote.', bench: 'planted', tag: 'planted in memory', pin: 'new', out: 'pass0', outTag: 'first pass, from noise', look: true },
+  { who: 'it', text: 'A second pass sharpens it. This frame appears in the film and joins the memory; the oldest one drops out. A quarter-second has passed, and it starts again.', bench: 'planted', tag: 'planted in memory', pin: 'new', out: 'pass1', outTag: 'the frame you see', shift: true },
+];
+const dots = $('dots');
+STEPS.forEach((s, i) => { const b = document.createElement('button'); b.className = s.who; b.setAttribute('aria-label', `Step ${i + 1}`); b.addEventListener('click', () => { go(i); stop(); }); dots.append(b); });
+let step = 0, timer = null, playing = true;
+function go(i) {
+  step = (i + STEPS.length) % STEPS.length;
+  const s = STEPS[step];
+  $('say').textContent = s.text; $('sayN').textContent = `${step + 1} / ${STEPS.length}`;
+  $('sayN').style.color = s.who === 'us' ? 'var(--human)' : 'var(--machine)';
+  [...dots.children].forEach((d, n) => d.classList.toggle('on', n === step));
+  show(pinned, s.pin === 'new' ? S('planted') : W(80)); mark(pinned, 'cool', !!s.hotPin);
+  recent.forEach((t, n) => { show(t, W((s.shift ? 81 : 80) + n + (s.shift && n === 4 ? 0 : 0))); mark(t, 'look', !!s.look); mark(t, 'hot', !!s.hotNewest && n === 4); });
+  if (s.shift) show(recent[4], S('pass1'));
+  mark(pinned, 'look', !!s.look);
+  const bench = $('bench');
+  bench.style.opacity = s.bench ? 1 : 0.25;
+  if (s.bench) show(bench, S(s.bench)); $('benchTag').textContent = s.tag || 'empty';
+  $('benchHead').textContent = s.who === 'us' || !s.bench ? 'Our workbench' : step === 4 ? 'The model, at our workbench' : 'Our workbench';
+  $('benchWords').classList.toggle('on', !!s.words);
+  const out = $('out');
+  out.style.opacity = s.out ? 1 : 0.25; if (s.out) show(out, S(s.out)); else show(out, S('noise0'));
+  mark(out, 'hot', s.out === 'pass1'); $('outTag').textContent = s.outTag || '';
+}
+function tick() { timer = setTimeout(() => { go(step + 1); if (playing) tick(); }, step === STEPS.length - 1 ? 5200 : 4300); }
+function stop() { playing = false; clearTimeout(timer); $('animPlay').textContent = 'Play'; }
+function start() { playing = true; $('animPlay').textContent = 'Pause'; clearTimeout(timer); tick(); }
+$('animPlay').addEventListener('click', () => (playing ? stop() : start()));
+$('animPrev').addEventListener('click', () => { go(step - 1); stop(); });
+$('animNext').addEventListener('click', () => { go(step + 1); stop(); });
+for (const stage of ['newest', 'mix', 'buried', 'planted', 'noise0', 'pass0', 'pass1']) new Image().src = S(stage);
+go(0);
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) stop();
+else new IntersectionObserver(([entry]) => { if (entry.isIntersecting && playing) start(); else clearTimeout(timer); }, { threshold: 0.3 }).observe($('machine'));
+</script>
+</body>
+</html>

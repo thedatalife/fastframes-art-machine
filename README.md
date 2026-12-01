@@ -1,5 +1,7 @@
 # FastFrames Art Machine
 
+**[See the films and how it works: thedatalife.github.io/fastframes-art-machine](https://thedatalife.github.io/fastframes-art-machine/)**
+
 An agentic framework for creating local generative art with Apple's FastFrames text-to-video model. It makes
 films by giving the model a false memory. For Macs with Apple silicon only.
 

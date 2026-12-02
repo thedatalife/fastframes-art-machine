@@ -31,6 +31,7 @@
   @keyframes arrive { from { opacity: 0; } to { opacity: 1; } }
   #hint { position: fixed; bottom: calc(env(safe-area-inset-bottom, 0px) + 30px); left: 50%; transform: translateX(-50%); font-size: 12px; letter-spacing: 0.1em; color: var(--dim); text-align: center; max-width: min(640px, 86vw); opacity: 0; transition: opacity 1s ease; pointer-events: none; z-index: 2; }
   #hint.show { opacity: 1; }
+  #paused { position: fixed; top: calc(env(safe-area-inset-top, 0px) + 18px); left: 50%; transform: translateX(-50%); z-index: 3; font-size: 12px; letter-spacing: 0.16em; color: var(--accent); pointer-events: none; animation: arrive 0.4s ease; }
 </style>
 <script type="importmap">
   { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
@@ -49,6 +50,7 @@
   <button class="step" id="prev" hidden aria-label="Film to the left">&larr;</button>
   <button class="step" id="next" hidden aria-label="Film to the right">&rarr;</button>
   <div id="hint"></div>
+  <div id="paused" role="status" hidden>&#10074;&#10074; PAUSED</div>
   <script type="module" src="museum.js"></script>
 </body>
 </html>
